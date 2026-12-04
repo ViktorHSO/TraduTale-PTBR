@@ -1,0 +1,36 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agents": {
+    "tradutor-ptbr": {
+      "description": "Candidato desativado: traduz apenas o lote intermediário autorizado.",
+      "mode": "subagent",
+      "disabled": true,
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "steps": 8,
+      "system": "Use xianxia-translation e docs/lotes.md. Leia somente o lote ativo. Grave somente a proposta intermediária. Ao coordenador devolva apenas o resumo do contrato. Se não puder concluir, reporte bloqueio; não delegue nem troque de modelo.",
+      "permissions": [
+        {"action": "*", "resource": "*", "effect": "deny"},
+        {"action": "skill", "resource": "xianxia-translation", "effect": "allow"},
+        {"action": "read", "resource": "docs/lotes.md", "effect": "allow"},
+        {"action": "read", "resource": ".lotes/ativo/entrada.json", "effect": "allow"},
+        {"action": "edit", "resource": ".lotes/ativo/proposta.json", "effect": "allow"}
+      ]
+    },
+    "revisor-ptbr": {
+      "description": "Candidato desativado: revisa uma proposta contra as fontes do lote.",
+      "mode": "subagent",
+      "disabled": true,
+      "model": "opencode/mimo-v2.6-flash-free",
+      "steps": 8,
+      "system": "Use translation-review e docs/lotes.md. Leia somente o lote e a proposta. Grave somente o parecer intermediário. Ao coordenador devolva apenas o resumo do contrato. Se não puder concluir, reporte bloqueio; não delegue nem troque de modelo.",
+      "permissions": [
+        {"action": "*", "resource": "*", "effect": "deny"},
+        {"action": "skill", "resource": "translation-review", "effect": "allow"},
+        {"action": "read", "resource": "docs/lotes.md", "effect": "allow"},
+        {"action": "read", "resource": ".lotes/ativo/entrada.json", "effect": "allow"},
+        {"action": "read", "resource": ".lotes/ativo/proposta.json", "effect": "allow"},
+        {"action": "edit", "resource": ".lotes/ativo/parecer.json", "effect": "allow"}
+      ]
+    }
+  }
+}
