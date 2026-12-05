@@ -11,6 +11,10 @@
     "en": "Materiais necessários: Elixir das Três Flores. Quanto maior a raridade do Elixir, maior a taxa de sucesso do seu Avanço.",
     "motivo": "etapa19:pendência da reauditoria da v5 resolvida por evidência estática [coerência com o nome do item 1011541–1011546 (Elixir das Três Flores)]"
    },
+   "20377": {
+    "en": "TraduTale-PTBR — v1.1 RC1 · Tradução PT-BR por <g>ViktorHSO</g> · Atualizações: <g>https://github.com/ViktorHSO/TraduTale-PTBR</g>",
+    "motivo": "etapa19-rc1:linha de abertura com créditos e versão, autorizada pelo usuário (protegida pelo validador por digest exato) [game_jiangkangzonggao é um aviso de uma linha no original; as três informações ficam numa linha, separadas por ·, para não serem cortadas; tags <g> no nome e no link como na 1.0]"
+   },
    "37299": {
     "en": "<r>O Pavilhão da Mente Taoísta sofreu um revés, e o número de Frutos da Mente Taoísta dados como recompensa no Torneio Imortal diminuiu.</r>",
     "motivo": "etapa19:defeito comprovado na fonte oficial, corrigido com exceção estrita por assinatura no validador [A59 — par <r>…</g> incoerente no chinês e no inglês; fecha com </r>]"
