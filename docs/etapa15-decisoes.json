@@ -1,0 +1,1250 @@
+{
+  "etapa": 15,
+  "reverter_oficial": {
+    "LocalText": {
+      "32728": "schoolNameSecond159 (龙): o oficial usa {#kong}, que oculta o rótulo; 'Long' sobrava na tela."
+    }
+  },
+  "ajustes": {
+    "LocalText": {
+      "444": {
+        "en": "ATK +5, Entendimento +15, Demoníaco +300. Obtenha uma Habilidade Mental lendária (Fundação) no início do jogo",
+        "motivo": "termo:心法=Habilidade Mental"
+      },
+      "445": {
+        "en": "DEF +5, Entendimento +15, Justo +300. Obtenha uma Habilidade Mental lendária (Fundação) no início do jogo",
+        "motivo": "termo:心法=Habilidade Mental"
+      },
+      "506": {
+        "en": "Obtenha um manual raro de Habilidade Mental no início do jogo. Entendimento +30, Longevidade -30",
+        "motivo": "termo:心法=Habilidade Mental"
+      },
+      "515": {
+        "en": "Vida Máxima +80, Vigor Máximo +10, Foco Máximo +50",
+        "motivo": "termo:体力=Vida"
+      },
+      "3015": {
+        "en": "Um raro Elixir de cura distribuído apenas por anciãos e líderes de seita. Use para recuperar uma quantidade média de Vida.",
+        "motivo": "termo:体力=Vida"
+      },
+      "3016": {
+        "en": "Um raro Elixir de cura distribuído apenas por anciãos e líderes de seita. Use para recuperar uma quantidade média de Vida.",
+        "motivo": "termo:体力=Vida"
+      },
+      "3017": {
+        "en": "Um raro Elixir de cura distribuído apenas por anciãos e líderes de seita. Use para recuperar uma quantidade média de Vida.",
+        "motivo": "termo:体力=Vida"
+      },
+      "3018": {
+        "en": "Um raro Elixir de cura distribuído apenas por anciãos e líderes de seita. Use para recuperar uma quantidade média de Vida.",
+        "motivo": "termo:体力=Vida"
+      },
+      "3019": {
+        "en": "Um raro Elixir de cura distribuído apenas por anciãos e líderes de seita. Use para recuperar uma quantidade média de Vida.",
+        "motivo": "termo:体力=Vida"
+      },
+      "3020": {
+        "en": "Um raro Elixir de cura distribuído apenas por anciãos e líderes de seita. Use para recuperar uma quantidade média de Vida.",
+        "motivo": "termo:体力=Vida"
+      },
+      "4014": {
+        "en": "Um conjunto de instruções para preparar o Elixir de Circulação Sanguínea.\nElixir de Circulação Sanguínea: Um raro Elixir de cura distribuído apenas por anciãos e líderes de seita. Use para recuperar uma quantidade média de Vida.",
+        "motivo": "termo:体力=Vida"
+      },
+      "4217": {
+        "en": "Carta de Wuluo",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "4861": {
+        "en": "Memórias de Wuluo",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "5170": {
+        "en": "Um doce fruto espiritual. A Kua pode comê-lo para recuperar Vida. \"Há uma planta nas colinas de Kunlun chamada Satang. A fruta tem gosto de ameixa, mas não tem caroço. Aqueles que a comem ganham poderes de manejar a água e nunca podem se afogar.\" — Clássico das Montanhas: Oeste",
+        "motivo": "nome:阿夸=A Kua; termo:体力=Vida"
+      },
+      "5171": {
+        "en": "Água de nascente abençoada do rio Luo. A Kua pode beber para recuperar Vigor e Saúde. \"Outros 350 quilômetros a oeste é o Monte. Huanju, onde as águas Luo se originam. O rio corre para o nordeste nas águas Xuanhu, onde uma fera chamada Machang é frequentemente encontrada.\" — Clássico das Montanhas: Oeste",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "5172": {
+        "en": "Um objeto contendo as memórias felizes de Wuluo e Yu. Embora simples e saudável, contém traços divinos do Caminho Celestial. Use-o para modificar Reescrever o Destino nos reinos Fundação, Condensação de Qi e Núcleo Dourado. Um uso apenas. Se você usar este objeto na Seita, você certamente obterá informações sobre o Reescrever o Destino exclusivo da Seita como uma escolha.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "5175": {
+        "en": "Um livro que Wuluo sempre carrega nela.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "5538": {
+        "en": "Wuluo",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "5539": {
+        "en": "Wuluo",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "5754": {
+        "en": "Wuluo",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "5995": {
+        "en": "Masmorra de Wuluo",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "7429": {
+        "en": "Consumo de Vida",
+        "motivo": "termo:体力=Vida"
+      },
+      "7659": {
+        "en": "Wuluo",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "7695": {
+        "en": "A Kua",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "7713": {
+        "en": "Wuluo",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "8014": {
+        "en": "Você analisa o inimigo depressa e percebe que é uma Wuluo! A Wuluo mal lhe dá tempo de se recompor e avança contra você de novo.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "8017": {
+        "en": "Quer continuar desafiando a Wuluo?",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "8025": {
+        "en": "Conheci o tal \\\"protetor da vila\\\" de quem você falou. É uma Wuluo! Nem consegui falar com ela; ela me atacou do nada e me feriu gravemente.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "8028": {
+        "en": "Você consegue derrotar a Wuluo. Sem forças para manter a forma de monstro, ela volta à forma humana e encara você sem expressão.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "8030": {
+        "en": "A força vital da Wuluo está se esvaindo depressa.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "8033": {
+        "en": "E então ela dá o último suspiro. Um estrondo ecoa sobre as Montanhas Taihang e Wangwu. Você olha para as colinas e vê a terra desmoronar. Com a morte da Wuluo, a matriz desaparece, e as montanhas vão sumindo junto com ela.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "8042": {
+        "en": "Wuluo: ...",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "8043": {
+        "en": "Você vai fazer mais perguntas quando a Wuluo simplesmente se vira e foge.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "8044": {
+        "en": "Você vai atrás da Wuluo quando percebe que ela deixou cair um livro. Você o pega e sai das montanhas.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "8049": {
+        "en": "Dias depois, a Wuluo chega à vila. Diante dos moradores, ela constrói um portal com os materiais que você lhe deu.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "8051": {
+        "en": "Os moradores ficam muito gratos à Wuluo. E ficam ainda mais admirados ao saber que era ela quem protegia a vila, e lhe dão o título de \\\"Wuluo, a Deusa da Montanha\\\".",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "8052": {
+        "en": "A Wuluo ainda deve estar na caverna. O que fazer?",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "8053": {
+        "en": "Sabendo do rancor que a Wuluo deve sentir por você, você decide deixar o Orbe da Alma da Sempre-Verde perto da caverna antes de seguir caminho.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "8075": {
+        "en": "Eu sabia, era ela quem nos protegia! Não imaginava que fosse uma Wuluo...",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "8084": {
+        "en": "(Muito bem! Hora de voltar às Montanhas Taihang e desafiar a Wuluo!)",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "8085": {
+        "en": "(Muito bem! Hora de voltar às Montanhas Taihang e desafiar a Wuluo!)",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "8884": {
+        "en": "Oh! Eu sou A Kua, ancião do Clã Kuafu.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "8885": {
+        "en": "Isso soa... Ok, A Kua, o que você está fazendo aqui?",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "8897": {
+        "en": "A Kua, qual é a sua obsessão com o sol REALMENTE?",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "8916": {
+        "en": "Aí está você, A Kua!",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "8922": {
+        "en": "Sua busca para pegar o sol é verdadeiramente épica! Estou totalmente maravilhado com você, A Kua!",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "8926": {
+        "en": "Qualquer coisa que A Kua teme deve ser realmente assustadora! direi adeus.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "8960": {
+        "en": "Você está bem A Kua?",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "9016": {
+        "en": "Sirva-se, A Kua.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "9039": {
+        "en": "A Kua, a garota faz sentido. Não devemos destruir a casa deles por nossos próprios motivos egoístas. Melhor não beber.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "9044": {
+        "en": "Você deveria parar e descansar, A Kua.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "9051": {
+        "en": "Vovô Kua, você está tendo alucinações. Escute-me. Dê um passo para trás. As Montanhas do Submundo não são lugar para os vivos!",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "9054": {
+        "en": "A vida de A Kua se esvai. Seu enorme corpo cai nas Montanhas do Submundo. O céu muda de cor e os céus se inclinam em seu eixo. Um enorme buraco é aberto nas imponentes Montanhas do Submundo.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "9055": {
+        "en": "A poeira baixa um momento depois e o céu para de girar. A terra engole o corpo sem vida de A Kua e uma floresta de pêssegos surge onde ele caiu, verdejante e repleta de cantos de pássaros.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "9056": {
+        "en": "Você está quase lá, A Kua! Você consegue!",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "9065": {
+        "en": "A vida de A Kua se esvai. Seu enorme corpo cai nas Montanhas do Submundo. O céu muda de cor e os céus se inclinam em seu eixo. Um enorme buraco é aberto nas imponentes Montanhas do Submundo.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "9066": {
+        "en": "A poeira baixa um momento depois e o céu para de girar. A terra engole o corpo sem vida de A Kua e uma floresta de pêssegos surge onde ele caiu, verdejante e repleta de cantos de pássaros.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "9072": {
+        "en": "(Soluçando) A Kua, foi assim, seu grande idiota...",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "9084": {
+        "en": "Ah! Eu sabia! Você é o sol que A Kua perseguia!",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "9089": {
+        "en": "Vários anos atrás, as Montanhas do Submundo fecharam totalmente o Deserto Rebelde. Sem a intervenção de A Kua, as Montanhas Inferiores teriam sido seladas para sempre e não haveria como alguém alcançar a Transcendência.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "9099": {
+        "en": "O corpo de A Kua fica magro e enrugado sob o sol escaldante. Seus passos diminuem até que ele para completamente. Todo gigante, por mais poderoso que seja, eventualmente cai.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "9100": {
+        "en": "Mas não é assim que você vai se lembrar dele - você vai se lembrar dele em seu auge, um gigante majestoso e gentil. Uma verdejante floresta de pêssego brota rapidamente sobre seus ossos, suas flores brilhantes olhando para o sol, como o rosto inocente e feliz de A Kua.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "9112": {
+        "en": "Ah! Eu sabia! Você é o sol que A Kua perseguia!",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "9113": {
+        "en": "Você fala de A Kua, o ancião gigante?",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "9123": {
+        "en": "Devo entender que A Kua está morto então?",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "9128": {
+        "en": "Se for verdade, então o espírito de A Kua abençoaria minha jornada e me ajudaria no Caminho Celestial. Obrigado, é bom saber.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "9968": {
+        "en": "Rebaixar o próprio Reino para dissipar a Tribulação do Raio",
+        "motivo": "termo:雷劫=Tribulação do Raio"
+      },
+      "11133": {
+        "en": "Tente persuadir A Kua",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "12025": {
+        "en": "Grande Elixir de Vida",
+        "motivo": "termo:体力=Vida"
+      },
+      "12046": {
+        "en": "Restaura 200 de Vida",
+        "motivo": "termo:体力=Vida"
+      },
+      "12047": {
+        "en": "Restaura 500 de Vida",
+        "motivo": "termo:体力=Vida"
+      },
+      "12052": {
+        "en": "Restaurar Vida: {0}",
+        "motivo": "termo:体力=Vida"
+      },
+      "12110": {
+        "en": "Causa dano extra de atributo Madeira ao alvo, igual a uma porcentagem da Vida Máxima.",
+        "motivo": "termo:体力=Vida"
+      },
+      "12145": {
+        "en": "Recupera Vida a cada acerto crítico",
+        "motivo": "termo:体力=Vida"
+      },
+      "12161": {
+        "en": "Cada camada aumenta seu Limite de Execução. (Ao causar dano de Lâmina a um inimigo cuja Vida esteja abaixo do Limite de Execução, ele é executado na hora.)",
+        "motivo": "residuo:ingles"
+      },
+      "12374": {
+        "en": "Restaurar Vida: {0}",
+        "motivo": "termo:体力=Vida"
+      },
+      "12376": {
+        "en": "Consome Vida atual: {0}",
+        "motivo": "termo:体力=Vida"
+      },
+      "12378": {
+        "en": "Consome Vida Máxima: {0}",
+        "motivo": "termo:体力=Vida"
+      },
+      "12448": {
+        "en": "Limite de Vida para execução: {0}",
+        "motivo": "termo:体力=Vida"
+      },
+      "12459": {
+        "en": "Aumento do Limite de Execução: {0}%",
+        "motivo": "residuo:ingles"
+      },
+      "12465": {
+        "en": "Consome Vida atual: {0}%",
+        "motivo": "termo:体力=Vida"
+      },
+      "12466": {
+        "en": "Recuperação de Vida por segundo: {0}%",
+        "motivo": "termo:体力=Vida"
+      },
+      "12517": {
+        "en": "Cada camada aumenta a Vida em {0}%",
+        "motivo": "termo:体力=Vida"
+      },
+      "12530": {
+        "en": "Vida digerida por segundo por ponto de ataque: {0}",
+        "motivo": "termo:体力=Vida"
+      },
+      "12541": {
+        "en": "Perda contínua de Vida.",
+        "motivo": "termo:体力=Vida"
+      },
+      "12543": {
+        "en": "Perde Vida continuamente e tem a velocidade de movimento reduzida.",
+        "motivo": "termo:体力=Vida"
+      },
+      "12560": {
+        "en": "Perda contínua de Vida.",
+        "motivo": "termo:体力=Vida"
+      },
+      "12562": {
+        "en": "Perda contínua de Vida.",
+        "motivo": "termo:体力=Vida"
+      },
+      "13045": {
+        "en": "Dê os materiais para Wuluo",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "13376": {
+        "en": "Desafie Wuluo",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "13424": {
+        "en": "Veja o que aconteceu com A Kua",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "13425": {
+        "en": "Ajude A Kua a Perseguir o Sol",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "13426": {
+        "en": "Veja o que aconteceu com A Kua",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "13427": {
+        "en": "Veja o que aconteceu com A Kua",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "13443": {
+        "en": "Preocupação de A Kua",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "13447": {
+        "en": "Salvando A Kua",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "13481": {
+        "en": "Lute contra o Gudiao",
+        "motivo": "nome:蛊雕=Gudiao"
+      },
+      "13648": {
+        "en": "Encontre {item}, vá para as Montanhas Taihang e entregue-o para Wuluo.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "13654": {
+        "en": "Retorne às Montanhas Taihang e desafie Wuluo.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "13656": {
+        "en": "Obtenha o Orde de Alma Evergreen, então vá para as Montanhas Taihang e dê para Wuluo.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "13704": {
+        "en": "A Kua perde uma grande quantidade de Vida todo mês. Ajude-o.\nFale com A Kua, então você pode ajudá-lo a coletar o Fruto Espiritual. Dê Fruto Espiritual para A Kua para que ele possa recuperar seu status.\nFale com A Kua, então você pode verificar seu status atual.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "13705": {
+        "en": "A Kua está discutindo com alguém. Dê uma olhada nele.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "13706": {
+        "en": "Encontre A Kua e veja o que ele precisa.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "13722": {
+        "en": "A Kua parece estar com problemas. Descubra o que está acontecendo.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "13724": {
+        "en": "Expulse o Demônio da Seca para que A Kua possa passar.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "13726": {
+        "en": "A Kua está morrendo. Ajude-o a se recuperar!\nDê {itemLink6361026} para A Kua para que ele possa recuperar Vida. Dê {itemLink6361016} para A Kua para que ele recupere Vigor e Saúde.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "13727": {
+        "en": "Encontre a fruta que ajuda A Kua a recuperar seu status.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "13728": {
+        "en": "Encontre a fonte de água que ajuda A Kua a recuperar seu status.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "13733": {
+        "en": "A Kua está discutindo com uma criatura do rio. Faça a mediação entre esses dois.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "13734": {
+        "en": "A Kua perseguiu o sol até a borda das Montanhas do Submundo. Encontre-o.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "13735": {
+        "en": "Afaste Carpia desta área, permitindo que A Kua beba quanta água quiser.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "13738": {
+        "en": "A Kua caiu. Acontece que o sol que ele está perseguindo é Sunny. Fale com ela.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "13739": {
+        "en": "A Kua caiu. Acontece que o sol que ele está perseguindo é Sunny. Fale com ela.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "13741": {
+        "en": "Siga a direção indicada pelo Fragmento de Ferro até a caverna onde Wuluo morava.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "13760": {
+        "en": "Derrote o Gudiao e salve Tushan Yao.",
+        "motivo": "nome:蛊雕=Gudiao"
+      },
+      "13761": {
+        "en": "Derrote o Gudiao e salve Tushan Yao.",
+        "motivo": "nome:蛊雕=Gudiao"
+      },
+      "15505": {
+        "en": "Após o seu Avanço, uma sensação de revigoramento preenche seu corpo. De repente, o Qi dentro de você se condensa em uma pequena espada voadora à sua frente. Há algumas palavras gravadas nela, mas o traço é tão leve que estão ilegíveis.",
+        "motivo": "termo:体力=Vida"
+      },
+      "15796": {
+        "en": "Assim que você atinge o Avanço, uma tempestade irrompe acima, enviando serpentes prateadas dançando pelo céu. O ímpeto da tempestade fica mais intenso, parecendo destruir tudo. Você nunca viu uma Tribulação do Raio tão poderosa e o terror surge espontaneamente. Após a sua Avanço, você abre os olhos para ver que nenhuma mudança ocorreu ao seu redor, como se nenhuma catástrofe tivesse ocorrido. Você contempla isso e ganha Insight.",
+        "motivo": "termo:雷劫=Tribulação do Raio"
+      },
+      "16123": {
+        "en": "Quando um monstro morre, há 2% de chance de ele deixar cair uma fruta espiritual que recupera 2.400 de Vida.",
+        "motivo": "termo:体力=Vida"
+      },
+      "16202": {
+        "en": "Vida:",
+        "motivo": "termo:体力=Vida"
+      },
+      "16210": {
+        "en": "Alimentar com ervas ou elixires restaura a Vida e aumenta a Intimidade.",
+        "motivo": "termo:体力=Vida"
+      },
+      "17950": {
+        "en": "Há muitos Santuários consagrados nas Oito Terras Ermas. Se você entrar neles e obtiver a aprovação dos imortais, ganhará grande poder.",
+        "motivo": "termo:仙祠=Santuário"
+      },
+      "18245": {
+        "en": "Cada camada aumenta seu Limite de Execução em &12112_zsts& (ao causar dano $s_dao$ a um inimigo cuja Vida esteja abaixo do Limite de Execução, ele é executado na hora). Dura &12112_duration&s e acumula até &12112_layCount& vezes.",
+        "motivo": "residuo:ingles"
+      },
+      "18911": {
+        "en": "Redução de velocidade extra causada pelo Vento Saqueador: &54115_jdys&%",
+        "motivo": "residuo:ingles"
+      },
+      "20114": {
+        "en": "Já há uma Habilidade Mental do mesmo tipo equipada: \"{0}\"",
+        "motivo": "termo:心法=Habilidade Mental"
+      },
+      "20227": {
+        "en": "Tribulação do Raio",
+        "motivo": "termo:雷劫=Tribulação do Raio"
+      },
+      "22485": {
+        "en": "Alcance 100 de Raiz de Fogo.",
+        "motivo": "residuo:ingles"
+      },
+      "22486": {
+        "en": "Alcance 100 de Raiz de Água.",
+        "motivo": "residuo:ingles"
+      },
+      "22487": {
+        "en": "Alcance 100 de Raiz de Raio.",
+        "motivo": "residuo:ingles"
+      },
+      "22488": {
+        "en": "Alcance 100 de Raiz de Vento.",
+        "motivo": "residuo:ingles"
+      },
+      "22489": {
+        "en": "Alcance 100 de Raiz de Terra.",
+        "motivo": "residuo:ingles"
+      },
+      "22490": {
+        "en": "Alcance 100 de Raiz de Madeira.",
+        "motivo": "residuo:ingles"
+      },
+      "22491": {
+        "en": "Alcance 130 de Raiz de Fogo.",
+        "motivo": "residuo:ingles"
+      },
+      "22492": {
+        "en": "Alcance 130 de Raiz de Água.",
+        "motivo": "residuo:ingles"
+      },
+      "22493": {
+        "en": "Alcance 130 de Raiz de Raio.",
+        "motivo": "residuo:ingles"
+      },
+      "22494": {
+        "en": "Alcance 130 de Raiz de Vento.",
+        "motivo": "residuo:ingles"
+      },
+      "22495": {
+        "en": "Alcance 130 de Raiz de Terra.",
+        "motivo": "residuo:ingles"
+      },
+      "22496": {
+        "en": "Alcance 130 de Raiz de Madeira.",
+        "motivo": "residuo:ingles"
+      },
+      "22667": {
+        "en": "Este modo é <r>extremamente desafiador</r> e não é recomendado para novos jogadores.\n<r>Não é possível salvar e carregar (SL)!</r>\n(Carregar não altera os resultados do Reescrever Destino, do Leilão nem da Biblioteca de Manuais/Pavilhão dos Manuais)\n<r>As Bestas Míticas ficam muito furiosas!</r>\n(Lançam habilidades em intervalos mais curtos)\n<r>Os NPCs ficam mais fortes!</r>\n(Usam habilidades de qualidade superior; em compensação, neste modo o Pavilhão dos Manuais e a Biblioteca de Manuais oferecem manuais de alto nível com mais facilidade)\n<color=#00ffff>Monstros de algumas masmorras podem deixar cair o dobro de itens.</color>\n<color=#00ffff>(Bestas Míticas especiais deixam cair o dobro de manuais! E até 9 opções de Reescrever Destino podem aparecer ao avançar de Reino)</color>",
+        "motivo": "termo:逆天改命=Reescrever Destino"
+      },
+      "23158": {
+        "en": "Vida +5%, Crit +10%",
+        "motivo": "termo:体力=Vida"
+      },
+      "23184": {
+        "en": "A Kua gasta <r>300</r> de Vida para se deslocar a cada mês. Quando a Vida de A Kua chegar a <r>0</r>, ele morrerá.",
+        "motivo": "nome:阿夸=A Kua; termo:体力=Vida"
+      },
+      "23185": {
+        "en": "Você pode dar frutos espirituais a A Kua para ajudá-lo a recuperar Vida.",
+        "motivo": "nome:阿夸=A Kua; termo:体力=Vida"
+      },
+      "23186": {
+        "en": "A Kua gasta <r>100</r> de Vigor para se deslocar a cada mês. O Vigor de A Kua afeta a distância que ele percorre por mês.",
+        "motivo": "nome:阿夸=A Kua; termo:精力=Vigor"
+      },
+      "23187": {
+        "en": "Quando o Vigor de A Kua é inferior a <r>20</r> %, a distância de movimento mensal de A Kua diminuirá em 1.",
+        "motivo": "nome:阿夸=A Kua; termo:精力=Vigor"
+      },
+      "23188": {
+        "en": "Quando o Vigor de A Kua é maior que <g>20</g> %, a distância de movimento mensal de A Kua aumentará em 1.",
+        "motivo": "nome:阿夸=A Kua; termo:精力=Vigor"
+      },
+      "23189": {
+        "en": "Quando o Vigor de A Kua é maior que <g>40</g> %, a distância de movimento mensal de A Kua aumentará em 2.",
+        "motivo": "nome:阿夸=A Kua; termo:精力=Vigor"
+      },
+      "23190": {
+        "en": "Quando o Vigor de A Kua é maior que <g>60</g> %, a distância de movimento mensal de A Kua aumentará em 3.",
+        "motivo": "nome:阿夸=A Kua; termo:精力=Vigor"
+      },
+      "23191": {
+        "en": "Quando o Vigor de A Kua é maior que <g>80</g> %, a distância de movimento mensal de A Kua aumentará em 4.",
+        "motivo": "nome:阿夸=A Kua; termo:精力=Vigor"
+      },
+      "23192": {
+        "en": "Você pode dar água a A Kua para ajudá-lo a recuperar o Vigor.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "23193": {
+        "en": "A Kua gasta <r>50</r> de saúde para se deslocar a cada mês. A Kua pode ganhar efeitos de status negativos se sua saúde estiver muito baixa.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "23194": {
+        "en": "Quando a saúde de A Kua é menor do que <r>20</r> %, A Kua terá 80% de chance de obter um efeito de status negativo no final do mês.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "23195": {
+        "en": "Quando a saúde de A Kua é menor do que <r>40</r> %, A Kua terá 60% de chance de obter um efeito de status negativo no final do mês.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "23196": {
+        "en": "Quando a saúde de A Kua é menor do que <r>60</r> %, A Kua terá 40% de chance de obter um efeito de status negativo no final do mês.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "23197": {
+        "en": "Quando a saúde de A Kua é menor do que <r>80</r> %, A Kua terá 20% de chance de obter um efeito de status negativo no final do mês.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "23198": {
+        "en": "Quando a saúde de A Kua é maior do que <g>80</g> %, A Kua não ganhará nenhum efeito de status negativo no final do mês.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "23199": {
+        "en": "Você pode dar água a A Kua para ajudá-lo a recuperar a saúde.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "24701": {
+        "en": "Aumenta a Vida de Kuafu em 110",
+        "motivo": "termo:体力=Vida"
+      },
+      "26465": {
+        "en": "Ao tentar o Avanço, a Tribulação do Raio chega de repente, mas há milhares de mortais ao redor. Se você forçar o Avanço, todos eles morrerão, inocentes atingidos pela calamidade. O que você decide fazer?",
+        "motivo": "termo:雷劫=Tribulação do Raio"
+      },
+      "27018": {
+        "en": "Desafiado por quem detém o primeiro Título Taoísta",
+        "motivo": "termo:道号=Título Taoísta"
+      },
+      "27234": {
+        "en": "Então esta é a Tribulação do Raio? Você deve ter uma sorte extraordinária. Eu nunca vi isso no reino celestial!",
+        "motivo": "termo:雷劫=Tribulação do Raio"
+      },
+      "30093": {
+        "en": "A cada &91072_htjg&s, gera uma poça gélida sob os pés de um inimigo aleatório, causando &91072_pgwl& de dano por segundo aos inimigos na área e alterando a Agilidade deles em &91072_jsbl&%. Quando um aliado causa dano a um inimigo dentro da poça, ele recupera &91072_hftl& de Vida (intervalo: &91072_hfjg&s).",
+        "motivo": "termo:体力=Vida"
+      },
+      "33360": {
+        "en": "Lista de Títulos Taoístas",
+        "motivo": "termo:道号=Título Taoísta"
+      },
+      "33440": {
+        "en": "Desafie e derrote o Grande Ancião, que tomou elixires que <r>aumentaram muito</r> sua Vida Máxima, para ser promovido a {1}.",
+        "motivo": "termo:体力=Vida"
+      },
+      "36576": {
+        "en": "Volume 3\n\n\n　　　　Autor Wayfarer | \"A inteligência informou que a onda de bestas vai estar aqui em cinco dias. Mang, agora que você estabeleceu um Guardião, você deve ir com a equipe e ajudar os discípulos da Seita a capturar uma besta apropriada.\" O líder da seita falou em um tom contido. \"Eu entendo\"\ndisse o jovem respeitosamente e sem qualquer falta de determinação. \"Pai.\nO Guardião de Mang é muito fraco. Como você pode suportar que ele repele a onda de feras?\" A ligação veio de uma jovem que saiu correndo de lado e parecia afobada.\n\"Jovem Zao, você se tornou muito independente para o seu próprio bem. Como você ousa falar com o líder da seita assim!?\" exigiu o Élder Wang, prontamente encerrando o assunto em nome do Líder da Seita. \"Eu... eu fui insolente...\"\nA jovem pareceu abalada com isso e se acalmou. | \"Você não deve culpar seu pai. Afastar bestas, a arte de treiná-las, essas coisas nos ajudam a subjugar esses monstros. É isso que garante a sobrevivência da Aldeia da Montanha das Bestas. Este é o caminho de nossa Seita e não pode ser desafiado\" disse outro idoso com voz lenta e frágil. \"Irmã, se eu não treinar monstros, como vou ficar mais forte?\nTenho que seguir as ordens da Seita sobre isso. Você não precisa se preocupar comigo\", acrescentou o jovem, vendo a situação. | \"Irmãos, sinto que algo não está certo aqui.\" No sopé da montanha, essa objeção veio, de todas as pessoas, do homem em traje amarelo, cujas sobrancelhas estavam franzidas. \"Irmão Qian, você é o orgulho da Seita, e podemos nos manter, com certeza.\nCom todos nós trabalhando juntos, não há nada que possa nos parar. Quando chegar a hora, teremos feras magníficas para presente à Seita. Vai ser perfeito!\" O homem de amarelo ainda estava cercado de seguidores. \"A única coisa é que meu irmão tigre tem tremido nos últimos dias. Como se...\"\nO homem de amarelo parecia inquieto, quase preocupado. \"Qian, cuidado! Tem uma cobra voadora vindo em nossa direção!\" gritou um dos seguidores, e de uma vez, todos eles chamaram seus Guardiões.\n| \"Rugido!\" A cena era caótica enquanto as pessoas recitavam encantamentos, os Guardiões travavam combate com as feras.\n\"Não... Não, isso é ruim! Esses monstros são algo desconhecido!\"\nOs olhos do homem vestido de amarelo brilharam enquanto ele parecia confirmar sua própria teoria. \"Tosse, tosse... Como...? Um jovem monstro de baixo nível como esse? Como pode ser tão forte...?\"\nEles haviam despachado apenas alguns dos monstros menores e todo o grupo já estava exausto. \"Agh ... Salve-me, Qian ...\" Neste momento, a cobra voadora lutou para cima e acertou um golpe severo em um dos discípulos com sua cauda.\n| \"Esses monstros estão fora de controle. Mal estamos nos segurando contra esses brutos. Não podemos esperar nos sair bem contra os que estão mais à frente. Pessoal, é hora de recuar! Vamos, irmão tigre!\" O homem de amarelo montou em seu tigre roxo e saiu correndo sem olhar para trás. \"Salve... Salve-me... Qian... Não... Não me deixe aqui... Eu...\"\nO discípulo que havia sido atingido pela cobra voadora agora estava se sentindo desesperado enquanto ele assistiu Qian fugir de cena com seus seguidores a reboque.\n...\n\"É assim que ele trata essas pessoas?\" O jovem apareceu atrás de uma árvore e, ao seu lado, a sempre crescente lagarta Mao estava absorvendo vorazmente a energia monstruosa de uma das feras mortas.\n| Vendo seu colega caído ferido e chorando no chão, os sentimentos de inimizade do menino em relação a ele pareceram diminuir. \"Mang... Mang, por favor... Salve-me...\"\nexclamou o discípulo, uma centelha de esperança reacendendo dentro dele quando viu seu colega se aproximar dele. A memória de ter intimidado aquele colega não tinha relevância agora enquanto ele gritava para ele. \"Mao. Ataque!\" gritou o menino em voz alta.\nO vento soprou, as folhas caíram, mas o Guardião do menino não estava à vista.\nMao provavelmente ainda estava se alimentando de energia e tão concentrado nisso que nem ouviu a si mesmo sendo convocado.\nPercebendo isso, a vontade de lutar do menino aumentou. Seu par estava em perigo mortal, não havia tempo a perder e ele só tinha a si mesmo para confiar. | O menino correu direto para a cobra, que soltou um grito alto e balançou o martelo com a cauda bem na cabeça do menino.\nSuas ações eram tão incomparavelmente ferozes que o menino ficou apavorado. Ele queria virar o corpo para se esquivar, mas o martelo já estava a centímetros dele.\nNesse momento, a lagarta gigante ergueu a cabeça. Vendo o menino em perigo, Mao correu para o local furiosamente e, no momento mais crítico, sentiu algo se partir dentro de seu corpo.\nNo momento seguinte, tudo entre o céu e a terra brilhou diante dele, e uma força sobrenatural de repente explodiu de seu corpo. Isso chamou a atenção de todos os outros monstros. | Os monstros foram dominados pelo pavor e se espalharam em todas as direções, em pânico.\nO corpo de Mao agora estava completamente reto. Dois chifres cresceram em sua cabeça e uma barba cresceu em seu queixo. O brilho de seus olhos era como o de um governante poderoso.\nApenas alguns momentos nesta forma, no entanto, e Mao de repente caiu no chão exausto, voltando à sua forma de inseto. Na próxima vez que ele viu o menino, ele estava inconsciente por algum tempo.\nA garota ficou de um lado da cena em choque total. | Incontáveis discípulos feridos que fugiram do local estavam observando de longe, e um após o outro começaram a aplaudir.\n\"Você pode acreditar no quão poderosa é a habilidade final de Han? Aquela Guardiã Serpente Espiritual dela fez os monstros fugirem em um ataque de raiva, como se o céu tivesse concedido um talento especial a ela!\" Quem quer que tenha gritado isso, o grito foi seguido por uma compreensão gradual entre a multidão.\n\"Viva Han! Viva Han!\" todos eles choraram mais e mais.\n",
+        "motivo": "residuo:ingles"
+      },
+      "36577": {
+        "en": "Volume 4\n\n\n　　　　Autor Wayfarer | \"Aldeia da Montanha das Bestas! Sua geração interagiu com feras. Você usou magia para controlá-los. Você usou o poder deles para treinar. Isso é pura heresia e uma desgraça para os Cultivadores de nosso mundo!\" A condenação veio de fora do vilarejo nas montanhas, onde inúmeros navios se aproximaram do ar, bloqueando o céu. Ele soou por toda a aldeia a quilômetros de distância. \"Essas bestas causaram grande terror.\nEles destruíram seitas e prejudicaram o povo. Não pode haver justificativa para você tratá-los como companheiros!\" soou uma voz idosa. \"Apenas um inseto como este é muito perigoso para ser deixado.\nDecidimos que é justo nos unirmos para eliminá-lo. Peço que você não resista e desista de sua prática pela vida das pessoas comuns. Dessa forma, você terá um fim respeitável\", gritou uma pessoa idosa com uma majestade celestial. | \"Pessoal, esta banda etérea destruirá Aldeia da Montanha das Bestas em questão de horas!\" A mulher que gritou tinha um comportamento suave e elegante, mas suas palavras estavam cheias de desespero.\n...\n\"O destino de nosso vilarejo está selado. Só estaríamos jogando fora nossas vidas se tentássemos lutar contra eles... Ouçam-me, discípulos. Abandonem suas práticas. Desistam de seus Guardiões. Fujam por suas vidas!\" Este foi o comando final do líder da seita, que ficou no palco das artes marciais e suspirou enquanto falava. \"Líder da seita, você...\"\nOs discípulos estavam hesitantes | \"Eu vivi minha vida na Aldeia da Montanha das Bestas. Pretendo passar a vida após a morte aqui também. É em minhas mãos que a longa história desta aldeia chegou ao fim. Se eu fugir com minha própria vida, vou ser incapaz de enfrentar nem o ancestral nem o líder da seita na vida após a morte!\" O líder da seita de repente parecia resoluto, encarando as naves no céu com pavor em seu coração.\n\"Defina o líder...\" A multidão de discípulos havia se decidido. Os muitos anos sendo cuidados sozinhos os deixaram gratos demais para partir agora. \"Kabum!\"\nUm estrondo estrondoso vindo do ar deixou claro para os discípulos que o que se aproximava deles do ar possuía um poder incrível, e eles não tinham força entre eles para resistir a isso. | \"Senhor Meng, o povo da Aldeia da Montanha das Bestas tem sido sábio. Quase todos eles desistiram da prática e deixaram a Seita\", relatou um homem ajoelhado no meio do salão principal dos navios mais luxuosos. \"De fato... Espere.\nQuase todos? Quem ainda está na Seita?\" Foi um homem de meia-idade sentado no corredor quem fez a pergunta, sua expressão mudando ao fazê-lo. \"Senhor Meng, três ainda estão na seita:\no líder da seita, um menino e uma menina\", disse o homem ajoelhado cuja voz não vacilou. \"Hm...\nSe eles não têm intenção de sair, então eles devem estar determinados a ir para baixo com o Líder da Seita. Prossigam, Imortais Etéreos.\" O homem de meia-idade acenou com a cabeça levemente e então fechou a mão em Punho. | Com isso, seu mundo abaixo foi banhado em luz. As tropas prepararam suas espadas e se fortaleceram.\nAo mesmo tempo, as nuvens começaram a rolar, a chuva começou a cair e os raios começaram a cair. O céu que apenas um momento atrás era de um azul claro ficou escuro em um piscar de olhos.\n\"Rugido!!!\"\nUma sombra esguia voou pelo céu e penetrou nas nuvens. \"É... um dragão!\"\nOs Cultivadores a bordo da nave logo estavam em total desordem. \"E isso é...\nÉ uma pessoa lá em cima!\"\nA multidão justa ficou toda abalada ao ver um dragão na vida real, e seu líder, Meng, cujas habilidades eram ainda mais refinadas... Ele notou que era uma pessoa que estava em cima do dragão. | \"Mang...\"\n\"Ele é mesmo...\"\nDe volta ao vilarejo, o garoto que estava com o líder da seita e a garota havia desaparecido, e os outros dois agora olhavam em estado de choque para o céu.\n...\n\"Senhor Meng, este é realmente um dragão em carne e osso. Podemos ter que engolir nosso orgulho nesta ocasião ...\" disse um idoso em trajes brancos que também estava sentado no salão principal. O idoso contou alguns Dedos e soltou uma pequena risada. \"...\"\nO resto da multidão ainda estava pasmo com a visão à sua frente e ainda não havia reagido.\n\"Mestres de dragões, nós subalternos estamos fora de nosso alcance. Esperamos que você nos perdoe!\" Em um instante, o homem de meia-idade já estava no topo de uma torre do navio, sua voz ecoando claramente pela multidão. | Bastou a pessoa no dragão levantar gentilmente a mão para que os Imortais Etéreos desmoronassem. \"Nós, subordinados, agradecemos por nos poupar!\"\nO homem no corredor era tão capaz quanto sensato, mas ele entendeu que o povo do dragão que exterminou o grupo de espadas havia deixado para ele um caminho para a sobrevivência, caso contrário, sob seu próprio poder, e com esse movimento, todos os\nCultivadores justos teriam perecido. | Vários dias depois.\n- Mango, você está bem? a jovem perguntou com uma voz clara e ansiosa.\nO menino se mexeu lentamente, olhando pela janela para o sol quente. Ele sorriu finalmente quando viu a jovem.\n\"Antes de nos deixar, ele disse que queria que o título de Líder da Seita fosse passado para você...\"\nO rosto da garota era melancólico, mas havia felicidade misturada ali agora que o caos havia chegado ao fim.\nDepois disso, a placa da Aldeia da Montanha das Bestas foi retirada e substituída por uma que dizia \"Aldeia da Montanha do Dragão\".\n",
+        "motivo": "residuo:ingles"
+      },
+      "37543": {
+        "en": "Lance uma Algema do Osso da Alma com alcance &794188_ddsc& para a direção alvo e desabilite os movimentos dos inimigos atingidos por &794188_cxsj&s. Ganhe um Escudo de Ossos ao seu redor ao mesmo tempo, causando &794188_shwl|x3|f0& de dano a cada segundo aos inimigos dentro de sua área de efeito por &794188_xgsj&s. Enquanto o Escudo de Ossos durar, o dano recebido por você será limitado a &794188_jmsh&.",
+        "motivo": "residuo:ingles"
+      },
+      "38520": {
+        "en": "O <color=#0028FF><b>Mar da Consciência</b></color> gera periodicamente <color=#0028FF><o>Espíritos da Consciência</o></color>. Ao coletá-los, você alivia a <color=#FF0000><r>erosão</r></color> do <color=#0028FF><b>Mar da Consciência</b></color> causada pelo Ar do Submundo, recupera parte do seu estado e ganha bônus de ATK.",
+        "motivo": "residuo:ingles"
+      },
+      "39452": {
+        "en": "Se nenhuma outra Habilidade Mental Mítica estiver equipada, ganhe 3% de Roubo de Vida e Roubo de Energia.",
+        "motivo": "termo:心法=Habilidade Mental"
+      },
+      "39556": {
+        "en": "-- Wuluo",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "41613": {
+        "en": "Machado: MATAR! Vou matar todos os seres vivos, em todos os cantos do mundo!\n\nEscudo: Pecador, você não conhece nada além de matança. Eu não vou ver isso feito.\n\nAxe: ... Vou te cortar ao meio! AO MEIO!\n\nEscudo: Criatura imprudente. Você poderia fazer qualquer coisa além de matar?\n\nMachado: Então o que é você? Vou esmagá-lo em cinzas e espalhá-los completamente!",
+        "motivo": "residuo:ingles"
+      },
+      "43297": {
+        "en": "Espírito do Gudiao",
+        "motivo": "nome:蛊雕=Gudiao"
+      },
+      "43579": {
+        "en": "Sopro do Gudiao",
+        "motivo": "nome:蛊雕=Gudiao"
+      },
+      "43820": {
+        "en": "Chance de obter <o>Sopro Condensado do Gudiao</o> ao se aventurar no mundo.",
+        "motivo": "nome:蛊雕=Gudiao"
+      },
+      "43856": {
+        "en": "Sopro do Gudiao",
+        "motivo": "nome:蛊雕=Gudiao"
+      },
+      "43892": {
+        "en": "Sopro Condensado do Gudiao. Velocidade de Custo de Vigor -10%.",
+        "motivo": "nome:蛊雕=Gudiao"
+      },
+      "44124": {
+        "en": "<o>Pressione F</o> para invocar a forma verdadeira do seu Diabrete!\n\nQuando a Vida de uma Besta Mítica estiver baixa, a Cabaça Mítica vai marcá-la. Então <o>pressione E</o> para absorvê-la na Cabaça Mítica. Quanto menor a Vida da besta, maior a chance de sucesso.",
+        "motivo": "termo:炼妖壶=Cabaça Mítica"
+      },
+      "44152": {
+        "en": "Gudiao",
+        "motivo": "nome:蛊雕=Gudiao"
+      },
+      "44187": {
+        "en": "A quantidade máxima de monstros absorvidos pela Cabaça Mítica aumentará com o Reino.",
+        "motivo": "termo:炼妖壶=Cabaça Mítica"
+      },
+      "44646": {
+        "en": "Cobre o campo de batalha com muitos espíritos florais. Espíritos tocados por um inimigo concederão a Wuluo alguma recuperação.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "44647": {
+        "en": "Anima plantas em lacaios de madeira e os coloca sob as ordens de Wuluo.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "44816": {
+        "en": "O Gudiao pode se transformar em forma de quatro patas, ganhando um bônus de DEF e a habilidade de emitir cargas rápidas.",
+        "motivo": "nome:蛊雕=Gudiao"
+      },
+      "45115": {
+        "en": "Esta Besta Mítica pode ser absorvida pela Cabaça Mítica",
+        "motivo": "termo:炼妖壶=Cabaça Mítica"
+      },
+      "46563": {
+        "en": "Novo enredo de Reescrever Destino",
+        "motivo": "termo:逆天改命=Reescrever Destino"
+      },
+      "46662": {
+        "en": "Marque para a Cabaça Mítica absorver as bestas automaticamente na batalha",
+        "motivo": "termo:炼妖壶=Cabaça Mítica"
+      },
+      "46698": {
+        "en": "Armazenado na Cabaça Mítica",
+        "motivo": "termo:炼妖壶=Cabaça Mítica"
+      },
+      "46890": {
+        "en": "Um físico único com base e aparência maravilhosas. Seu portador é enriquecido por um destino generoso. No entanto, diz-se que um bebê com o físico desencadeará uma Tribulação do Raio ao nascer, e todas as vidas dentro de dezenas de quilômetros serão exterminadas por ele.",
+        "motivo": "termo:雷劫=Tribulação do Raio"
+      },
+      "46935": {
+        "en": "Gudiao",
+        "motivo": "nome:蛊雕=Gudiao"
+      },
+      "47021": {
+        "en": "O jogador avança de Reino instantaneamente e obtém um Reescrever Destino específico",
+        "motivo": "termo:逆天改命=Reescrever Destino"
+      },
+      "49994": {
+        "en": "Vida Máxima +5%",
+        "motivo": "termo:体力=Vida"
+      },
+      "50375": {
+        "en": "Não... NÃO! Você quer ver os seus velhos amigos, não quer? Você já viu os moradores de Bai Yuan, já viu a Wuluo? Ela é a sua melhor amiga, vocês cresceram juntos! Viva e volte comigo! Eu apresento vocês! Não morra!",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "50386": {
+        "en": "Mas novos desejos começam a surgir. Quero visitar o nosso clã em Bai Yuan, quero fazer outra viagem com Xi e... quero encontrar a Wuluo de novo.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "50420": {
+        "en": "Bem, talvez depois. Quero voltar a Bai Yuan e rever os membros do meu clã, e vou rever... a Wuluo...",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "50530": {
+        "en": "Você volta a Bai Yuan com Xi. Jiang Lanyan e Sanguira estão ao lado de Yu, que repousa a cabeça no ombro de Wuluo. Os olhos dele estão fechados, mas você o vê sorrindo. Xi pega a Gema da Alma Gélida com você e avança em silêncio.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "50543": {
+        "en": "Lanyan, talvez possamos ver isso de outro ângulo. O Veterano Yu fez tudo pelo mundo, na esperança de que todos pudéssemos viver felizes. Ele ficaria decepcionado se visse Wuluo e Xi tristes.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "50547": {
+        "en": "Você volta a Bai Yuan com Xi e encontra Yu repousando ao lado de Wuluo, de olhos fechados. Jiang Lanyan e Sanguira canalizam energia para ele, mas o esforço é em vão.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "50569": {
+        "en": "Certo, Xi! Vá procurar a Wuluo, ela preparou frutas para você. Deixe-me conversar com o nosso veterano cultivador.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "50694": {
+        "en": "A firmeza da Mente Taoísta está baixa demais ou você não aprendeu uma habilidade do mesmo tipo.",
+        "motivo": "termo:道心=Mente Taoísta"
+      },
+      "50768": {
+        "en": "Minhas Habilidades Mentais",
+        "motivo": "termo:心法=Habilidade Mental"
+      },
+      "50787": {
+        "en": "Vida Máxima",
+        "motivo": "termo:体力=Vida"
+      },
+      "50806": {
+        "en": "Desfere um corte de lâmina na direção do inimigo, causando dano aos inimigos em linha. Ao causar dano, esta habilidade executa na hora os inimigos com pouca Vida. Ao atingir Bestas Míticas ou inimigos de elite, há chance de liberar um corte extra e uma pequena chance de liberar um segundo corte extra. (As Bestas Míticas são imunes à execução)\nPoder da habilidade: &103_dmg&\nLimite de execução: &103_killHp&%\nChance do primeiro corte extra: &103_sub2Prob&%\nChance do segundo corte extra: &103_sub3Prob&%",
+        "motivo": "termo:体力=Vida"
+      },
+      "50817": {
+        "en": "O poder desta habilidade é &103_dmg%3&\nToda vez que uma execução é acionada\nrecupera &103_hpRecover& de Vida",
+        "motivo": "termo:体力=Vida"
+      },
+      "50821": {
+        "en": "Cada &103_hpTransfer& pontos de Vida Máxima alteram o CRIT DMG desta habilidade em &103_critVUp7&%",
+        "motivo": "termo:体力=Vida"
+      },
+      "50838": {
+        "en": "Para cada &104_hpRequire& pontos de Vida atual, a chance crítica desta habilidade muda em &104_currentHpToCrit&%",
+        "motivo": "termo:体力=Vida"
+      },
+      "51094": {
+        "en": "Ao usar esta habilidade, se a Vida estiver acima de &1101_sevenHp&%, consome &1101_costHp&% da Vida para fazer o projétil desta habilidade quicar uma vez",
+        "motivo": "termo:体力=Vida"
+      },
+      "51109": {
+        "en": "Ao usar esta habilidade, se a Vida estiver acima de &1102_sixHp&%, consome &1102_costHp&% da Vida para alterar a duração desta habilidade em &1102_sixTime& segundos",
+        "motivo": "termo:体力=Vida"
+      },
+      "51125": {
+        "en": "Ao usar esta habilidade, se a Vida estiver acima de &1103_sixHp&%, consome &1103_costHp&% da Vida para alterar a velocidade de movimento em &1103_sixSpeed&% durante a habilidade",
+        "motivo": "termo:体力=Vida"
+      },
+      "51160": {
+        "en": "<o>Fique parado para carregar</o>, solte após o carregamento, absorva a Vida dos inimigos ao redor uma vez e cause dano a eles (quanto maior o tempo de carregamento, maior o alcance).\nPoder de habilidade: &1203_dmg&\nTempo de carregamento: &1203_onTime& segundos\nAlcance Máximo: &1203_haloRange&\nVida absorvida de cada inimigo: &1203_hpSum&",
+        "motivo": "termo:体力=Vida"
+      },
+      "51172": {
+        "en": "O poder desta habilidade é &1203_dmg%5&\nVida absorvida &1203_hpSum%1&",
+        "motivo": "termo:体力=Vida"
+      },
+      "51375": {
+        "en": "Vida Máxima &10101_hpMaxUp&\nResistência &10101_prfDown&",
+        "motivo": "termo:体力=Vida"
+      },
+      "51377": {
+        "en": "Probabilidade de sugar sangue &1001_leechProb%1&% (válido apenas para habilidades com sugar sangue)\nRecuperação de Vida &10103_hpRestoreDown&",
+        "motivo": "termo:体力=Vida"
+      },
+      "51379": {
+        "en": "Cada 10 pontos de Vida Máxima alteram o CRIT DMG em &10105_hpToCritV&%",
+        "motivo": "termo:体力=Vida"
+      },
+      "51390": {
+        "en": "Para cada &10110_hpReduce&% de Vida perdida, a chance de sugar sangue aumenta em &10110_hpSuckUp&% (válido apenas para habilidades com sugar sangue)",
+        "motivo": "termo:体力=Vida"
+      },
+      "51391": {
+        "en": "Possuído por um demônio: quando a Vida estiver acima de 80%, o demônio consome 5% da Vida atual para lançar a habilidade Cisão, uma vez a cada 3 segundos",
+        "motivo": "termo:体力=Vida"
+      },
+      "51394": {
+        "en": "A cada &int_1|/10113_hpMaxToJnfw|f0& pontos de Vida Máxima, o alcance da habilidade muda em &10113_hpMaxToJnfw&%",
+        "motivo": "termo:体力=Vida"
+      },
+      "51409": {
+        "en": "Recupera &10206_hpRecover& de Vida toda vez que um ponto de carga é consumido",
+        "motivo": "termo:体力=Vida"
+      },
+      "51441": {
+        "en": "Vida Máxima &10403_hpMaxUp&\nAlcance da habilidade &10403_rangeDown&%",
+        "motivo": "termo:体力=Vida"
+      },
+      "51455": {
+        "en": "Ao consumir o escudo, recupera a mesma quantidade de Vida\nRecuperação de Vida &10409_hpRestoreDown&\nTaxa de sugar sangue &10409_hpSuckVDown& (válido apenas para habilidades com sugar sangue)",
+        "motivo": "termo:体力=Vida"
+      },
+      "51531": {
+        "en": "EXP obtida &30101_expUp&%\nVida Máxima &30101_luckDown&",
+        "motivo": "termo:体力=Vida"
+      },
+      "51547": {
+        "en": "Vida Máxima &30117_hpMaxUp&\nNa próxima batalha, surgirão &30117_extraEliteEnemy& inimigos de elite extras",
+        "motivo": "termo:体力=Vida"
+      },
+      "51548": {
+        "en": "Obtenha 50 Pedras Espirituais\nA próxima batalha começa com &30118_hpLeft& de Vida",
+        "motivo": "termo:体力=Vida"
+      },
+      "51552": {
+        "en": "Vida &30122_hpMaxUp&",
+        "motivo": "termo:体力=Vida"
+      },
+      "51574": {
+        "en": "Vida Máxima &11102_hpSum&\nVelocidade de ataque das invocações &11102_attSpeedSum&%",
+        "motivo": "termo:体力=Vida"
+      },
+      "51589": {
+        "en": "Ao ficar sobre as chamas, ganhe Recuperação de Vida &11109_hpRestore&",
+        "motivo": "termo:体力=Vida"
+      },
+      "51595": {
+        "en": "Vida &11115_hp&, alcance da chama &11115_fireRange&%",
+        "motivo": "termo:体力=Vida"
+      },
+      "51611": {
+        "en": "Cada &11207_hpMax& pontos de Vida Máxima alteram a Recuperação de Vida em &11207_hpBack&",
+        "motivo": "termo:体力=Vida"
+      },
+      "51626": {
+        "en": "Dano &11215_one&%\nVida Máxima &11215_two&",
+        "motivo": "termo:体力=Vida"
+      },
+      "51665": {
+        "en": "Velocidade de Movimento &11316_hpSuck&\nRecuperação de Vida &11316_hpRestore&",
+        "motivo": "termo:体力=Vida"
+      },
+      "51669": {
+        "en": "Na primeira vez em cada fase que a Vida cair abaixo de &11320_hp&%, você fica invencível por &11320_wudiTIme& segundos\nAo mesmo tempo, libera uma prisão de trovão ao redor, paralisando os inimigos atingidos por &11320_conTime& segundos",
+        "motivo": "termo:体力=Vida"
+      },
+      "51708": {
+        "en": "Vida Máxima &11409_hpMax&\nEsquiva &11409_evade&%",
+        "motivo": "termo:体力=Vida"
+      },
+      "51715": {
+        "en": "Recuperação de Vida &11416_hpMax&\nEsquiva &11416_evade&%",
+        "motivo": "termo:体力=Vida"
+      },
+      "51716": {
+        "en": "Ganhe Recuperação de Vida &11417_hpRestore& quando a velocidade de movimento atingir &11417_msp&",
+        "motivo": "termo:体力=Vida"
+      },
+      "51720": {
+        "en": "Cada esquiva altera permanentemente sua Vida Máxima em &11421_hpMax&, até &11421_hpMaxEnd& por fase",
+        "motivo": "termo:体力=Vida"
+      },
+      "51722": {
+        "en": "Quando a Vida cair abaixo de &11423_hpLost&%, ganhe um breve aumento de velocidade de movimento (pode ser acionado uma vez a cada &11423_cdWind& segundos)",
+        "motivo": "termo:体力=Vida"
+      },
+      "51767": {
+        "en": "Cada ponto de Recuperação de Vida altera a velocidade de ataque da Pequena Fada das Flores em &11605_flowerAgile&%",
+        "motivo": "termo:体力=Vida"
+      },
+      "51769": {
+        "en": "Quando um inimigo com Ferrão Venenoso morre, você recupera &11607_hpBack& pontos de Vida",
+        "motivo": "termo:体力=Vida"
+      },
+      "51835": {
+        "en": "Vida &30159_hpMaxUp&\nDano &30159_mspDonw&%",
+        "motivo": "termo:体力=Vida"
+      },
+      "51837": {
+        "en": "Vida &30161_hpMaxUp&\nAlcance da habilidade &30161_jnfwUp&",
+        "motivo": "termo:体力=Vida"
+      },
+      "51839": {
+        "en": "Vida &30163_hpMaxUp&",
+        "motivo": "termo:体力=Vida"
+      },
+      "51840": {
+        "en": "Vida &30164_hpMaxUp&\nProbabilidade de acerto crítico &30164_pfrDown&%",
+        "motivo": "termo:体力=Vida"
+      },
+      "51842": {
+        "en": "Vida &30166_hpMaxUp&\nDuração da habilidade &30166_jncxUp&%",
+        "motivo": "termo:体力=Vida"
+      },
+      "51843": {
+        "en": "Vida &30167_hpMaxUp&",
+        "motivo": "termo:体力=Vida"
+      },
+      "51844": {
+        "en": "Vida &30168_hpMaxUp&\nEsquiva &30168_evadeDown&%",
+        "motivo": "termo:体力=Vida"
+      },
+      "51845": {
+        "en": "Vida &30169_hpMaxUp&\nCRIT DMG &30169_hpRestoreDown&%",
+        "motivo": "termo:体力=Vida"
+      },
+      "51846": {
+        "en": "Vida &30170_hpMaxUp&\nVelocidade de ataque &30170_agileUp&%",
+        "motivo": "termo:体力=Vida"
+      },
+      "51963": {
+        "en": "Cada vez que você usa uma técnica de espada, lança &20302_bonusSword& Espada(s) Sem Sombra adicional(is)",
+        "motivo": "residuo:ingles"
+      },
+      "51997": {
+        "en": "Quando sua Vida estiver abaixo de &700117_ljtl&% em batalha, há uma chance de você receber ajuda de uma pessoa misteriosa.",
+        "motivo": "termo:体力=Vida"
+      },
+      "51998": {
+        "en": "Quando sua Vida estiver abaixo de &700118_ljtl&% em batalha, há uma chance de você ser ajudado pelo Rei Frango.",
+        "motivo": "termo:体力=Vida"
+      },
+      "52000": {
+        "en": "A cada &7003321_lxcs& aplicações de Sangramento, você recupera &7003321_hpRecover& pontos de Vida.",
+        "motivo": "termo:体力=Vida"
+      },
+      "52022": {
+        "en": "O bônus de duração da Barragem Trovejante agora é calculado como: Cada <g>5</g> afixos de Habilidade Mental aprendidos concedem <g>+1</g>s Duração da habilidade, até <g>20</g>s.",
+        "motivo": "termo:心法=Habilidade Mental"
+      },
+      "52028": {
+        "en": "Lâmina &10104_bladeBasUp&. Cada ponto de Lâmina altera o CRIT DMG em &10104_bladeToCritV&%.",
+        "motivo": "residuo:ingles"
+      },
+      "52035": {
+        "en": "Raiz de Água &11204_frozeBasUp&. Cada &11204_water& pontos de Raiz de Água alteram sua Recuperação de Vida em &11204_hpBack&.",
+        "motivo": "termo:体力=Vida"
+      },
+      "52039": {
+        "en": "Raiz de Madeira &11604_woodBasUp&. Cada ponto de Raiz de Madeira altera sua Vida Máxima em &11604_hpMax&.",
+        "motivo": "termo:体力=Vida"
+      },
+      "52141": {
+        "en": "Vida &400029_hpMaxUp&, Recuperação de Vida &400029_hpRestoreUp&, Resistência &400029_pfrUp&.",
+        "motivo": "termo:体力=Vida"
+      },
+      "52145": {
+        "en": "Vida &400033_hpMaxUp&, bônus de dano &400033_powerUp&%.",
+        "motivo": "termo:体力=Vida"
+      },
+      "52146": {
+        "en": "Vida &400034_hpMaxUp&, velocidade de movimento &400034_mspUp&.",
+        "motivo": "termo:体力=Vida"
+      },
+      "52148": {
+        "en": "Vida &400036_hpMaxUp&.",
+        "motivo": "termo:体力=Vida"
+      },
+      "52163": {
+        "en": "Vida &400051_hpMaxUp&.",
+        "motivo": "termo:体力=Vida"
+      },
+      "52172": {
+        "en": "Vida &400060_hpMaxUp&, Recuperação de Vida &400060_hpRestoreUp&, Resistência &400060_pfrUp&.",
+        "motivo": "termo:体力=Vida"
+      },
+      "52202": {
+        "en": "A Sorte tem &41202_luckFix&% de efeito. A Recuperação de Vida tem apenas &41202_hpRestoreFix&% de efeito.",
+        "motivo": "termo:体力=Vida"
+      },
+      "52222": {
+        "en": "Vida Máxima &210142_hpMax&; todos os atributos têm apenas &210142_efficiency&% de efeito.",
+        "motivo": "termo:体力=Vida"
+      },
+      "52224": {
+        "en": "A cada &215002_intervalTine& segundos, um cogumelo surge no campo; ao coletá-lo, você recupera &215002_hpBack& pontos de Vida.",
+        "motivo": "termo:体力=Vida"
+      },
+      "52227": {
+        "en": "Dongfang Mingxue lança automaticamente &21017_windSum& Lâminas de Vento a cada &21017_orTime&s. A velocidade de ataque tem apenas &21017_xiuzhenglv&% de efeito.",
+        "motivo": "residuo:ingles"
+      },
+      "52228": {
+        "en": "Esquiva &21017_evade&. Solte &21017_windSumTwo& Lâminas de Vento toda vez que você e suas imagens espelhadas fizerem uma esquiva bem-sucedida.",
+        "motivo": "residuo:ingles"
+      },
+      "52238": {
+        "en": "A Kua",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "52351": {
+        "en": "Diz-se que o Imortal Superior consagrado no Santuário da Alma de Batalha já percorreu os quatro mares com o Punho da Fênix e as oito direções com as Garras da Fênix. Um verdadeiro deus da luta.",
+        "motivo": "termo:仙祠=Santuário"
+      },
+      "52693": {
+        "en": "Você foi atacado pelo sol, frio e eletricidade em Dayetai, e um certo potencial foi despertado em seu corpo. Todo o seu corpo está quente e confortável.\nVida Máxima aumentada em 5%",
+        "motivo": "termo:体力=Vida"
+      },
+      "53120": {
+        "en": "Expande um campo verde por &41102_flowerField& segundos (recarga: &41102_cd& segundos). Todas as unidades no campo recuperam &41102_hpRecover&% da Vida Máxima por segundo. Invoca plantas carnívoras no campo, que devoram monstros próximos e cospem itens.",
+        "motivo": "termo:体力=Vida"
+      },
+      "53130": {
+        "en": "Domine o campo de batalha com o poder do relâmpago por &21013_time|-500|f0&s. Durante isso, você invocará um raio a cada 1 segundo, e a área de efeito da habilidade se expandirá, causando dano aos inimigos ao redor. A habilidade também paralisará os inimigos atingidos por &11320_conTime&s (ineficaz para Bestas Míticas) e seu raio &21013_range&% após cada ocorrência de dano. Sua estatística de raio de habilidade concederá à habilidade uma área de efeito adicional, e cada afixo &21013_abilitySum& Habilidade Mental aprendido também concederá a ela uma duração &21013_upTime&s adicional, até &21013_upTimeEnd|+5|f0&s.",
+        "motivo": "termo:心法=Habilidade Mental"
+      },
+      "53139": {
+        "en": "A quantidade de Vida que o personagem recupera automaticamente a cada segundo em batalha.",
+        "motivo": "termo:体力=Vida"
+      },
+      "53142": {
+        "en": "A porcentagem de bônus de dano do personagem, a maior parte do dano causado pelo personagem pode receber esse bônus de porcentagem (esse bônus é inválido para alguns danos especiais, como dano percentual à Vida, etc.).",
+        "motivo": "termo:体力=Vida"
+      },
+      "53186": {
+        "en": "Porcentagem da Vida Máxima dos inimigos em combate.",
+        "motivo": "termo:体力=Vida"
+      },
+      "53193": {
+        "en": "Crie 2 imagens espelhadas no campo de batalha por &21017_time&s. Imagens espelhadas herdam todos os efeitos do seu personagem e sofrerão danos dos inimigos. Suas Lâminas de Vento perseguirão automaticamente os inimigos durante a duração da habilidade.",
+        "motivo": "residuo:ingles"
+      },
+      "53224": {
+        "en": "Wuluo",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "53228": {
+        "en": "Wuluo",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "53229": {
+        "en": "A Kua",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "53267": {
+        "en": "Vida Máxima &410001_carrotHp&",
+        "motivo": "termo:体力=Vida"
+      },
+      "53268": {
+        "en": "Recupera &410002_carrotRecoverHP&% de Vida a cada &410002_carrotRecoverCD& segundos",
+        "motivo": "termo:体力=Vida"
+      },
+      "53430": {
+        "en": "Condição de desbloqueio: ter mais de 500 de Vida no momento da liquidação.",
+        "motivo": "termo:体力=Vida"
+      },
+      "53439": {
+        "en": "Condições de desbloqueio: ter obtido mais de 30 Habilidades Mentais no momento da liquidação.",
+        "motivo": "termo:心法=Habilidade Mental"
+      },
+      "53465": {
+        "en": "Condições de desbloqueio: ter obtido 15 Habilidades Mentais no momento da liquidação.",
+        "motivo": "termo:心法=Habilidade Mental"
+      },
+      "53467": {
+        "en": "Condições de desbloqueio: possuir o Reescrever Destino [Fusão de Golem] no momento da liquidação.",
+        "motivo": "termo:逆天改命=Reescrever Destino"
+      },
+      "53469": {
+        "en": "Condições de desbloqueio: possuir o Reescrever Destino [Flores Esplêndidas] no momento da liquidação.",
+        "motivo": "termo:逆天改命=Reescrever Destino"
+      },
+      "53479": {
+        "en": "A Vida e o dano dos monstros aumentam\n<r>Monstros especiais de elite começam a aparecer!</r>",
+        "motivo": "termo:体力=Vida"
+      },
+      "53480": {
+        "en": "A Vida e o dano dos monstros aumentam ainda mais\nMais monstros de elite poderosos",
+        "motivo": "termo:体力=Vida"
+      },
+      "53481": {
+        "en": "A Vida e o dano dos monstros são altos\nOs tipos de monstros de elite ficam mais variados!\n<r>Mais Bestas Míticas poderosas entrarão em cena</r>",
+        "motivo": "termo:体力=Vida"
+      },
+      "53482": {
+        "en": "Os monstros são extremamente ferozes, com Vida e dano altíssimos\n<r>Em algumas fases, dois monstros de elite aparecerão ao mesmo tempo</r>\n<r>As Bestas Míticas atacarão em grupo!</r>",
+        "motivo": "termo:体力=Vida"
+      },
+      "53854": {
+        "en": "Recuperar Vida",
+        "motivo": "termo:体力=Vida"
+      },
+      "54495": {
+        "en": "Libera a habilidade Lótus Radiante ao usar Habilidades Supremas de Espada. (Desbloqueia em Alma Nascente)",
+        "motivo": "residuo:ingles"
+      },
+      "54717": {
+        "en": "Dizem que, nos últimos dias, gritos estranhos de socorro vêm sendo ouvidos de tempos em tempos no Vale Caído, em {#areaName4}. Vá investigar; talvez você encontre uma oportunidade.",
+        "motivo": "id:54717 (陨幽谷=Vale Caído; resíduo 'Fire Valley')"
+      },
+      "54972": {
+        "en": "Supere contratempos e dificuldades com cinco freiras especiais, torne-se amiga e entenda suas respectivas emoções. \nAo Yao: Andar na província de Yongning pode desencadear tramas relacionadas. \nLan You: Ler o livro secreto na província de Yongning desencadeia a trama relevante. \nShuangling: Caminhar em Hua Fengzhou desencadeia tramas relacionadas. \nTremella: Vá ao Vale Caído, em Huafeng, para acionar tramas relacionadas. \nTianxiang: Depois de encontrar a província de Yongning e a província de Huafeng, a trama relevante foi finalmente desencadeada na província de Chiyou.",
+        "motivo": "residuo:ingles"
+      }
+    },
+    "RoleLogLocal": {
+      "203600": {
+        "en": "O alvo está avaliando o próprio Vigor.",
+        "motivo": "termo:精力=Vigor"
+      },
+      "320500": {
+        "en": "Pensando na saúde: sente que está com pouco Vigor e quer recuperar um pouco.",
+        "motivo": "termo:精力=Vigor"
+      },
+      "402100": {
+        "en": "Entrou por acaso na lendária Terra da Tribulação do Raio, encontrou tesouros e a proteção do Deus do Trovão. Obteve {0} (Destino).",
+        "motivo": "termo:雷劫=Tribulação do Raio"
+      },
+      "402200": {
+        "en": "Entrou por acaso na lendária Terra da Tribulação do Raio, mas foi gravemente ferido pelos raios e caiu. Obteve {0} (Destino).",
+        "motivo": "termo:雷劫=Tribulação do Raio"
+      },
+      "610312": {
+        "en": "Meu? Eu sou A Kua do Clã Kuafu.",
+        "motivo": "nome:阿夸=A Kua"
+      },
+      "610529": {
+        "en": "(A garota deve ter sido a jovem Wuluo...)",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "610623": {
+        "en": "Wuluo, por que a água está subindo tão rápido?",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "610668": {
+        "en": "O ameaçador Senhor do Sangue está com as mãos no pescoço de Bi Fang, prestes a matá-lo. Wuluo tira uma pílula e se prepara para morrer junto com o Senhor do Sangue. Yu treme de cabeça baixa, tentando vencer algo dentro da própria mente.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "610839": {
+        "en": "Ele pensa na bela Wuluo. No entanto, a raposa salvou sua vida inúmeras vezes e está prestes a morrer por causa dele. Ele se sente impotente, sem saber o que fazer.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "610869": {
+        "en": "Os pensamentos de Yu remontam a vinte anos, ele viu Wuluo dizendo para ele ir embora.",
+        "motivo": "nome:武罗=Wuluo"
+      },
+      "710015": {
+        "en": "{0} superou sucessivas Tribulações do Raio e avançou para {1}, ficando muito mais forte!",
+        "motivo": "termo:雷劫=Tribulação do Raio"
+      },
+      "710028": {
+        "en": "{0} {1} {2} superou sucessivas Tribulações do Raio e avançou para {3}, ficando muito mais forte!",
+        "motivo": "termo:雷劫=Tribulação do Raio"
+      },
+      "1011301": {
+        "en": "Gastar 50 de Vigor para invadir o território e saquear recursos?",
+        "motivo": "termo:精力=Vigor"
+      },
+      "9102837": {
+        "en": "Lembro-me de seus presentes. Aqui, pegue isso. Esta é a pena do Gudiao, e espero que possa lhe trazer boa sorte.",
+        "motivo": "nome:蛊雕=Gudiao"
+      },
+      "9200202": {
+        "en": "{0} viu um cultivador prestes a fazer o Avanço e roubou {1} sem ser notado; o cultivador morreu atingido pela Tribulação do Raio.",
+        "motivo": "termo:雷劫=Tribulação do Raio"
+      },
+      "9211051": {
+        "en": "No momento, as funções da Cabaça Mítica ainda estão em fase de testes, e alguns detalhes ainda serão aprimorados. Muito obrigado pela sua participação!",
+        "motivo": "termo:炼妖壶=Cabaça Mítica"
+      },
+      "9211052": {
+        "en": "Você escolheu o artefato Cabaça Mítica no início do jogo: ao derrotar certas bestas em batalha, você pode absorvê-las na cabaça. Depois, na tela da Cabaça Mítica, refine-as em Diabretes, que protegerão você. Em batalha, pressione F para invocar o Diabrete e lutar ao seu lado.",
+        "motivo": "termo:炼妖壶=Cabaça Mítica"
+      },
+      "10310976": {
+        "en": "De fato.",
+        "motivo": "id:10310976 (承认 = admitir; fiel ao oficial 'Indeed.')"
+      },
+      "10591610": {
+        "en": "Tentou se animar e praticar de novo a Habilidade Mental, mas, como sempre, em vão.",
+        "motivo": "termo:心法=Habilidade Mental"
+      }
+    }
+  }
+}
