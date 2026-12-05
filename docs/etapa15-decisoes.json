@@ -23,6 +23,90 @@
         "en": "Vida Máxima +80, Vigor Máximo +10, Foco Máximo +50",
         "motivo": "termo:体力=Vida"
       },
+      "545": {
+        "en": "ATK +5, Agilidade +10, Lança +5\nCom um traço do sopro do Dragão Ancião, parece ecoar um rugido de dragão a cada movimento seu.\nNos Avanços, é garantida a série de Reescritas do Destino do Inseto Seguidor (a Mente Taoísta precisa ter essa série de Reescritas do Destino).\nAo começar o jogo, é gerada uma Seita especial: a Aldeia da Montanha do Dragão.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "727": {
+        "en": "Seu cultivo estagnou. Você precisa romper o gargalo para chegar ao Refinamento de Qi Intermediário.\nVeja como romper o gargalo na página Reescrita do Destino (Tecla: J).",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "728": {
+        "en": "Seu cultivo estagnou. Você precisa romper o gargalo para chegar ao Refinamento de Qi Final.\nVeja como romper o gargalo na página Reescrita do Destino (Tecla: J).",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "729": {
+        "en": "Seu cultivo estagnou. Você precisa romper o gargalo para chegar à Fundação Intermediária.\nVeja como romper o gargalo na página Reescrita do Destino (Tecla: J).",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "730": {
+        "en": "Seu cultivo estagnou. Você precisa romper o gargalo para chegar à Fundação Final.\nVeja como romper o gargalo na página Reescrita do Destino (Tecla: J).",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "731": {
+        "en": "Seu cultivo estagnou. Você precisa romper o gargalo para chegar à Condensação de Qi Intermediária.\nVeja como romper o gargalo na página Reescrita do Destino (Tecla: J).",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "732": {
+        "en": "Seu cultivo estagnou. Você precisa romper o gargalo para chegar à Condensação de Qi Final.\nVeja como romper o gargalo na página Reescrita do Destino (Tecla: J).",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "733": {
+        "en": "Seu cultivo estagnou. Você precisa romper o gargalo para chegar ao Núcleo Dourado Intermediário.\nVeja como romper o gargalo na página Reescrita do Destino (Tecla: J).",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "734": {
+        "en": "Seu cultivo estagnou. Você precisa romper o gargalo para chegar ao Núcleo Dourado Final.\nVeja como romper o gargalo na página Reescrita do Destino (Tecla: J).",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "735": {
+        "en": "Seu cultivo estagnou. Você precisa romper o gargalo para chegar ao Espírito de Origem Intermediário.\nVeja como romper o gargalo na página Reescrita do Destino (Tecla: J).",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "736": {
+        "en": "Seu cultivo estagnou. Você precisa romper o gargalo para chegar ao Espírito de Origem Final.\nVeja como romper o gargalo na página Reescrita do Destino (Tecla: J).",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "737": {
+        "en": "Seu cultivo estagnou. Você precisa romper o gargalo para chegar à Alma Nascente Intermediária.\nVeja como romper o gargalo na página Reescrita do Destino (Tecla: J).",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "738": {
+        "en": "Seu cultivo estagnou. Você precisa romper o gargalo para chegar à Alma Nascente Final.\nVeja como romper o gargalo na página Reescrita do Destino (Tecla: J).",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "739": {
+        "en": "Seu cultivo estagnou. Você precisa romper o gargalo para chegar à Formação da Alma Intermediária.\nVeja como romper o gargalo na página Reescrita do Destino (Tecla: J).",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "740": {
+        "en": "Seu cultivo estagnou. Você precisa romper o gargalo para chegar à Formação da Alma Final.\nVeja como romper o gargalo na página Reescrita do Destino (Tecla: J).",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "741": {
+        "en": "Seu cultivo estagnou. Você precisa romper o gargalo para chegar à Iluminação Intermediária.\nVeja como romper o gargalo na página Reescrita do Destino (Tecla: J).",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "742": {
+        "en": "Seu cultivo estagnou. Você precisa romper o gargalo para chegar à Iluminação Final.\nVeja como romper o gargalo na página Reescrita do Destino (Tecla: J).",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "743": {
+        "en": "Seu cultivo estagnou. Você precisa romper o gargalo para chegar ao Renascimento Intermediário.\nVeja como romper o gargalo na página Reescrita do Destino (Tecla: J).",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "744": {
+        "en": "Seu cultivo estagnou. Você precisa romper o gargalo para chegar ao Renascimento Final.\nVeja como romper o gargalo na página Reescrita do Destino (Tecla: J).",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "745": {
+        "en": "Seu cultivo estagnou. Você precisa romper o gargalo para chegar ao Transcendente Intermediário.\nVeja como romper o gargalo na página Reescrita do Destino (Tecla: J).",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "746": {
+        "en": "Seu cultivo estagnou. Você precisa romper o gargalo para chegar ao Transcendente Final.\nVeja como romper o gargalo na página Reescrita do Destino (Tecla: J).",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
       "3015": {
         "en": "Um raro Elixir de cura distribuído apenas por anciãos e líderes de seita. Use para recuperar uma quantidade média de Vida.",
         "motivo": "termo:体力=Vida"
@@ -55,6 +139,30 @@
         "en": "Carta de Wuluo",
         "motivo": "nome:武罗=Wuluo"
       },
+      "4352": {
+        "en": "G6 Fruto da Mente Taoísta",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "4353": {
+        "en": "G5 Fruto da Mente Taoísta",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "4354": {
+        "en": "G4 Fruto da Mente Taoísta",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "4355": {
+        "en": "G3 Fruto da Mente Taoísta",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "4356": {
+        "en": "G2 Fruto da Mente Taoísta",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "4357": {
+        "en": "G1 Fruto da Mente Taoísta",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
       "4861": {
         "en": "Memórias de Wuluo",
         "motivo": "nome:武罗=Wuluo"
@@ -68,8 +176,16 @@
         "motivo": "nome:阿夸=A Kua"
       },
       "5172": {
-        "en": "Um objeto contendo as memórias felizes de Wuluo e Yu. Embora simples e saudável, contém traços divinos do Caminho Celestial. Use-o para modificar Reescrever o Destino nos reinos Fundação, Condensação de Qi e Núcleo Dourado. Um uso apenas. Se você usar este objeto na Seita, você certamente obterá informações sobre o Reescrever o Destino exclusivo da Seita como uma escolha.",
-        "motivo": "nome:武罗=Wuluo"
+        "en": "Um objeto contendo as memórias felizes de Wuluo e Yu. Embora simples e saudável, contém traços divinos do Caminho Celestial. Use-o para alterar a Reescrita do Destino nos reinos Fundação, Condensação de Qi e Núcleo Dourado. Um uso apenas. Se você usar este objeto na Seita, você certamente compreenderá a Reescrita do Destino exclusiva da Seita como uma das opções.",
+        "motivo": "nome:武罗=Wuluo; decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "5173": {
+        "en": "Um item contendo memórias do renascimento de Bi Fang, gravadas com momentos inesquecíveis. Contém vestígios divinos do Caminho Celestial. Use-o para alterar a Reescrita do Destino no reino Alma Nascente e abaixo. Um uso apenas. Se você usar este objeto na Seita, você certamente compreenderá a Reescrita do Destino exclusiva da Seita como uma das opções.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "5174": {
+        "en": "Um item contendo memórias da vida e morte de Tushan Jun e Yu, uma condensação de suas emoções emaranhadas, contém traços divinos do Caminho Celestial. Use-o para alterar a Reescrita do Destino no reino da Iluminação e abaixo. Um uso apenas. Se você usar este objeto na Seita, você certamente compreenderá a Reescrita do Destino exclusiva da Seita como uma das opções.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
       },
       "5175": {
         "en": "Um livro que Wuluo sempre carrega nela.",
@@ -271,6 +387,14 @@
         "en": "Se for verdade, então o espírito de A Kua abençoaria minha jornada e me ajudaria no Caminho Celestial. Obrigado, é bom saber.",
         "motivo": "nome:阿夸=A Kua"
       },
+      "9803": {
+        "en": "Muitos Cultivadores sonham em lutar no Torneio Imortal. Os vencedores do Torneio Imortal não só ficam famosos, como podem ganhar o raro <g>Fruto da Mente Taoísta</g>. Quer que eu explique as regras do Torneio Imortal?",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "9807": {
+        "en": "O <g>Pavilhão da Mente Taoísta</g> continua sendo o dono e guardião da <g>Árvore Divina Taoísta</g>, mas a cada 3 anos, quando a árvore frutifica, parte dos <g>Frutos da Mente Taoísta</g> precisa ser dividida com as outras seitas. O Torneio Imortal é a disputa em que as grandes seitas competem pelos <g>Frutos da Mente Taoísta</g>: quanto melhor a sua colocação, mais <g>Frutos da Mente Taoísta</g> você ganha. Tudo depende da sua força!",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
       "9968": {
         "en": "Rebaixar o próprio Reino para dissipar a Tribulação do Raio",
         "motivo": "termo:雷劫=Tribulação do Raio"
@@ -278,6 +402,10 @@
       "11133": {
         "en": "Tente persuadir A Kua",
         "motivo": "nome:阿夸=A Kua"
+      },
+      "11611": {
+        "en": "Fruto da Mente Taoísta",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
       },
       "12025": {
         "en": "Grande Elixir de Vida",
@@ -471,6 +599,50 @@
         "en": "Derrote o Gudiao e salve Tushan Yao.",
         "motivo": "nome:蛊雕=Gudiao"
       },
+      "13769": {
+        "en": "Eleve o seu Reino para <g>Fundação</g>.\nTrês formas de alcançar a Fundação:\n<g>●</g>Fundação - Céu:\nMateriais necessários: {itemLink5031726}, {itemLink5031736}, {itemLink5031746}, {itemLink5031756}, {itemLink5031766}, {itemLink5031776} e <g>3</g> tipos de <g>Tesouro do Céu e da Terra</g>.\n<g>●</g>Fundação - Terra:\nMateriais necessários: 3 quaisquer entre {itemLink5031726}, {itemLink5031736}, {itemLink5031746}, {itemLink5031756}, {itemLink5031766}, {itemLink5031776}, além de <g>2</g> tipos de <g>Tesouro do Céu e da Terra</g>.\n<g>●</g>Fundação - Mortal:\nMateriais necessários: {itemLink1011461} ou um Elixir da Fundação (Mortal) de raridade maior, além de <g>1</g> tipo de <g>Tesouro do Céu e da Terra</g>.\n\nO <g>Tesouro do Céu e da Terra</g> <y>aumenta muito</y> os seus atributos depois do Avanço. <g>Tesouros do Céu e da Terra</g> disponíveis para o Reino da Fundação:\n<g>●</g>{itemLink5081015}\n<g>●</g>{itemLink5081025}\n<g>●</g>{itemLink5081035}\n<g>●</g>{itemLink5081045}\n<g>●</g>{itemLink5081055}\n<g>●</g>{itemLink5081065}\n\nPara mais detalhes sobre o Avanço, veja a interface [Reescrita do Destino].",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "13770": {
+        "en": "Aumente seu Reino para <g>Condensação de Qi</g>.\n<g>●</g>Condensação de Qi:\nMateriais necessários: {itemLink1011471} ou um Elixir de Condensação de Qi de raridade superior, bem como <g> 4</g> tipos de <g>Tesouros do Céu e da Terra</g>.\n\n<g>Tesouros do Céu e da Terra</g> <y>aumentam muito</y> suas estatísticas após um avanço. O <g>Tesouro do Céu e da Terra</g> disponível para o Reino de Condensação de Qi:\n<g>●</g>{itemLink5081075}\n<g>●</g>{itemLink5081085}\n<g> ●</g>{itemLink5081095}\n<g>●</g>{itemLink5081105}\n<g>●</g>{itemLink5081115}\n<g>●</g>{itemLink5081125}\n<g>●</g>{itemLink5081135}\n<g>●</g>{itemLink5081145}\n\nPara mais detalhes sobre o Avanço, veja a interface [Reescrita do Destino].",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "13771": {
+        "en": "Eleve o seu Reino para <g>Núcleo Dourado</g>.\nCinco formas de alcançar o Núcleo Dourado:\n<g>●</g>Núcleo Dourado G1:\nMateriais necessários: {itemLink5031786}, {itemLink5031796}, {itemLink5031806}, {itemLink5031816}, {itemLink5031826}, {itemLink5031836} e <g>5</g> tipos de <g>Tesouro do Céu e da Terra</g>.\n<g>●</g>Núcleo Dourado G2:\nMateriais necessários: 3 quaisquer entre {itemLink5031786}, {itemLink5031796}, {itemLink5031806}, {itemLink5031816}, {itemLink5031826}, {itemLink5031836}, além de <g>4</g> tipos de <g>Tesouro do Céu e da Terra</g>.\n<g>●</g>Núcleo Dourado G3:\n1 qualquer entre {itemLink5031786}, {itemLink5031796}, {itemLink5031806}, {itemLink5031816}, {itemLink5031826}, {itemLink5031836}, além de <g>3</g> tipos de <g>Tesouro do Céu e da Terra</g>.\n<g>●</g>Núcleo Dourado G4:\nMateriais necessários: {itemLink1011531} ou um Elixir da Nuvem de raridade maior, além de <g>2</g> tipos de <g>Tesouro do Céu e da Terra</g>.\n<g>●</g>Núcleo Dourado G5:\n{itemLink1011531} ou um Elixir das Três Flores de raridade maior, além de <g>1</g> tipo de <g>Tesouro do Céu e da Terra</g>.\n\nO <g>Tesouro do Céu e da Terra</g> <y>aumenta muito</y> os seus atributos depois do Avanço. <g>Tesouros do Céu e da Terra</g> disponíveis para o Reino do Núcleo Dourado:\n<g>●</g>{itemLink5081155}\n<g>●</g>{itemLink5081165}\n<g>●</g>{itemLink5081175}\n<g>●</g>{itemLink5081185}\n<g>●</g>{itemLink5081195}\n<g>●</g>{itemLink5081205}\n<g>●</g>{itemLink5081215}\n<g>●</g>{itemLink5081225}\n<g>●</g>{itemLink5081235}\n<g>●</g>{itemLink5081245}\n\nPara mais detalhes sobre o Avanço, veja a interface [Reescrita do Destino].",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "13772": {
+        "en": "Aumente seu Reino para <g>Espírito de Origem</g>.\n<g>●</g>Espírito de Origem:\nMateriais necessários: {itemLink1011551} ou um Elixir de Transformação de Espírito de raridade superior, bem como <g> 4</g> tipos de <g>Tesouros do Céu e da Terra</g>.\n\n<g>Tesouros do Céu e da Terra</g> <y>aumentam muito</y> suas estatísticas após um avanço. O <g>Tesouro do Céu e da Terra</g> disponível para o Reino do Espírito de Origem:\n<g>●</g>{itemLink5081255}\n<g>●</g>{itemLink5081265}\n<g> ●</g>{itemLink5081275}\n<g>●</g>{itemLink5081285}\n<g>●</g>{itemLink5081295}\n<g>●</g>{itemLink5081305}\n<g>●</g>{itemLink5081315}\n<g>●</g>{itemLink5081325}\n\nPara mais detalhes sobre o Avanço, veja a interface [Reescrita do Destino].",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "13773": {
+        "en": "Eleve o seu Reino para <g>Alma Nascente</g>.\nTrês formas de alcançar a Alma Nascente:\n<g>●</g>Alma Nascente - Céu:\nMateriais necessários: {itemLink5031966} e <g>6</g> tipos de <g>Tesouro do Céu e da Terra</g>.\n<g>●</g>Alma Nascente - Terra:\nMateriais necessários: {itemLink5031976} e <g>4</g> tipos de <g>Tesouro do Céu e da Terra</g>.\n<g>●</g>Alma Nascente - Mortal:\nMateriais necessários: {itemLink1011581} ou um Elixir da Alma Nascente (Mortal) de raridade maior, além de <g>2</g> tipos de <g>Tesouro do Céu e da Terra</g>.\n\nO <g>Tesouro do Céu e da Terra</g> <y>aumenta muito</y> os seus atributos depois do Avanço. <g>Tesouros do Céu e da Terra</g> disponíveis para o Reino da Alma Nascente:\n<g>●</g>{itemLink5081335}\n<g>●</g>{itemLink5081345}\n<g>●</g>{itemLink5081355}\n<g>●</g>{itemLink5081365}\n<g>●</g>{itemLink5081375}\n<g>●</g>{itemLink5081385}\n<g>●</g>{itemLink5081395}\n<g>●</g>{itemLink5081405}\n<g>●</g>{itemLink5081415}\n<g>●</g>{itemLink5081425}\n<g>●</g>{itemLink5081435}\n<g>●</g>{itemLink5081445}\n\nPara mais detalhes sobre o Avanço, veja a interface [Reescrita do Destino].",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "13774": {
+        "en": "Aumente seu Reino para <g>Formação de Alma</g>.\n<g>●</g>Formação de Alma:\nDepois de ativar <g>todas as Almas Divinas das 5 criaturas seladas</g>, use <g> {itemLink5081996}</g> para alcançar a Formação da Alma.\n\nAs 5 <g>Almas Divinas</g> são:\n{itemLink5082016}\n{itemLink5082026}\n{itemLink5082036}\n{itemLink5082046}\n {itemLink5082056}\n\nPara mais detalhes sobre o Avanço, veja a interface [Reescrita do Destino].",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "13775": {
+        "en": "Aumente seu Reino para <g>Iluminação</g>.\nMateriais necessários: 3 <g>{itemLink5082066}</g>s combináveis, bem como <g>{itemLink1011601}</g> ou um Elixir de Iluminação de raridade maior.\n\nDepois de atingir a Iluminação, com base nas estatísticas das Almas Tao, você receberá diferentes <g>Habilidades de Campo</g>.\n\nPara mais detalhes sobre o Avanço, veja a interface [Reescrita do Destino].",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "13776": {
+        "en": "Eleve o seu Reino para <g>Renascimento</g>.\n<g>●</g>Renascimento:\nDepois de juntar 5 <g>Sementes do Submundo</g> de tipos diferentes, clique em Condensar Matriz de Coleta de Penas do Submundo na interface de Avanço e entre em ressonância com as Penas do Submundo para avançar.\n\nAs 5 <g>Sementes do Submundo</g> necessárias são:\n{itemLink5350001}\n{itemLink5350002}\n{itemLink5350003}\n{itemLink5350004}\n{itemLink5350005}\n\nPara mais detalhes sobre o Avanço, veja a interface [Reescrita do Destino].",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "13777": {
+        "en": "Eleve o seu Reino para <g>Transcendente</g>.\n<g>●</g>Transcendente:\nSuporte a Provação e obtenha <g>{itemLink5082205}</g> para avançar.\n\nAntes disso, junte <g>Ares Primordiais</g> seguindo as dicas do <b>Renascimento Final</b> para compreender e condensar o Poder Celestial.\nOs <g>Ares Primordiais</g> disponíveis para isso são:\n{itemLink5082235}\n{itemLink5082245}\n{itemLink5082255}\nDepois de juntá-los, encontre com Geomancia o tesouro {itemLink7000066} para resistir à Provação.\n\nPara mais detalhes sobre o Avanço, veja a interface [Reescrita do Destino].",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "14455": {
+        "en": "Reescrita do Destino",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "15491": {
+        "en": "Não é possível fazer o Avanço pelo Caminho Celestial, mas todas as Reescritas do Destino disponíveis após o Avanço são do nível mais alto.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
       "15505": {
         "en": "Após o seu Avanço, uma sensação de revigoramento preenche seu corpo. De repente, o Qi dentro de você se condensa em uma pequena espada voadora à sua frente. Há algumas palavras gravadas nela, mas o traço é tão leve que estão ilegíveis.",
         "motivo": "termo:体力=Vida"
@@ -478,6 +650,18 @@
       "15796": {
         "en": "Assim que você atinge o Avanço, uma tempestade irrompe acima, enviando serpentes prateadas dançando pelo céu. O ímpeto da tempestade fica mais intenso, parecendo destruir tudo. Você nunca viu uma Tribulação do Raio tão poderosa e o terror surge espontaneamente. Após a sua Avanço, você abre os olhos para ver que nenhuma mudança ocorreu ao seu redor, como se nenhuma catástrofe tivesse ocorrido. Você contempla isso e ganha Insight.",
         "motivo": "termo:雷劫=Tribulação do Raio"
+      },
+      "15845": {
+        "en": "Escolher Reescrita do Destino",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "15854": {
+        "en": "Reescrita do Destino",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "15858": {
+        "en": "Alcance este Reino para obter efeitos de Reescrita do Destino",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
       },
       "16123": {
         "en": "Quando um monstro morre, há 2% de chance de ele deixar cair uma fruta espiritual que recupera 2.400 de Vida.",
@@ -510,6 +694,10 @@
       "20227": {
         "en": "Tribulação do Raio",
         "motivo": "termo:雷劫=Tribulação do Raio"
+      },
+      "20238": {
+        "en": "Reescrita do Destino",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
       },
       "22485": {
         "en": "Alcance 100 de Raiz de Fogo.",
@@ -560,8 +748,12 @@
         "motivo": "residuo:ingles"
       },
       "22667": {
-        "en": "Este modo é <r>extremamente desafiador</r> e não é recomendado para novos jogadores.\n<r>Não é possível salvar e carregar (SL)!</r>\n(Carregar não altera os resultados do Reescrever Destino, do Leilão nem da Biblioteca de Manuais/Pavilhão dos Manuais)\n<r>As Bestas Míticas ficam muito furiosas!</r>\n(Lançam habilidades em intervalos mais curtos)\n<r>Os NPCs ficam mais fortes!</r>\n(Usam habilidades de qualidade superior; em compensação, neste modo o Pavilhão dos Manuais e a Biblioteca de Manuais oferecem manuais de alto nível com mais facilidade)\n<color=#00ffff>Monstros de algumas masmorras podem deixar cair o dobro de itens.</color>\n<color=#00ffff>(Bestas Míticas especiais deixam cair o dobro de manuais! E até 9 opções de Reescrever Destino podem aparecer ao avançar de Reino)</color>",
-        "motivo": "termo:逆天改命=Reescrever Destino"
+        "en": "Este modo é <r>extremamente desafiador</r> e não é recomendado para novos jogadores.\n<r>Não é possível salvar e carregar (SL)!</r>\n(Carregar não altera os resultados da Reescrita do Destino, do Leilão nem da Biblioteca de Manuais/Pavilhão dos Manuais)\n<r>As Bestas Míticas ficam muito furiosas!</r>\n(Lançam habilidades em intervalos mais curtos)\n<r>Os NPCs ficam mais fortes!</r>\n(Usam habilidades de qualidade superior; em compensação, neste modo o Pavilhão dos Manuais e a Biblioteca de Manuais oferecem manuais de alto nível com mais facilidade)\n<color=#00ffff>Monstros de algumas masmorras podem deixar cair o dobro de itens.</color>\n<color=#00ffff>(Bestas Míticas especiais deixam cair o dobro de manuais! E até 9 opções de Reescrita do Destino podem aparecer ao avançar de Reino)</color>",
+        "motivo": "termo:逆天改命=Reescrever Destino; decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "22671": {
+        "en": "Escolha uma Reescrita do Destino",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
       },
       "23158": {
         "en": "Vida +5%, Crit +10%",
@@ -639,6 +831,34 @@
         "en": "Ao tentar o Avanço, a Tribulação do Raio chega de repente, mas há milhares de mortais ao redor. Se você forçar o Avanço, todos eles morrerão, inocentes atingidos pela calamidade. O que você decide fazer?",
         "motivo": "termo:雷劫=Tribulação do Raio"
       },
+      "26469": {
+        "en": "Reescritas do Destino possíveis neste Avanço",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "26470": {
+        "en": "Reescritas do Destino desta Mente Taoísta",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "26865": {
+        "en": "Selecione a Reescrita do Destino que deseja excluir",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "26866": {
+        "en": "Reescritas do Destino atuais",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "26867": {
+        "en": "Selecione uma Reescrita do Destino abaixo de {0}",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "26868": {
+        "en": "Excluir a Reescrita do Destino {0}?",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "26869": {
+        "en": "Selecione uma Reescrita do Destino para substituir {1} (obtida em {0})",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
       "27018": {
         "en": "Desafiado por quem detém o primeiro Título Taoísta",
         "motivo": "termo:道号=Título Taoísta"
@@ -651,6 +871,34 @@
         "en": "A cada &91072_htjg&s, gera uma poça gélida sob os pés de um inimigo aleatório, causando &91072_pgwl& de dano por segundo aos inimigos na área e alterando a Agilidade deles em &91072_jsbl&%. Quando um aliado causa dano a um inimigo dentro da poça, ele recupera &91072_hftl& de Vida (intervalo: &91072_hfjg&s).",
         "motivo": "termo:体力=Vida"
       },
+      "32342": {
+        "en": "Pode obter uma Reescrita do Destino após o Avanço",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "32343": {
+        "en": "Reescritas do Destino desta Mente Taoísta",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "32344": {
+        "en": "Nenhuma Reescrita do Destino no momento",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "32502": {
+        "en": "Ao fazer o Avanço, a série de Reescritas do Destino do Inseto Seguidor sempre aparecerá.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "32991": {
+        "en": "A fruta cai no chão e inesperadamente brota raízes e dá um pequeno fruto: é claramente um G6 Fruto da Mente Taoísta!",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "33100": {
+        "en": "Você derrota o monstro e, de repente, um Fruto da Mente Taoísta e Pedras Espirituais aparecem ao seu redor, um de cada lado. Você planeja...",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "33200": {
+        "en": "Quero Fruto da Mente Taoísta",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
       "33360": {
         "en": "Lista de Títulos Taoístas",
         "motivo": "termo:道号=Título Taoísta"
@@ -659,6 +907,58 @@
         "en": "Desafie e derrote o Grande Ancião, que tomou elixires que <r>aumentaram muito</r> sua Vida Máxima, para ser promovido a {1}.",
         "motivo": "termo:体力=Vida"
       },
+      "34234": {
+        "en": "Ao fazer o Avanço aqui, você pode compreender a Reescrita do Destino exclusiva da Seita",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "34235": {
+        "en": "Você já obteve a Reescrita do Destino exclusiva da Seita e não poderá obtê-la neste Avanço",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "34473": {
+        "en": "Os prodígios têm sua própria compreensão e busca do Tao Celestial e, quando eles rompem os reinos, podem compreender uma Reescrita do Destino. Eles são gigantes entre os homens.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "34780": {
+        "en": "Este é o Pavilhão dos Espíritos da Seita. Aqui você pode fazer o Avanço de Reino. Avanços feitos na Seita podem gerar Reescritas do Destino especiais. Como esta.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "34782": {
+        "en": "Esta é a Reescrita do Destino especial que obtive no meu Avanço: Lago do Aguaceiro. Da mesma forma, você também pode obter vários efeitos únicos de Reescrita do Destino da Seita ao fazer um Avanço aqui.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "35144": {
+        "en": "Avance para o próximo Reino no Pavilhão dos Espíritos para obter a Reescrita do Destino exclusiva da Seita.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "35627": {
+        "en": "Sugira qual Reescrita do Destino {0} deve escolher no próximo Avanço.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "35740": {
+        "en": "A Mente Taoísta está em seu estado inicial, recém-nascida, e já pode obter Reescritas do Destino.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "35759": {
+        "en": "Nenhuma Mente Taoísta condensada no momento. Continuar o Avanço não concederá uma Reescrita do Destino. Continuar?",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "36394": {
+        "en": "Um Avanço aqui garante a série de Reescritas do Destino do Dragão Seguidor",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "36416": {
+        "en": "1. As Reescritas do Destino da série Dragão Seguidor ganham efeitos totalmente novos ao serem imersos em diferentes níveis da Fonte da Escama Verde.\n2. Gastar certa quantidade de recursos da Seita aprimora a Fonte da Escama Verde.\n3. Ao atingir certo nível, a Fonte da Escama Verde ganha efeitos especiais misteriosos.\n4. Na Fonte da Escama Verde, você pode clicar nas Reescritas do Destino da série Dragão Seguidor para interagir e fortalecer o vínculo. Você ganha 1 interação a cada 2 meses e pode acumular até 3.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "36419": {
+        "en": "Ao elevar o nível da Fonte da Escama Verde, a série de Reescritas do Destino do Inseto Seguidor ganha novos efeitos.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "36547": {
+        "en": "Esta Seita não tem Reescrita do Destino",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
       "36576": {
         "en": "Volume 3\n\n\n　　　　Autor Wayfarer | \"A inteligência informou que a onda de bestas vai estar aqui em cinco dias. Mang, agora que você estabeleceu um Guardião, você deve ir com a equipe e ajudar os discípulos da Seita a capturar uma besta apropriada.\" O líder da seita falou em um tom contido. \"Eu entendo\"\ndisse o jovem respeitosamente e sem qualquer falta de determinação. \"Pai.\nO Guardião de Mang é muito fraco. Como você pode suportar que ele repele a onda de feras?\" A ligação veio de uma jovem que saiu correndo de lado e parecia afobada.\n\"Jovem Zao, você se tornou muito independente para o seu próprio bem. Como você ousa falar com o líder da seita assim!?\" exigiu o Élder Wang, prontamente encerrando o assunto em nome do Líder da Seita. \"Eu... eu fui insolente...\"\nA jovem pareceu abalada com isso e se acalmou. | \"Você não deve culpar seu pai. Afastar bestas, a arte de treiná-las, essas coisas nos ajudam a subjugar esses monstros. É isso que garante a sobrevivência da Aldeia da Montanha das Bestas. Este é o caminho de nossa Seita e não pode ser desafiado\" disse outro idoso com voz lenta e frágil. \"Irmã, se eu não treinar monstros, como vou ficar mais forte?\nTenho que seguir as ordens da Seita sobre isso. Você não precisa se preocupar comigo\", acrescentou o jovem, vendo a situação. | \"Irmãos, sinto que algo não está certo aqui.\" No sopé da montanha, essa objeção veio, de todas as pessoas, do homem em traje amarelo, cujas sobrancelhas estavam franzidas. \"Irmão Qian, você é o orgulho da Seita, e podemos nos manter, com certeza.\nCom todos nós trabalhando juntos, não há nada que possa nos parar. Quando chegar a hora, teremos feras magníficas para presente à Seita. Vai ser perfeito!\" O homem de amarelo ainda estava cercado de seguidores. \"A única coisa é que meu irmão tigre tem tremido nos últimos dias. Como se...\"\nO homem de amarelo parecia inquieto, quase preocupado. \"Qian, cuidado! Tem uma cobra voadora vindo em nossa direção!\" gritou um dos seguidores, e de uma vez, todos eles chamaram seus Guardiões.\n| \"Rugido!\" A cena era caótica enquanto as pessoas recitavam encantamentos, os Guardiões travavam combate com as feras.\n\"Não... Não, isso é ruim! Esses monstros são algo desconhecido!\"\nOs olhos do homem vestido de amarelo brilharam enquanto ele parecia confirmar sua própria teoria. \"Tosse, tosse... Como...? Um jovem monstro de baixo nível como esse? Como pode ser tão forte...?\"\nEles haviam despachado apenas alguns dos monstros menores e todo o grupo já estava exausto. \"Agh ... Salve-me, Qian ...\" Neste momento, a cobra voadora lutou para cima e acertou um golpe severo em um dos discípulos com sua cauda.\n| \"Esses monstros estão fora de controle. Mal estamos nos segurando contra esses brutos. Não podemos esperar nos sair bem contra os que estão mais à frente. Pessoal, é hora de recuar! Vamos, irmão tigre!\" O homem de amarelo montou em seu tigre roxo e saiu correndo sem olhar para trás. \"Salve... Salve-me... Qian... Não... Não me deixe aqui... Eu...\"\nO discípulo que havia sido atingido pela cobra voadora agora estava se sentindo desesperado enquanto ele assistiu Qian fugir de cena com seus seguidores a reboque.\n...\n\"É assim que ele trata essas pessoas?\" O jovem apareceu atrás de uma árvore e, ao seu lado, a sempre crescente lagarta Mao estava absorvendo vorazmente a energia monstruosa de uma das feras mortas.\n| Vendo seu colega caído ferido e chorando no chão, os sentimentos de inimizade do menino em relação a ele pareceram diminuir. \"Mang... Mang, por favor... Salve-me...\"\nexclamou o discípulo, uma centelha de esperança reacendendo dentro dele quando viu seu colega se aproximar dele. A memória de ter intimidado aquele colega não tinha relevância agora enquanto ele gritava para ele. \"Mao. Ataque!\" gritou o menino em voz alta.\nO vento soprou, as folhas caíram, mas o Guardião do menino não estava à vista.\nMao provavelmente ainda estava se alimentando de energia e tão concentrado nisso que nem ouviu a si mesmo sendo convocado.\nPercebendo isso, a vontade de lutar do menino aumentou. Seu par estava em perigo mortal, não havia tempo a perder e ele só tinha a si mesmo para confiar. | O menino correu direto para a cobra, que soltou um grito alto e balançou o martelo com a cauda bem na cabeça do menino.\nSuas ações eram tão incomparavelmente ferozes que o menino ficou apavorado. Ele queria virar o corpo para se esquivar, mas o martelo já estava a centímetros dele.\nNesse momento, a lagarta gigante ergueu a cabeça. Vendo o menino em perigo, Mao correu para o local furiosamente e, no momento mais crítico, sentiu algo se partir dentro de seu corpo.\nNo momento seguinte, tudo entre o céu e a terra brilhou diante dele, e uma força sobrenatural de repente explodiu de seu corpo. Isso chamou a atenção de todos os outros monstros. | Os monstros foram dominados pelo pavor e se espalharam em todas as direções, em pânico.\nO corpo de Mao agora estava completamente reto. Dois chifres cresceram em sua cabeça e uma barba cresceu em seu queixo. O brilho de seus olhos era como o de um governante poderoso.\nApenas alguns momentos nesta forma, no entanto, e Mao de repente caiu no chão exausto, voltando à sua forma de inseto. Na próxima vez que ele viu o menino, ele estava inconsciente por algum tempo.\nA garota ficou de um lado da cena em choque total. | Incontáveis discípulos feridos que fugiram do local estavam observando de longe, e um após o outro começaram a aplaudir.\n\"Você pode acreditar no quão poderosa é a habilidade final de Han? Aquela Guardiã Serpente Espiritual dela fez os monstros fugirem em um ataque de raiva, como se o céu tivesse concedido um talento especial a ela!\" Quem quer que tenha gritado isso, o grito foi seguido por uma compreensão gradual entre a multidão.\n\"Viva Han! Viva Han!\" todos eles choraram mais e mais.\n",
         "motivo": "residuo:ingles"
@@ -666,6 +966,146 @@
       "36577": {
         "en": "Volume 4\n\n\n　　　　Autor Wayfarer | \"Aldeia da Montanha das Bestas! Sua geração interagiu com feras. Você usou magia para controlá-los. Você usou o poder deles para treinar. Isso é pura heresia e uma desgraça para os Cultivadores de nosso mundo!\" A condenação veio de fora do vilarejo nas montanhas, onde inúmeros navios se aproximaram do ar, bloqueando o céu. Ele soou por toda a aldeia a quilômetros de distância. \"Essas bestas causaram grande terror.\nEles destruíram seitas e prejudicaram o povo. Não pode haver justificativa para você tratá-los como companheiros!\" soou uma voz idosa. \"Apenas um inseto como este é muito perigoso para ser deixado.\nDecidimos que é justo nos unirmos para eliminá-lo. Peço que você não resista e desista de sua prática pela vida das pessoas comuns. Dessa forma, você terá um fim respeitável\", gritou uma pessoa idosa com uma majestade celestial. | \"Pessoal, esta banda etérea destruirá Aldeia da Montanha das Bestas em questão de horas!\" A mulher que gritou tinha um comportamento suave e elegante, mas suas palavras estavam cheias de desespero.\n...\n\"O destino de nosso vilarejo está selado. Só estaríamos jogando fora nossas vidas se tentássemos lutar contra eles... Ouçam-me, discípulos. Abandonem suas práticas. Desistam de seus Guardiões. Fujam por suas vidas!\" Este foi o comando final do líder da seita, que ficou no palco das artes marciais e suspirou enquanto falava. \"Líder da seita, você...\"\nOs discípulos estavam hesitantes | \"Eu vivi minha vida na Aldeia da Montanha das Bestas. Pretendo passar a vida após a morte aqui também. É em minhas mãos que a longa história desta aldeia chegou ao fim. Se eu fugir com minha própria vida, vou ser incapaz de enfrentar nem o ancestral nem o líder da seita na vida após a morte!\" O líder da seita de repente parecia resoluto, encarando as naves no céu com pavor em seu coração.\n\"Defina o líder...\" A multidão de discípulos havia se decidido. Os muitos anos sendo cuidados sozinhos os deixaram gratos demais para partir agora. \"Kabum!\"\nUm estrondo estrondoso vindo do ar deixou claro para os discípulos que o que se aproximava deles do ar possuía um poder incrível, e eles não tinham força entre eles para resistir a isso. | \"Senhor Meng, o povo da Aldeia da Montanha das Bestas tem sido sábio. Quase todos eles desistiram da prática e deixaram a Seita\", relatou um homem ajoelhado no meio do salão principal dos navios mais luxuosos. \"De fato... Espere.\nQuase todos? Quem ainda está na Seita?\" Foi um homem de meia-idade sentado no corredor quem fez a pergunta, sua expressão mudando ao fazê-lo. \"Senhor Meng, três ainda estão na seita:\no líder da seita, um menino e uma menina\", disse o homem ajoelhado cuja voz não vacilou. \"Hm...\nSe eles não têm intenção de sair, então eles devem estar determinados a ir para baixo com o Líder da Seita. Prossigam, Imortais Etéreos.\" O homem de meia-idade acenou com a cabeça levemente e então fechou a mão em Punho. | Com isso, seu mundo abaixo foi banhado em luz. As tropas prepararam suas espadas e se fortaleceram.\nAo mesmo tempo, as nuvens começaram a rolar, a chuva começou a cair e os raios começaram a cair. O céu que apenas um momento atrás era de um azul claro ficou escuro em um piscar de olhos.\n\"Rugido!!!\"\nUma sombra esguia voou pelo céu e penetrou nas nuvens. \"É... um dragão!\"\nOs Cultivadores a bordo da nave logo estavam em total desordem. \"E isso é...\nÉ uma pessoa lá em cima!\"\nA multidão justa ficou toda abalada ao ver um dragão na vida real, e seu líder, Meng, cujas habilidades eram ainda mais refinadas... Ele notou que era uma pessoa que estava em cima do dragão. | \"Mang...\"\n\"Ele é mesmo...\"\nDe volta ao vilarejo, o garoto que estava com o líder da seita e a garota havia desaparecido, e os outros dois agora olhavam em estado de choque para o céu.\n...\n\"Senhor Meng, este é realmente um dragão em carne e osso. Podemos ter que engolir nosso orgulho nesta ocasião ...\" disse um idoso em trajes brancos que também estava sentado no salão principal. O idoso contou alguns Dedos e soltou uma pequena risada. \"...\"\nO resto da multidão ainda estava pasmo com a visão à sua frente e ainda não havia reagido.\n\"Mestres de dragões, nós subalternos estamos fora de nosso alcance. Esperamos que você nos perdoe!\" Em um instante, o homem de meia-idade já estava no topo de uma torre do navio, sua voz ecoando claramente pela multidão. | Bastou a pessoa no dragão levantar gentilmente a mão para que os Imortais Etéreos desmoronassem. \"Nós, subordinados, agradecemos por nos poupar!\"\nO homem no corredor era tão capaz quanto sensato, mas ele entendeu que o povo do dragão que exterminou o grupo de espadas havia deixado para ele um caminho para a sobrevivência, caso contrário, sob seu próprio poder, e com esse movimento, todos os\nCultivadores justos teriam perecido. | Vários dias depois.\n- Mango, você está bem? a jovem perguntou com uma voz clara e ansiosa.\nO menino se mexeu lentamente, olhando pela janela para o sol quente. Ele sorriu finalmente quando viu a jovem.\n\"Antes de nos deixar, ele disse que queria que o título de Líder da Seita fosse passado para você...\"\nO rosto da garota era melancólico, mas havia felicidade misturada ali agora que o caos havia chegado ao fim.\nDepois disso, a placa da Aldeia da Montanha das Bestas foi retirada e substituída por uma que dizia \"Aldeia da Montanha do Dragão\".\n",
         "motivo": "residuo:ingles"
+      },
+      "36743": {
+        "en": "Você examina o corpo de perto e examina as marcas. Depois de vários exames, você nota um Fruto da Mente Taoísta de cor feia e uma carta amassada no corpo.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "36746": {
+        "en": "Cansado de morrer com um golpe só no Torneio Imortal?\n\nFrustrado de ver o seu Fruto da Mente Taoísta, conquistado a duras penas, ser roubado com tanta frequência?\n\nO Fruto da Mente Taoísta do Sábio Tianbao é de alta qualidade e tem preço justo, perfeito para a longa estrada do treinamento.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "36747": {
+        "en": "\"Você teria que ver para acreditar! Este tesouro raro de um Fruto da Mente Taoísta está sendo vendido por um ótimo preço hoje. 800 Pedras Espirituais, 50 gramas. 3000 Pedras Espirituais, meio quilo! sua nobreza!\" Os gritos vêm de alguém que parece ser um Cultivador, com vários outros Cultivadores ao redor sussurrando uns para os outros sussurrando fervorosamente.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "36749": {
+        "en": "Você é surdo ou cego? Aquilo é Fruto da Mente Taoísta, sabia? Normalmente só os quatro primeiros do Torneio Imortal conseguem. Vale uma fortuna!",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "36753": {
+        "en": "Observando a cena por algum tempo, eles veem muitos Cultivadores pegarem as Pedras Espirituais e competirem entre si pelo Fruto da Mente Taoísta do Sábio Tianbao.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "36754": {
+        "en": "Não demora muito para o sábio Tianbao reconhecê-lo, após o que ele insiste: \"Você, senhor, exala o valor de alguém que também pode ser prodígio. Por que não aproveitar esta oportunidade e comprar alguns Frutos da Mente Taoísta e já se preparar para elevar o seu cultivo no futuro?\"",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "36755": {
+        "en": "Isso é exatamente o que eu espero fazer. Vou levar este Fruto da Mente Taoísta aqui mesmo!",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "36756": {
+        "en": "\"Hahaha. Que bom!\" O sábio Tianbao entrega o Fruto da Mente Taoísta e parece aceitar suas pedras espirituais sem nem mesmo pensar nisso.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "36784": {
+        "en": "Hahaha. Que grande Pavilhão da Mente Taoísta! Você desenterra os corpos dos prodígios e forja o Fruto da Mente Taoísta dessa maneira. Tantos Cultivadores atormentados. Tantos corações para punir!",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "36865": {
+        "en": "Você se senta de pernas cruzadas e pondera sobre as maravilhas da Semente Taoísta. Você ganhou Entendimento na Mente Taoísta, e também obteve uma chance de refazer sua Reescrita do Destino!",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "36880": {
+        "en": "Você se senta de pernas cruzadas e pondera sobre as sutilezas da Semente Taoísta. Você ganhou Entendimento na Mente Taoísta, e também obteve uma chance de refazer sua Reescrita do Destino!",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "36885": {
+        "en": "Sua doninha imunda. Como você ousa tentar vender Fruto da Mente Taoísta envenenado para mim!",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "36887": {
+        "en": "Amigos, o filho do meu vizinho comeu um desses Frutos da Mente Taoísta. Ele está doente dos dois lados há três dias e três noites. Não podemos tolerar isso!",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "36891": {
+        "en": "O sábio Tianbao vendendo Frutos da Mente Taoísta não é o mesmo sábio Tianbao que você conhece como cartomante. Eu imploro que você conheça seu verdadeiro inimigo e não caia na armadilha dele.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "36922": {
+        "en": "O primeiro e único. Nós, o Pavilhão da Mente Taoísta, fomos vitoriosos na batalha. Com o fim do Templo Quebra-Mente, o número de Frutos da Mente Taoísta que podem ser distribuídos no Torneio Imortal terá um aumento significativo. Este é um grande benefício para o mundo dos Cultivadores.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "36935": {
+        "en": "Embora este pássaro tenha uma aparência estranha, é rápido como um raio. Ele pode viajar 10.000 milhas em um dia e encontrar o Fruto da Mente Taoísta que cresce naturalmente no deserto. Apenas as pessoas próximas ao Pavilhão da Mente Taoísta são dignas de possuí-lo.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "36943": {
+        "en": "Receio que isso não foi suficiente para abalar o Torneio Imortal, mas eles também serão muito afetados. Tenho certeza que não vão poder ter muitos Frutos da Mente Taoísta, hahaha!",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "36952": {
+        "en": "Esta besta tem um traço da linhagem divina. Ele pode se mover como um raio e devorar Mentes Taoístas escolhidas pelo Céu para transformá-las em Frutos da Mente Taoísta. No entanto, este é um movimento caro e só pode ser usado de vez em quando.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "37005": {
+        "en": "Fruto da Mente Taoísta de Cor Estranha",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "37006": {
+        "en": "Você encontra um Fruto da Mente Taoísta de Cor Estranha no corpo do prodígio. Há manchas escuras em volta, e a parte mordida claramente apodreceu. Não é algo com que se brinca, muito menos para comer.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "37008": {
+        "en": "Você encontra uma carta no corpo. Ele foi amassado, mas você ainda pode ver a escrita, e parece ter um uso como um recipiente de Frutos da Mente Taoísta.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "37015": {
+        "en": "Cansado de ser morto num golpe por inimigos fortes no Torneio Imortal?\n\nFrustrado com quanto seus Frutos da Mente Taoísta custam suor?\n\nOs Frutos da Mente Taoísta do Sábio Tianbao são de alta qualidade por um preço justo, ideais para o longo caminho do cultivo.\n\nÀ venda daqui a três meses. Fique atento!",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "37071": {
+        "en": "Você infunde Energia na placa de jade na palma da mão. Uma luz branca ofuscante brilha dela, e muitos Frutos da Mente Taoísta flutuam. Parece que a placa de jade vai transferir o Fruto da Mente Taoísta para você desde que pague Pedras Espirituais suficientes. Mas a placa de jade está vibrando com o impacto da Energia <b>e parece que não vai resistir a nenhuma escolha que você fizer</b>.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "37072": {
+        "en": "Você infunde Energia na placa laqueada em sua Palma. Uma luz negra ofuscante brilha a partir dele, e muitos Frutos da Mente Taoísta flutuam. Parece que a placa laqueada transferirá o Fruto da Mente Taoísta para você, desde que você sacrifique um ano de sua vida. No entanto, a placa laqueada está vibrando sob o impacto da Energia <b>e parece que não sobreviverá a qualquer escolha que você fizer</b>.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "37073": {
+        "en": "Você fez o que ele pediu, e vários Frutos da Mente Taoísta caem em suas mãos enquanto a placa de jade se quebra em cinzas que desaparecem no ar.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "37075": {
+        "en": "Você fez o que ele pediu, e vários Frutos da Mente Taoísta caem em suas mãos enquanto a placa laqueada se desfaz em cinzas que desaparecem no ar.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "37107": {
+        "en": "Outra pessoa vestida de preto tira um punhado de Frutos da Mente Taoísta de seu bolso interno, os enfia na boca de Yangze, obriga-o a engolir todos e dá um tapa em sua cabeça, derrubando-o imediatamente.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "37113": {
+        "en": "As duas pessoas vestidas de preto foram embora. O líder dos bandidos está caído no chão, com um buraco na testa. Sua sacola cheia de tesouros roubados recentemente está ao lado dele, e vários Frutos da Mente Taoísta estão espalhados no chão, dos quais ele não terá chance de desfrutar.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "37140": {
+        "en": "Você chega à Caverna Ilusória, afastando uma rocha gigante que bloqueia sua entrada, e encontra dois Frutos da Mente Taoísta e um conjunto de manto preto e véu dentro...",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "37249": {
+        "en": "\\\"Cento e vinte quilômetros ao norte há uma montanha chamada Monte Shangshen. É rica em rochas, mas nenhuma grama ou árvore sobrevive lá. No sopé há aveleiras e cardos, e os cervos brancos são as feras principais. Danghu, a ave principal de lá, parece um faisão e voa usando a barba como asas. Comer a sua carne previne a cegueira.\\\" Clássico das Montanhas: Oeste.\nMuito sensível ao cheiro da Mente Taoísta. Às vezes encontra Fruto da Mente Taoísta para o dono. (No máximo uma vez por ano.)",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "37250": {
+        "en": "\\\"Trezentos quilômetros ao sul há uma montanha chamada Monte Gufeng. É rica em ouro e jade, mas nenhuma grama ou árvore sobrevive lá. Há uma fera que parece uma raposa com asas e grasna como um ganso selvagem. Chama-se Bibi e acredita-se que anuncia uma seca severa.\\\" Clássico das Montanhas: Leste.\nTem certa chance de converter em Fruto da Mente Taoísta um cultivador morto pelo dono. (No máximo uma vez por ano.)",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "37268": {
+        "en": "Muito sensível ao cheiro da Mente Taoísta. Às vezes encontra Fruto da Mente Taoísta para o dono. (No máximo uma vez por ano.)",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "37269": {
+        "en": "Tem certa chance de converter em Fruto da Mente Taoísta um cultivador morto pelo dono. (No máximo uma vez por ano.)",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "37298": {
+        "en": "<g>O Pavilhão da Mente Taoísta cresceu em tamanho e força, e o número de Frutos da Mente Taoísta dados como recompensa no Torneio Imortal aumentou.</g>",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "37299": {
+        "en": "<r>O Pavilhão da Mente Taoísta sofreu um revés, e o número de Frutos da Mente Taoísta dados como recompensa no Torneio Imortal diminuiu.</g>",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
       },
       "37543": {
         "en": "Lance uma Algema do Osso da Alma com alcance &794188_ddsc& para a direção alvo e desabilite os movimentos dos inimigos atingidos por &794188_cxsj&s. Ganhe um Escudo de Ossos ao seu redor ao mesmo tempo, causando &794188_shwl|x3|f0& de dano a cada segundo aos inimigos dentro de sua área de efeito por &794188_xgsj&s. Enquanto o Escudo de Ossos durar, o dano recebido por você será limitado a &794188_jmsh&.",
@@ -687,6 +1127,30 @@
         "en": "Machado: MATAR! Vou matar todos os seres vivos, em todos os cantos do mundo!\n\nEscudo: Pecador, você não conhece nada além de matança. Eu não vou ver isso feito.\n\nAxe: ... Vou te cortar ao meio! AO MEIO!\n\nEscudo: Criatura imprudente. Você poderia fazer qualquer coisa além de matar?\n\nMachado: Então o que é você? Vou esmagá-lo em cinzas e espalhá-los completamente!",
         "motivo": "residuo:ingles"
       },
+      "42749": {
+        "en": "Uma lembrança que sela as mentes indomáveis de Xingtian nela. Você podia sentir sua luta entre matar e perdoar, bem como uma pitada do poder celestial da Lei. Use-o para alterar a Reescrita do Destino do reino Renascimento e abaixo, disponível para 1 uso.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "43060": {
+        "en": "A Reescrita do Destino selecionada vai substituir a que está atualmente no Pavilhão dos Espíritos da sua Seita. Para obtê-la, faça o Avanço no Pavilhão dos Espíritos. (A Reescrita do Destino não está disponível para seitas especiais, como a Aldeia da Montanha do Dragão e as seitas de Chi You.)",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "43064": {
+        "en": "Tesouro do Reino Místico séculos atrás. Eles são uma coleção de artes marciais secretas dominadas por seitas antigas. Palavras borradas como \"Salão dos Espíritos Divinos\" e \"Dúzias de Milhares de Artes Milagrosas\" estão escritas na página de título, mas seu índice está praticamente ilegível. Há apenas uma dúzia de capítulos que permanecem legíveis neles. Algumas lendas dizem que o antigo reino místico é um lugar incrível cheio de tesouros esotéricos, e seitas famosas no mundo antigo sempre lutaram umas contra as outras por eles. A batalha deles causou enormes baixas, mas o reino está longe de ser encontrado agora - talvez exista apenas em rumores e histórias.\n\nEste item é extremamente raro, uma vez compreendido pelo <g>Líder da Seita</g>, permite substituir a <g>Reescrita do Destino</g> do Pavilhão dos Espíritos da sua Seita.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "43065": {
+        "en": "Selecionar esta Reescrita do Destino?",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "43071": {
+        "en": "Reescrita do Destino da Seita substituída!",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "43073": {
+        "en": "Sua Seita atual não pode obter Reescritas do Destino",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
       "43297": {
         "en": "Espírito do Gudiao",
         "motivo": "nome:蛊雕=Gudiao"
@@ -694,6 +1158,34 @@
       "43579": {
         "en": "Sopro do Gudiao",
         "motivo": "nome:蛊雕=Gudiao"
+      },
+      "43621": {
+        "en": "Chance de obter <o>Frutos da Mente Taoísta</o> ao se aventurar no mundo.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "43622": {
+        "en": "Maior chance de obter <o>Frutos da Mente Taoísta</o> ao se aventurar no mundo.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "43623": {
+        "en": "Chance muito maior de obter <o>Frutos da Mente Taoísta</o> ao se aventurar no mundo.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "43725": {
+        "en": "Aumenta a chance de a equipe obter <o>Frutos da Mente Taoísta</o> ao se aventurar no mundo.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "43726": {
+        "en": "Aumenta bastante a chance de a equipe obter <o>Frutos da Mente Taoísta</o> ao se aventurar no mundo.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "43727": {
+        "en": "Aumenta a quantidade de <o>Frutos da Mente Taoísta</o> obtidos pela equipe ao se aventurar no mundo.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "43728": {
+        "en": "Aumenta bastante a quantidade de <o>Frutos da Mente Taoísta</o> obtidos pela equipe ao se aventurar no mundo.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
       },
       "43820": {
         "en": "Chance de obter <o>Sopro Condensado do Gudiao</o> ao se aventurar no mundo.",
@@ -706,6 +1198,14 @@
       "43892": {
         "en": "Sopro Condensado do Gudiao. Velocidade de Custo de Vigor -10%.",
         "motivo": "nome:蛊雕=Gudiao"
+      },
+      "43902": {
+        "en": "\\\"O Caminho Imortal estima os que vivem, e todas essas vidas estimadas podem ser imortais.\\\" Você se surpreende ao ver o Sábio Tianbao vindo na sua direção, mas o Sábio parece tranquilo. Ele balança o espanador e pergunta sorrindo: \\\"Encontrei o seu Diabrete outro dia, e ele me roubou dois Frutos da Mente Taoísta. Agora o meu baú está meio vazio. O que acha disso?\\\"",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "43903": {
+        "en": "Tianbao pega vários Frutos da Mente Taoísta e diz: \"Meu amigo, obrigado por sua apreciação! E você sabe que sou generoso.\"",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
       },
       "44124": {
         "en": "<o>Pressione F</o> para invocar a forma verdadeira do seu Diabrete!\n\nQuando a Vida de uma Besta Mítica estiver baixa, a Cabaça Mítica vai marcá-la. Então <o>pressione E</o> para absorvê-la na Cabaça Mítica. Quanto menor a Vida da besta, maior a chance de sucesso.",
@@ -735,9 +1235,25 @@
         "en": "Esta Besta Mítica pode ser absorvida pela Cabaça Mítica",
         "motivo": "termo:炼妖壶=Cabaça Mítica"
       },
+      "46214": {
+        "en": "Vida Máxima +2%. Se fizer um Avanço enquanto tiver este Destino, você desbloqueia Reescritas do Destino especiais de alquimista.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
       "46563": {
-        "en": "Novo enredo de Reescrever Destino",
-        "motivo": "termo:逆天改命=Reescrever Destino"
+        "en": "Novo enredo de Reescrita do Destino",
+        "motivo": "termo:逆天改命=Reescrever Destino; decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "46567": {
+        "en": "Bem, sim. O Élder Yao disse que uma vez que você se senta na Sala Reclusa do Mestre por um tempo, você pode sentir a maior tranquilidade. Se você tentar fazer o Avanço sob essa condição, poderá até compreender Reescritas do Destino especiais. Eu me pergunto se suas palavras estão certas. Além do mais, nossos mestres meditaram lá por sessenta anos, e uma sugestão de suas percepções ainda está na Sala agora!",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "46574": {
+        "en": "Quando você faz Avanço com o destino de <r>Visão do Alquimista</r> ativo em você, você pode obter <r>Reescritas do Destino</r> especiais de alquimista. Se o Destino desaparecesse, você poderia recuperá-lo sentando-se na Sala Reclusa do Mestre para meditar. Enquanto isso, se você tiver algum <r>Receitas de Elixir que podem ser atualizadas ou aprendidas</r>, você pode retornar à Sala Reclusa do Mestre para executar a ação de acordo.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "46661": {
+        "en": "Chance de encontrar materiais para artefatos e espíritos de artefatos, Frutos da Mente Taoísta, material inovador para cultivadores, itens especiais para Diabretes da Cabaça, etc.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
       },
       "46662": {
         "en": "Marque para a Cabaça Mítica absorver as bestas automaticamente na batalha",
@@ -756,8 +1272,16 @@
         "motivo": "nome:蛊雕=Gudiao"
       },
       "47021": {
-        "en": "O jogador avança de Reino instantaneamente e obtém um Reescrever Destino específico",
-        "motivo": "termo:逆天改命=Reescrever Destino"
+        "en": "O jogador avança de Reino instantaneamente e obtém uma Reescrita do Destino específica",
+        "motivo": "termo:逆天改命=Reescrever Destino; decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "48476": {
+        "en": "Examinar a caixa de madeira \"Reescrita do Destino\"",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "48502": {
+        "en": "Examinar a caixa de madeira \"Reescrita do Destino\"",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
       },
       "49994": {
         "en": "Vida Máxima +5%",
@@ -1059,6 +1583,10 @@
         "en": "Esquiva &21017_evade&. Solte &21017_windSumTwo& Lâminas de Vento toda vez que você e suas imagens espelhadas fizerem uma esquiva bem-sucedida.",
         "motivo": "residuo:ingles"
       },
+      "52230": {
+        "en": "Escolher Reescrita do Destino",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
       "52238": {
         "en": "A Kua",
         "motivo": "nome:阿夸=A Kua"
@@ -1115,6 +1643,10 @@
         "en": "Recupera &410002_carrotRecoverHP&% de Vida a cada &410002_carrotRecoverCD& segundos",
         "motivo": "termo:体力=Vida"
       },
+      "53335": {
+        "en": "Reescritas do Destino",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
       "53430": {
         "en": "Condição de desbloqueio: ter mais de 500 de Vida no momento da liquidação.",
         "motivo": "termo:体力=Vida"
@@ -1128,12 +1660,12 @@
         "motivo": "termo:心法=Habilidade Mental"
       },
       "53467": {
-        "en": "Condições de desbloqueio: possuir o Reescrever Destino [Fusão de Golem] no momento da liquidação.",
-        "motivo": "termo:逆天改命=Reescrever Destino"
+        "en": "Condições de desbloqueio: possuir a Reescrita do Destino [Fusão de Golem] no momento da liquidação.",
+        "motivo": "termo:逆天改命=Reescrever Destino; decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
       },
       "53469": {
-        "en": "Condições de desbloqueio: possuir o Reescrever Destino [Flores Esplêndidas] no momento da liquidação.",
-        "motivo": "termo:逆天改命=Reescrever Destino"
+        "en": "Condições de desbloqueio: possuir a Reescrita do Destino [Flores Esplêndidas] no momento da liquidação.",
+        "motivo": "termo:逆天改命=Reescrever Destino; decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
       },
       "53479": {
         "en": "A Vida e o dano dos monstros aumentam\n<r>Monstros especiais de elite começam a aparecer!</r>",
@@ -1151,6 +1683,18 @@
         "en": "Os monstros são extremamente ferozes, com Vida e dano altíssimos\n<r>Em algumas fases, dois monstros de elite aparecerão ao mesmo tempo</r>\n<r>As Bestas Míticas atacarão em grupo!</r>",
         "motivo": "termo:体力=Vida"
       },
+      "53493": {
+        "en": "Desbloquear Reescritas do Destino",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "53651": {
+        "en": "Este é o jade floral completo formado após juntar os tesouros do Pavilhão Mente Taoísta e do Templo Quebra-Mente. Use-o para ganhar uma Reescrita do Destino especial.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "53653": {
+        "en": "Este é o jade floral completo formado após juntar os tesouros do Pavilhão Mente Taoísta e do Templo Quebra-Mente. Use-o para ganhar uma Reescrita do Destino especial.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
       "53854": {
         "en": "Recuperar Vida",
         "motivo": "termo:体力=Vida"
@@ -1158,6 +1702,10 @@
       "54495": {
         "en": "Libera a habilidade Lótus Radiante ao usar Habilidades Supremas de Espada. (Desbloqueia em Alma Nascente)",
         "motivo": "residuo:ingles"
+      },
+      "54560": {
+        "en": "É um Elixir místico para reescrever o destino. Quando consumido por Cultivadores, ele remodela seu destino, reverte sua sorte e os coloca no caminho supremo de Cultivo. Pode ser usado para atualizar opções ao escolher a Reescrita do Destino.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
       },
       "54717": {
         "en": "Dizem que, nos últimos dias, gritos estranhos de socorro vêm sendo ouvidos de tempos em tempos no Vale Caído, em {#areaName4}. Vá investigar; talvez você encontre uma oportunidade.",
@@ -1220,6 +1768,42 @@
       "1011301": {
         "en": "Gastar 50 de Vigor para invadir o território e saquear recursos?",
         "motivo": "termo:精力=Vigor"
+      },
+      "5106452": {
+        "en": "O que é o Fruto da Mente Taoísta? Basta comê-lo para compreender o Grande Caminho? Isso seria realmente incrível.",
+        "motivo": "decisao:道心果=Fruto da Mente Taoísta"
+      },
+      "7075011": {
+        "en": "{call|B|A}, tive a sorte de vislumbrar o Grande Caminho e conheço um pouco os mistérios infinitos da Reescrita do Destino, mas não consigo decidir qual compreender. Você poderia me mostrar o caminho?",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "7075013": {
+        "en": "{call|B|A}, obrigado por esclarecer minhas dúvidas. Se eu tiver a sorte de compreender esta Reescrita do Destino, seguirei a sua vontade.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "9102701": {
+        "en": "Líder da Seita, a Reescrita do Destino atual do nosso Pavilhão dos Espíritos é <r>{schoolFate|A}</r>. Tem certeza de que deseja alterá-la?",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "9102702": {
+        "en": "Dizem que no leilão de <g>Yong Ning</g> vai estar à disposição um tesouro raro chamado <b>Pergaminho Remanescente dos Éons</b>. Esse tesouro pode alterar a Reescrita do Destino de uma seita, e todas as grandes seitas vão disputá-lo.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "9102703": {
+        "en": "Dizem que no leilão de <g>Hua Feng</g> vai estar à disposição um tesouro raro chamado <b>Pergaminho Remanescente dos Éons</b>. Esse tesouro pode alterar a Reescrita do Destino de uma seita, e todas as grandes seitas vão disputá-lo.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "9102704": {
+        "en": "Dizem que no leilão de <g>Yun Mo</g> vai estar à disposição um tesouro raro chamado <b>Pergaminho Remanescente dos Éons</b>. Esse tesouro pode alterar a Reescrita do Destino de uma seita, e todas as grandes seitas vão disputá-lo.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "9102705": {
+        "en": "Dizem que no leilão de <g>Mu Xian</g> vai estar à disposição um tesouro raro chamado <b>Pergaminho Remanescente dos Éons</b>. Esse tesouro pode alterar a Reescrita do Destino de uma seita, e todas as grandes seitas vão disputá-lo.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
+      },
+      "9102706": {
+        "en": "Dizem que no leilão de <g>Chi You</g> vai estar à disposição um tesouro raro chamado <b>Pergaminho Remanescente dos Éons</b>. Esse tesouro pode alterar a Reescrita do Destino de uma seita, e todas as grandes seitas vão disputá-lo.",
+        "motivo": "decisao:逆天改命=Reescrita do Destino (mecânica) / Reescrever o Destino (ação)"
       },
       "9102837": {
         "en": "Lembro-me de seus presentes. Aqui, pegue isso. Esta é a pena do Gudiao, e espero que possa lhe trazer boa sorte.",
