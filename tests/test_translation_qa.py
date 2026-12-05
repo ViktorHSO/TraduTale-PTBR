@@ -53,6 +53,14 @@ class Tables(unittest.TestCase):
         self.light["2"] = self.full["2"]
         self.assertIn(("critico","aninhamento"),self.check(ids=["2"]))
 
+    def test_tags_quebradas_herdadas_da_fonte(self):  # LocalText 37299 <r>…</g>
+        self.source["2"]["en"] = "<r>text</g>"
+        self.full["2"]["en"] = "<r>texto novo</g>"
+        self.light["2"] = self.full["2"]
+        result = self.check(ids=["2"])
+        self.assertIn(("aviso","aninhamento"),result)
+        self.assertNotIn(("critico","aninhamento"),result)
+
     def test_placeholder_e_texto_vazio(self):
         self.full["1"]["en"] = ""
         self.light["1"] = self.full["1"]

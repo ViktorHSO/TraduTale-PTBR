@@ -114,7 +114,8 @@ def validate_text(table, key, text, source, baseline, emit):
     ref_tags = [TAGS.findall(s) for s in sources]
     paired = PAIRED | {t[2:-1].lower() for seq in [tags, *ref_tags] for t in seq if t.startswith("</")}
     if nesting_error(tags, paired):
-        inherited = tags in ref_tags and text == baseline
+        # Tags idênticas às da fonte oficial: o erro vem do jogo (ex.: 37299 <r>…</g>), não da tradução.
+        inherited = tags in ref_tags
         emit("aviso" if inherited else "critico", "aninhamento", key)
     elif all(Counter(tags) != Counter(seq) for seq in ref_tags):
         emit("aviso" if text == baseline else "critico", "inventario_tags", key)
