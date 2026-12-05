@@ -604,6 +604,10 @@ def preparar(conn: sqlite3.Connection, saida: Path,
             "itens": len(fila),
             "zh_unicos": len({norm(x["zh"]) for x in fila}),
             "por_prioridade": dict(prioridades),
+            "zh_unicos_por_prioridade": {
+                k: len({norm(x["zh"]) for x in fila if x["prioridade"] == k})
+                for k in sorted(prioridades)
+            },
             "por_tipo_revisao": dict(revisoes),
             "pt_provavel": len(by_classe["pt_provavel"]),
             "literais_suspeitos": len(by_classe["pt_literal_suspeita"]),
