@@ -61,6 +61,25 @@ class Tables(unittest.TestCase):
         self.assertIn(("aviso","aninhamento"),result)
         self.assertNotIn(("critico","aninhamento"),result)
 
+    def test_tags_quebradas_da_fonte_nao_aceitam_nova_estrutura(self):
+        # A tolerância vale só para a sequência idêntica à da fonte; qualquer outra quebra segue crítica.
+        self.source["2"]["en"] = "<r>text</g>"
+        for novo in ("<r>texto</r></g>", "<g>texto</r>", "<r>texto</g></g>", "</g>texto<r>"):
+            self.full["2"]["en"] = novo
+            self.light["2"] = self.full["2"]
+            self.assertIn(("critico","aninhamento"),self.check(ids=["2"]),novo)
+
+    def test_inventario_herdado_da_versao_anterior(self):  # LocalText 36574 (">_<" lido como tag)
+        self.source["2"]["en"] = "<x>text"
+        self.public["2"] = {"id": "2", "ch": "乙", "en": "<y>antigo"}
+        self.full["2"]["en"] = "<y>novo"
+        self.light["2"] = self.full["2"]
+        self.assertIn(("aviso","inventario_tags"),self.check(ids=["2"]))
+        for novo in ("<z>novo", "<x><z>novo", "<y><y>novo", "<y>novo<q>"):
+            self.full["2"]["en"] = novo
+            self.light["2"] = self.full["2"]
+            self.assertIn(("critico","inventario_tags"),self.check(ids=["2"]),novo)
+
     def test_placeholder_e_texto_vazio(self):
         self.full["1"]["en"] = ""
         self.light["1"] = self.full["1"]

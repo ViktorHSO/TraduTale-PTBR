@@ -118,7 +118,10 @@ def validate_text(table, key, text, source, baseline, emit):
         inherited = tags in ref_tags
         emit("aviso" if inherited else "critico", "aninhamento", key)
     elif all(Counter(tags) != Counter(seq) for seq in ref_tags):
-        emit("aviso" if text == baseline else "critico", "inventario_tags", key)
+        # Divergência herdada: o texto mudou, mas as tags continuam exatamente as da versão aprovada anterior
+        # (ex.: 36574, emoticons ">_<" lidos como tag). Qualquer tag nova, removida ou alterada segue crítica.
+        inherited = isinstance(baseline, str) and tags == TAGS.findall(baseline)
+        emit("aviso" if text == baseline or inherited else "critico", "inventario_tags", key)
 
 
 def validate_table(table, source, full, light, public, allowed, reproduction):
