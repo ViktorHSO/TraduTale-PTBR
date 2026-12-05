@@ -1,6 +1,6 @@
 # Etapa 16 — tradução da fila de gameplay (híbrida v3)
 
-Estado: híbrida v3 **gerada e validada por script em 05/12; NÃO instalada** (aguarda autorização do usuário).
+Estado: híbrida v3 gerada e validada por script em 05/12 e **instalada em caráter experimental no mesmo dia**, com autorização do usuário (só LocalText e RoleLogLocal; backup verificado da v2; SHA-256 e decodificação conferidos). Aguarda teste no jogo. As traduções não estão aprovadas linguisticamente.
 Base operacional: a híbrida v2 (Etapa 15), instalada e validada no jogo pelo usuário em 05/12.
 Decisões: `docs/etapa16-decisoes.json` (`etapa: 16`, 1.984 `ajustes`: 1.979 em LocalText e 5 em RoleLogLocal).
 Fila de origem: `docs/etapa16-fila.md`. Tradução feita do chinês; o inglês oficial serviu só de apoio.
@@ -56,3 +56,9 @@ Narrativa: dos 115 registros sinalizados, 107 tinham 突破 = Avanço traduzido 
 - Livro 36574: corrigidos o autor e o nome da Aldeia; o restante do livro continua com a tradução antiga
   (revisão manual de narrativa).
 - Fora desta etapa: revisão manual dos diálogos (RoleLog 8220802+ e `drama_*`), editor de mods, notas de patch.
+
+## Pendências registradas na instalação
+- **Composição dos nomes gerados** (`ability_name*` + `ability_name_last*`; também `skill_name_first/middle/second`, `skillPrefixName`, `stepPrefixName`): investigar se existe tabela ou modelo de formatação que permita reordenar em português (ex.: "Rompe-Origem Sutra" → "Sutra Rompe-Origem"). Sem modificar executáveis. O cache do AutoTranslator mostra nomes em pinyin ("Gui Wu Sutra"), o que também precisa ser explicado.
+- **149 avisos históricos do validador** (60 aninhamento, 45 destino vazio, 24 inventário de tags, 20 quebra literal): revisar um a um, separando problemas reais de falsos positivos.
+- **`stepPrefixName`** (78 afixos de técnica de movimento): ainda com decalques ("Desabilitado", "Por", "Doença").
+- **Rótulos do painel do modo DLC** (`D_playerInfo_*`, `D_selFate_*`, `D_store_*`): divergem dos afixos ("Taxa de Roubo de Vida" × "sugar sangue", "Velocidade de movimento" × "Agilidade", "Multiplicador de Crit" × "CRIT DMG") e têm resíduos ("Leilingen", "Feng Linggen", "Tulingen", "Sortudo", "quebrar {0}"). Decidir o termo único com o usuário antes de alinhar.
