@@ -69,6 +69,8 @@ Também corrigido, por coerência:
 
   Recomendação: decidir se entram na 1.1 como um lote pequeno ou ficam para depois.
 
+  **Atualização:** o usuário autorizou estes itens; foram tratados no lote de acabamento (`docs/etapa19-acabamento.md`). 53116, 53118 e 53189 seguem fora.
+
 ## 6. Fora do escopo (não feito)
 - Instalar a v6.
 - Novos lotes de tradução.
