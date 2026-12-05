@@ -1,0 +1,37 @@
+{
+  "descricao": "Etapa 14 — versão híbrida: Experimental 01 (B) corrigida sobre a instalada (A). Decisões aplicadas por tools/hibrida.py sobre a completa do Experimental 01.",
+  "reverter_oficial": {
+    "LocalText": {
+      "12711": "skillInfo_jing: o oficial {#kong} oculta o sufixo 境; 'Reino' duplicaria o rótulo. Mantém o comportamento instalado.",
+      "13578": "itemLevelDesc1 凡品: oficial G6; uso na interface não verificado. [VERIFICAR] 'Qualidade Comum' fica pendente.",
+      "13579": "itemLevelDesc2 下品: idem (G5).",
+      "13580": "itemLevelDesc3 中品: idem (G4).",
+      "13581": "itemLevelDesc4 上品: idem (G3).",
+      "13582": "itemLevelDesc5 极品: idem (G2).",
+      "13583": "itemLevelDesc6 仙品: idem (G1).",
+      "53688": "ui_propUsebasAttr 一品: G1, padrão de 1.167 nomes de itens ('G1 Elixir…').",
+      "53689": "二品: G2.",
+      "53690": "三品: G3.",
+      "53691": "四品: G4.",
+      "53692": "五品: G5.",
+      "53693": "六品: G6."
+    },
+    "RoleLogLocal": {
+      "10310976": "承认。 após 'tenho de admitir…' do derrotado; provável 承让 (cortesia do vencedor). 'Admita.' muda o sentido. [VERIFICAR]; mantém o oficial 'Indeed.'."
+    }
+  },
+  "ajustes": {
+    "LocalText": {
+      "8040": {"en": "Wuluo: ......", "motivo": "Glossário DEF: 武罗 = Wuluo (B mantinha 'Jagu')."}
+    },
+    "RoleLogLocal": {
+      "10303073": {"en": "Hehe, não estou com raiva.", "motivo": "Contexto 10303072 ('Hmph, está lendo o meu diário?'): 噗呲 é riso contido e 没有生气 = 'não estou com raiva'; 'Pff' soava desdém."}
+    }
+  },
+  "quebras_reais": {
+    "LocalText": {
+      "26388": "\\n literal → quebra real (convenção vigente do projeto).",
+      "47075": "\\n literal → quebra real; barras do caminho duplicadas como no chinês e na versão instalada."
+    }
+  }
+}
