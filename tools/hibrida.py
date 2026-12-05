@@ -28,6 +28,8 @@ def real_breaks(text):
 
 def build(official, base, manifest, decisions):
     full, light, records = {}, {}, []
+    etapa = decisions.get("etapa", 14)
+    ajustado = f"ajustado_etapa{etapa}"
     by_key = {(r["tabela"], str(r["id"])): r for r in manifest["registros"]}
     for table in TABLES:
         off = {str(r["id"]): r for r in official[table]}
@@ -56,18 +58,21 @@ def build(official, base, manifest, decisions):
             if key in revert:
                 estado, motivo = "revertido_oficial", revert[key]
             elif key in adjust:
-                estado, motivo = "ajustado_etapa14", adjust[key]["motivo"]
+                estado, motivo = ajustado, adjust[key]["motivo"]
             elif key in breaks:
-                estado, motivo = "ajustado_etapa14", breaks[key]
+                estado, motivo = ajustado, breaks[key]
+            elif novo == off[key]["en"] and old.get("estado") == "revertido_oficial":
+                estado, motivo = "revertido_oficial", old.get("motivo")
             elif novo == off[key]["en"]:
                 estado, motivo = "equivalente_oficial", "Igual ao inglês oficial; a geração leve omite."
             else:
-                estado, motivo = old.get("estado", "adicionado"), "Experimental 01 aprovado."
+                estado = old.get("estado", "adicionado")
+                motivo = old.get("motivo") or "Experimental 01 aprovado."
             records.append(dict(tabela=table, id=key, contexto=old.get("contexto"),
                                 estado=estado, estado_etapa12=old.get("estado"),
                                 motivo=motivo, oficial=off[key]["en"], novo=novo))
     lote = {t: [r["id"] for r in records if r["tabela"] == t] for t in TABLES}
-    return full, light, dict(produto="TraduTale-PTBR Híbrida Etapa 14", registros=records), lote
+    return full, light, dict(produto=f"TraduTale-PTBR Híbrida Etapa {etapa}", registros=records), lote
 
 
 def load_dir(path):

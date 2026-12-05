@@ -103,7 +103,8 @@ def validate_text(table, key, text, source, baseline, emit):
     # Convenção vigente: textos traduzidos usam quebra real; "\n" literal só é herança tolerada.
     if "\\n" in text:
         emit("aviso" if text == baseline else "critico", "quebra_literal", key)
-    if Counter(MARKERS.findall(text)) != Counter(MARKERS.findall(en)):
+    # Sem inglês oficial, o chinês é a referência dos marcadores (ex.: 54717 {#areaName4}).
+    if Counter(MARKERS.findall(text)) != Counter(MARKERS.findall(en if en.strip() else ch)):
         emit("aviso" if text == baseline else "critico", "marcador_especial", key)
     if GRADE.fullmatch(en) and text != en:
         emit("aviso" if text == baseline else "critico", "rotulo_grau", key)

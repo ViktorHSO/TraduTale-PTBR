@@ -118,6 +118,14 @@ class Etapa14(unittest.TestCase):
         self.change("1", "Reino")
         self.assertIn(("critico","marcador_especial"),self.check())
 
+    def test_marcador_usa_chines_sem_ingles_oficial(self):  # ID 54717
+        self.source["4"] = {"id": "4", "ch": "在{#areaName4}谷中", "en": ""}
+        self.full["4"] = dict(self.source["4"])
+        self.change("4", "No vale, em {#areaName4}.")
+        self.assertNotIn(("critico","marcador_especial"),self.check(("4",)))
+        self.change("4", "No vale.")
+        self.assertIn(("critico","marcador_especial"),self.check(("4",)))
+
     def test_rotulo_grau_preservado(self):  # IDs 13578–13583 e 53688–53693
         self.change("2", "Primeiro grau")
         self.assertIn(("critico","rotulo_grau"),self.check())
