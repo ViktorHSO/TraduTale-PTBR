@@ -1,37 +1,32 @@
-# Etapa 11 — tradução em escala
+# Etapa 11 — conclusão da fila prioritária
 
-## Marco atual
+## Resultado
 
-A Etapa 11 já trabalhou **118 originais distintos**. Os lotes novos permanecem
-separados para aprovação conjunta:
+A fila prioritária de prosa funcional e interface foi concluída: **161 originais
+distintos**, sem entradas prioritárias restantes na fonte de trabalho.
 
-| Lote | Originais | Estado |
-|---|---:|---|
-| Resíduos e prosa | 26 | aprovação pendente |
-| Prosa/interface 1 | 25 | aprovação pendente |
-| Prosa/interface 2 | 40 | aprovação pendente |
+Foram produzidos 72 originais nesta continuação, distribuídos nos lotes 5, 6 e
+7. Somados aos lotes anteriores, existem 226 registros preparados. Os lotes
+novos aguardam aprovação conjunta e não foram integrados.
 
-Os 63 registros aprovados da Etapa 10 continuam fora dos JSON públicos.
+## Revisão e validação
 
-## Decisões consolidadas
+Foi realizada revisão determinística de duplicidades, equivalência contextual,
+tags, números, placeholders, quebras de linha e conflitos terminológicos.
 
-- `武罗` → **Wuluo**;
-- `刑天舞干戚` → **Dança de Xingtian com Escudo e Machado** em habilidade;
-- `阿夸` → **A Kua**, com padronização contextual autorizada, sem substituição
-  global indiscriminada.
+- 0 falhas estruturais;
+- 0 IDs duplicados nos novos lotes;
+- 34/34 testes locais aprovados;
+- 1 CJK intencional em caminho técnico;
+- nenhum JSON público alterado;
+- nenhuma instalação ou integração executada.
 
-## Qualidade e segurança
-
-As propostas foram traduzidas diretamente do chinês, com inglês auxiliar.
-Validadores registraram 0 falhas de tags, números, placeholders, quebras de linha
-ou conflitos de glossário. Há 1 CJK intencional em caminho de pasta técnica.
-
-O texto jurídico, questionários e notas de patch continuam fora do escopo.
-Nenhum JSON público foi alterado, nenhuma tradução foi instalada e nenhum teste
-no jogo foi executado.
+As três ambiguidades relevantes estão separadas no arquivo privado
+`ambiguidades-etapa11.json`. `可人儿？` foi traduzido como **Querida?** porque o
+contexto confirma interlocutora feminina; não houve substituição global.
 
 ## Integração futura
 
-Será preparado staging privado somente com traduções aprovadas, usando cópias das
-tabelas, backups verificáveis e `translation_qa.py` em modo lote. A integração
-não foi executada.
+O staging experimental privado será criado somente com propostas aprovadas,
+preservando arquivos públicos, exceções históricas e a instalação atual. A pasta
+exata será validada com `translation_qa.py` antes de qualquer autorização de uso.
