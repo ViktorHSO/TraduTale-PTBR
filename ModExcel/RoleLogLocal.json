@@ -149584,7 +149584,7 @@
     "emotionID": "0",
     "ch": "是否消耗50精力，潜入领地掠夺资源？",
     "tc": "是否消耗50精力，潛入領地掠奪資源？",
-    "en": "Invadir o território ao custo de 50 Stamina?"
+    "en": "Gastar 50 de Vigor para invadir o território e saquear recursos?"
   },
   {
     "id": "1011401",
@@ -151275,7 +151275,7 @@
     "emotionID": "0",
     "ch": "对方正在评估自己的精力",
     "tc": "對方正在評估自己的精力",
-    "en": "O alvo está avaliando seu próprio Stamina."
+    "en": "O alvo está avaliando o próprio Vigor."
   },
   {
     "id": "203700",
@@ -155493,7 +155493,7 @@
     "emotionID": "0",
     "ch": "基于健康的考虑，感觉精力不足，想要恢复一些精力。",
     "tc": "基於健康的考慮，感覺精力不足，想要恢復一些精力。",
-    "en": "Pelo bem da Saúde: Necessário para restaurar o Stamina."
+    "en": "Pensando na saúde: sente que está com pouco Vigor e quer recuperar um pouco."
   },
   {
     "id": "320600",
@@ -161136,7 +161136,7 @@
     "emotionID": "0",
     "ch": "在途中意外闯入了传说中的雷劫之地，寻到了宝物以及雷神的庇护。获得了气运{0}。",
     "tc": "在途中意外闖入了傳說中的雷劫之地，尋到了寶物以及雷神的庇護。獲得了氣運{0}。",
-    "en": "Entrou por acaso num lugar e ativou a Provação do Raio. Encontrou tesouros e {0} (Destino)."
+    "en": "Entrou por acaso na lendária Terra da Tribulação do Raio, encontrou tesouros e a proteção do Deus do Trovão. Obteve {0} (Destino)."
   },
   {
     "id": "402200",
@@ -161155,7 +161155,7 @@
     "emotionID": "0",
     "ch": "在途中意外闯入了传说中的雷劫之地，却被滚滚天雷击成重伤，倒地不起。获得了气运{0}。",
     "tc": "在途中意外闖入了傳說中的雷劫之地，卻被滾滾天雷擊成重傷，倒地不起。獲得了氣運{0}。",
-    "en": "Entrou por acaso num lugar e ativou a Provação do Raio. Foi gravemente ferido pelos raios e obteve {0} (Destino)."
+    "en": "Entrou por acaso na lendária Terra da Tribulação do Raio, mas foi gravemente ferido pelos raios e caiu. Obteve {0} (Destino)."
   },
   {
     "id": "402300",
@@ -173353,7 +173353,7 @@
     "emotionID": "0",
     "ch": "我啊？我是夸父族的族人，大家都叫我阿夸。",
     "tc": "我啊？我是誇父族的族人，大家都叫我阿誇。",
-    "en": "Meu? Eu sou Agar do Clã Kuafu."
+    "en": "Meu? Eu sou A Kua do Clã Kuafu."
   },
   {
     "id": "610313",
@@ -177305,7 +177305,7 @@
     "emotionID": "0",
     "ch": "（那女孩想必便是少时的武罗了……）",
     "tc": "（那女孩想必便是少時的武羅了……）",
-    "en": "(A garota deve ter sido o jovem Jagu...)"
+    "en": "(A garota deve ter sido a jovem Wuluo...)"
   },
   {
     "id": "610530",
@@ -178863,7 +178863,7 @@
     "emotionID": "0",
     "ch": "武罗姐姐，这山外的水势怎会涨得如此迅猛！",
     "tc": "武羅姐姐，這山外的水勢怎會漲得如此迅猛！",
-    "en": "Jagu, por que a água está subindo tão rápido?"
+    "en": "Wuluo, por que a água está subindo tão rápido?"
   },
   {
     "id": "610624",
@@ -179566,7 +179566,7 @@
     "emotionID": "0",
     "ch": "血魔一手掐着毕方的脖子，满脸狰狞，仿佛随时可取对方性命。山上的小武罗祭出内丹，似乎要与血魔同归于尽。角落里的小阿禹垂着头，浑身颤抖，大概内心正经历着煎熬。",
     "tc": "血魔一手掐著畢方的脖子，滿臉猙獰，仿佛隨時可取對方性命。山上的小武羅祭出內丹，似乎要與血魔同歸於盡。角落裡的小阿禹垂著頭，渾身顫抖，大概內心正經歷著煎熬。",
-    "en": "O ameaçador Senhor do Sangue está com as mãos no pescoço de Bi Fang, prestes a matá-lo. Jagu tira uma pílula e se prepara para morrer junto com o Senhor do Sangue. Yu treme de cabeça baixa, tentando vencer algo dentro da própria mente."
+    "en": "O ameaçador Senhor do Sangue está com as mãos no pescoço de Bi Fang, prestes a matá-lo. Wuluo tira uma pílula e se prepara para morrer junto com o Senhor do Sangue. Yu treme de cabeça baixa, tentando vencer algo dentro da própria mente."
   },
   {
     "id": "610669",
@@ -182077,6 +182077,25 @@
     "en": "Yu verifica as feridas da raposa. Ele se vira para olhar para ele e se transforma em meio raposa, meio humano, então fala."
   },
   {
+    "id": "610818",
+    "keyID": "drama_dialogue830522",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "阿禹……",
+    "tc": "阿禹……",
+    "en": "A Yu..."
+  },
+  {
     "id": "610819",
     "keyID": "drama_dialogue830523",
     "part": "0",
@@ -182473,7 +182492,7 @@
     "emotionID": "0",
     "ch": "如今被问及情爱之事，武罗的倩影不禁浮上心头，可眼前狐妖无数次救了自己性命，眼下又要因自己而死，阿禹不禁心下焦急，不知如何是好。",
     "tc": "如今被問及情愛之事，武羅的倩影不禁浮上心頭，可眼前狐妖無數次救了自己性命，眼下又要因自己而死，阿禹不禁心下焦急，不知如何是好。",
-    "en": "Ele pensa no belo Jagu. No entanto, a raposa salvou sua vida inúmeras vezes e está prestes a morrer por causa dele. Ele se sente impotente, sem saber o que fazer."
+    "en": "Ele pensa na bela Wuluo. No entanto, a raposa salvou sua vida inúmeras vezes e está prestes a morrer por causa dele. Ele se sente impotente, sem saber o que fazer."
   },
   {
     "id": "610840",
@@ -183005,7 +183024,7 @@
     "emotionID": "0",
     "ch": "恍惚间，阿禹的思绪飘飞回到二十年前，他仿佛又看到小武罗苦口婆心劝自己离开的样子……",
     "tc": "恍惚間，阿禹的思緒飄飛回到二十年前，他仿佛又看到小武羅苦口婆心勸自己離開的樣子……",
-    "en": "Os pensamentos de Yu remontam a vinte anos, ele viu Jagu dizendo para ele ir embora."
+    "en": "Os pensamentos de Yu remontam a vinte anos, ele viu Wuluo dizendo para ele ir embora."
   },
   {
     "id": "610870",
@@ -184718,6 +184737,25 @@
     "en": "Mate-me, corte-me ou faça o que quiser. Estou à sua mercê."
   },
   {
+    "id": "612820",
+    "keyID": "drama_dialogue1800111",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "吓！",
+    "tc": "嚇！",
+    "en": "Ah!"
+  },
+  {
     "id": "612821",
     "keyID": "drama_dialogue1800112",
     "part": "0",
@@ -186235,7 +186273,7 @@
     "emotionID": "0",
     "ch": "{0}在经过重重雷劫后，成功突破至{1}，实力大增！",
     "tc": "{0}在經過重重雷劫後，成功突破至{1}，實力大增！",
-    "en": "{0} passou na Prova do Relâmpago e alcançou {1}!"
+    "en": "{0} superou sucessivas Tribulações do Raio e avançou para {1}, ficando muito mais forte!"
   },
   {
     "id": "710016",
@@ -186482,7 +186520,7 @@
     "emotionID": "0",
     "ch": "{0}{1}{2}在经过重重雷劫后，成功突破至{3}，实力大增！",
     "tc": "{0}{1}{2}在經過重重雷劫後，成功突破至{3}，實力大增！",
-    "en": "{0} {1} {2} passou na Prova do Relâmpago e alcançou {3}!"
+    "en": "{0} {1} {2} superou sucessivas Tribulações do Raio e avançou para {3}, ficando muito mais forte!"
   },
   {
     "id": "710029",
@@ -205922,6 +205960,25 @@
     "en": "Hum?"
   },
   {
+    "id": "5103041",
+    "keyID": "drama_dialogue900205",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "Vocal/1005/voxpasv_1005_upfail_01",
+    "emotionID": "0",
+    "ch": "哼哼~",
+    "tc": "哼哼~",
+    "en": "Hehe~"
+  },
+  {
     "id": "5103042",
     "keyID": "drama_dialogue900205",
     "part": "0",
@@ -205958,6 +206015,25 @@
     "ch": "哪来的蝼蚁，连我的人也敢动，找死！",
     "tc": "哪來的螻蟻，連我的人也敢動，找死！",
     "en": "Como você ousa tocar meu povo! Morrer!"
+  },
+  {
+    "id": "5103061",
+    "keyID": "drama_dialogue900207",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "Vocal/1005/voxpasv_1005_Stealfail_01",
+    "emotionID": "0",
+    "ch": "真没出息。",
+    "tc": "真沒出息。",
+    "en": "Patético."
   },
   {
     "id": "5103062",
@@ -207249,7 +207325,7 @@
     "emotionID": "0",
     "ch": "啊啊啊！你不困的么？怎么又突破了……",
     "tc": "啊啊啊！你不困的麼？怎麼又突破了……",
-    "en": "Outra descoberta?! Você não está cansado?"
+    "en": "Outro Avanço?! Você não está cansado?"
   },
   {
     "id": "5105041",
@@ -215590,7 +215666,7 @@
     "emotionID": "0",
     "ch": "道心果是何物？吃完就能参悟大道？那可真是神奇。",
     "tc": "道心果是何物？吃完就能參悟大道？那可真是神奇。",
-    "en": "O que é a fruta taoísta? Serei capaz de compreender XII depois de comê-lo? Isso realmente é incrível."
+    "en": "O que é o Fruto da Mente Taoísta? Basta comê-lo para compreender o Grande Caminho? Isso seria realmente incrível."
   },
   {
     "id": "5106453",
@@ -243501,7 +243577,7 @@
     "emotionID": "0",
     "ch": "{call|B|A}，我有幸得窥大道，略知那逆天改命玄妙无穷，却迟迟难以决定参悟何种，不知{call|B|A}你能否为我指明道路？",
     "tc": "{call|B|A}，我有幸得窺大道，略知那逆天改命玄妙無窮，卻遲遲難以決定參悟何種，不知{call|B|A}你能否為我指明道路？",
-    "en": "{call|B|A}, eu dei uma olhada no Grande Caminho e vi o mistério de Reescrever o Destino, mas não consigo decidir qual caminho devo seguir para chegar lá. Você poderia me dar uma orientação?"
+    "en": "{call|B|A}, tive a sorte de vislumbrar o Grande Caminho e conheço um pouco os mistérios infinitos da Reescrita do Destino, mas não consigo decidir qual compreender. Você poderia me mostrar o caminho?"
   },
   {
     "id": "7075012",
@@ -243539,7 +243615,7 @@
     "emotionID": "0",
     "ch": "{call|B|A}，多谢你为我解惑，若我有幸能够参悟此逆天改命，必然遵从你的意愿。",
     "tc": "{call|B|A}，多謝你為我解惑，若我有幸能夠參悟此逆天改命，必然遵從你的意願。",
-    "en": "{call|B|A}, obrigado por sua ajuda. Se eu pudesse um dia dominar Reescrever o Destino, seguirei seu conselho."
+    "en": "{call|B|A}, obrigado por esclarecer minhas dúvidas. Se eu tiver a sorte de compreender esta Reescrita do Destino, seguirei a sua vontade."
   },
   {
     "id": "7075021",
@@ -244072,6 +244148,25 @@
     "ch": "由于彻底失去修行的信念，终日浑浑噩噩，被贼人偷去衣物灵石也不在意，决心自生自灭。",
     "tc": "由於徹底失去修行的信念，終日渾渾噩噩，被賊人偷去衣物靈石也不在意，決心自生自滅。",
     "en": "Abandonou a fé no cultivo, vagando sem rumo o dia todo, e até mesmo intocado quando roubado de roupas e pedras espirituais por ladrões. Resignado ao destino."
+  },
+  {
+    "id": "7098002",
+    "keyID": "drama_dialogue1510001",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "┗|｀O′|┛ 嗷~~",
+    "tc": "┗|｀O′|┛ 嗷~~",
+    "en": "┗|｀O′|┛ Auu~~"
   },
   {
     "id": "7098003",
@@ -277932,6 +278027,25 @@
     "en": "Não desanime. Acredito que um dia você vai me superar e se tornar o número um do mundo."
   },
   {
+    "id": "8220902",
+    "keyID": "drama_dialogue5002305",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "嗯……",
+    "tc": "嗯……",
+    "en": "Hmm..."
+  },
+  {
     "id": "8221001",
     "keyID": "drama_dialogue5002321",
     "part": "0",
@@ -288380,6 +288494,25 @@
     "ch": "看我的！",
     "tc": "看我的！",
     "en": "Ha!"
+  },
+  {
+    "id": "8241947",
+    "keyID": "drama_dialogue7002042",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "嘿诶——",
+    "tc": "嘿誒——",
+    "en": "Ei——"
   },
   {
     "id": "8241948",
@@ -307303,7 +307436,7 @@
     "emotionID": "0",
     "ch": "近日……可有……突破之人？",
     "tc": "近日……可有……突破之人？",
-    "en": "Recentemente... alguém... teve uma descoberta?"
+    "en": "Recentemente... alguém... fez um Avanço?"
   },
   {
     "id": "8242978",
@@ -318934,6 +319067,25 @@
     "en": "Ei, cadê aquelas coisas, bobinho? Estou suando aqui. Você não me deixaria na mão, deixaria?"
   },
   {
+    "id": "8250219",
+    "keyID": "drama_dialogue2821847",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "很好。",
+    "tc": "很好。",
+    "en": "Muito bem."
+  },
+  {
     "id": "8250220",
     "keyID": "drama_dialogue2821848",
     "part": "0",
@@ -321784,6 +321936,25 @@
     "en": "A previsão do Venerável estava certa. Sabíamos que você cairia direto na nossa armadilha."
   },
   {
+    "id": "8250370",
+    "keyID": "drama_dialogue2823011",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "1201",
+    "ch": "打！",
+    "tc": "打！",
+    "en": "Ataque!"
+  },
+  {
     "id": "8250371",
     "keyID": "drama_dialogue2823012",
     "part": "0",
@@ -321896,6 +322067,25 @@
     "ch": "你杀退部分冲到前方的妖兽，然而来犯的妖兽络绎不绝，仿佛秋水时至，浩浩荡荡。",
     "tc": "你殺退部分衝到前方的妖獸，然而來犯的妖獸絡繹不絕，仿佛秋水時至，浩浩蕩蕩。",
     "en": "Você consegue matar e repelir alguns dos monstros que te atacam, mas são muitos. Eles continuam vindo, como uma enchente sem fim."
+  },
+  {
+    "id": "8250378",
+    "keyID": "drama_dialogue2823019",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "1202",
+    "ch": "逃……",
+    "tc": "逃……",
+    "en": "Fuja..."
   },
   {
     "id": "8250379",
@@ -326496,6 +326686,25 @@
     "en": "Então, o que você está tramando?"
   },
   {
+    "id": "8251092",
+    "keyID": "drama_option28223062",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "可以",
+    "tc": "可以",
+    "en": "Pode ser."
+  },
+  {
     "id": "8251093",
     "keyID": "drama_option28223101",
     "part": "0",
@@ -326838,6 +327047,25 @@
     "en": "Debater"
   },
   {
+    "id": "8251111",
+    "keyID": "drama_option28226072",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "心情",
+    "tc": "心情",
+    "en": "Humor"
+  },
+  {
     "id": "8251112",
     "keyID": "drama_option28226073",
     "part": "0",
@@ -326855,6 +327083,25 @@
     "ch": "决战",
     "tc": "決戰",
     "en": "Batalha decisiva"
+  },
+  {
+    "id": "8251113",
+    "keyID": "drama_option28226074",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "关闭",
+    "tc": "關閉",
+    "en": "Fechar"
   },
   {
     "id": "8251114",
@@ -327026,6 +327273,25 @@
     "ch": "绝不",
     "tc": "絕不",
     "en": "De jeito nenhum"
+  },
+  {
+    "id": "8251123",
+    "keyID": "drama_option28230193",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "逃走",
+    "tc": "逃走",
+    "en": "Fugir"
   },
   {
     "id": "8251124",
@@ -340993,6 +341259,25 @@
     "en": "Toda mudança vem de um fio do destino"
   },
   {
+    "id": "8253008",
+    "keyID": "drama_option28400122",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "确实如此",
+    "tc": "確實如此",
+    "en": "É exatamente isso."
+  },
+  {
     "id": "8253009",
     "keyID": "drama_option28402011",
     "part": "0",
@@ -341542,6 +341827,25 @@
     "ch": "谁胜谁负？",
     "tc": "誰勝誰負？",
     "en": "Quem venceu a luta?"
+  },
+  {
+    "id": "8253038",
+    "keyID": "drama_option28408061",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "可人儿？",
+    "tc": "可人兒？",
+    "en": "Querida?"
   },
   {
     "id": "8253039",
@@ -342513,6 +342817,25 @@
     "en": "Por que não é seguro ficar aqui?"
   },
   {
+    "id": "8253090",
+    "keyID": "drama_option28416412",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "走吧",
+    "tc": "走吧",
+    "en": "Vamos."
+  },
+  {
     "id": "8253091",
     "keyID": "drama_option28418021",
     "part": "0",
@@ -343062,6 +343385,25 @@
     "ch": "那怎么办？",
     "tc": "那怎麼辦？",
     "en": "O que podemos fazer a respeito?"
+  },
+  {
+    "id": "8253120",
+    "keyID": "drama_option28424211",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "好！",
+    "tc": "好！",
+    "en": "Vamos!"
   },
   {
     "id": "8253121",
@@ -345173,6 +345515,25 @@
     "en": "Cortar os fios"
   },
   {
+    "id": "8253232",
+    "keyID": "drama_option28466081",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "你！",
+    "tc": "你！",
+    "en": "Você!"
+  },
+  {
     "id": "8253233",
     "keyID": "drama_option28466082",
     "part": "0",
@@ -345686,6 +346047,44 @@
     "en": "Registro do Diário I"
   },
   {
+    "id": "8253260",
+    "keyID": "drama_option28472063",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "日志之二",
+    "tc": "日誌之二",
+    "en": "Diário II"
+  },
+  {
+    "id": "8253261",
+    "keyID": "drama_option28472064",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "日志之三",
+    "tc": "日誌之三",
+    "en": "Diário III"
+  },
+  {
     "id": "8253262",
     "keyID": "drama_option28472281",
     "part": "0",
@@ -346009,6 +346408,25 @@
     "en": "Sair"
   },
   {
+    "id": "8253279",
+    "keyID": "drama_option28482071",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "上前协助{name|B}",
+    "tc": "上前協助{name|B}",
+    "en": "Ir em socorro de {name|B}"
+  },
+  {
     "id": "8253280",
     "keyID": "drama_option28482072",
     "part": "0",
@@ -346311,6 +346729,25 @@
     "ch": "眼前女子似乎不想多说，她疑惑地扫视了你一下，似乎觉得你身上有些不可思议之处，然后冷冷的转过头离开了。奇怪的是，女子踏步之际，留下阵阵寒气，结成冰霜，她逐渐远去，同时留下满地冰霜，仿佛一条白色长蛇，蜿蜒远去。",
     "tc": "眼前女子似乎不想多說，她疑惑地掃視了你一下，似乎覺得你身上有些不可思議之處，然後冷冷的轉過頭離開了。奇怪的是，女子踏步之際，留下陣陣寒氣，結成冰霜，她逐漸遠去，同時留下滿地冰霜，仿佛一條白色長蛇，蜿蜒遠去。",
     "en": "A mulher parece não querer dizer mais nada. Ela te olha de cima a baixo, intrigada, como se notasse algo extraordinário em você. Então, sem dizer mais nada, se vira com frieza e vai embora."
+  },
+  {
+    "id": "8260011",
+    "keyID": "drama_dialogue2800121",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "不是……",
+    "tc": "不是……",
+    "en": "Não..."
   },
   {
     "id": "8260012",
@@ -347054,6 +347491,25 @@
     "en": "Então vou te confiar esta tarefa."
   },
   {
+    "id": "8260052",
+    "keyID": "drama_dialogue2800761",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "哼，随你。",
+    "tc": "哼，隨你。",
+    "en": "Hmph. Como quiser."
+  },
+  {
     "id": "8260053",
     "keyID": "drama_dialogue2800801",
     "part": "0",
@@ -347375,6 +347831,25 @@
     "ch": "探查此地，终究有些风险，我支你来此，万一你死掉了，我可就罪过了。",
     "tc": "探查此地，終究有些風險，我支你來此，萬一你死掉了，我可就罪過了。",
     "en": "Investigar este lugar tem seus riscos. Fui eu que te mandei aqui e, se você morresse, a culpa pesaria muito sobre mim."
+  },
+  {
+    "id": "8260071",
+    "keyID": "drama_dialogue2801113",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "废话少说，准备好了没？",
+    "tc": "廢話少說，準備好了沒？",
+    "en": "Chega de conversa. Está pronto?"
   },
   {
     "id": "8260072",
@@ -349429,6 +349904,25 @@
     "en": "Você sugere que consigamos alguns manuais raros para atraí-la à nossa armadilha?"
   },
   {
+    "id": "8260182",
+    "keyID": "drama_dialogue2802085",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "她觉得自己怀着寒气，会祸害旁人，于是在无人荒野安身落脚，免得在人迹之处害了别人。",
+    "tc": "她覺得自己懷著寒氣，會禍害旁人，於是在無人荒野安身落腳，免得在人跡之處害了別人。",
+    "en": "Ela acredita que a aura gélida que carrega pode prejudicar os outros; por isso se instalou numa região selvagem e desabitada, para não fazer mal a ninguém onde há gente."
+  },
+  {
     "id": "8260183",
     "keyID": "drama_dialogue2802086",
     "part": "0",
@@ -350187,6 +350681,25 @@
     "ch": "弄明白一切……真的有那么重要吗？我不值得……",
     "tc": "弄明白一切……真的有那麼重要嗎？我不值得……",
     "en": "Desvendar a verdade é... tão importante assim? Não mereço tanto esforço..."
+  },
+  {
+    "id": "8260224",
+    "keyID": "drama_dialogue2802561",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "你跟我来……",
+    "tc": "你跟我來……",
+    "en": "Venha comigo..."
   },
   {
     "id": "8260225",
@@ -353191,6 +353704,25 @@
     "en": "Corra! Não consigo mais segurar!"
   },
   {
+    "id": "8260383",
+    "keyID": "drama_dialogue2803781",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "啊！别……不要……",
+    "tc": "啊！別……不要……",
+    "en": "Ah! Não... Não faça isso..."
+  },
+  {
     "id": "8260384",
     "keyID": "drama_dialogue2803782",
     "part": "0",
@@ -354462,6 +354994,25 @@
     "ch": "将那女的解决了，拿下龙鳞。快走，这就跟上那少女。",
     "tc": "將那女的解決了，拿下龍鱗。快走，這就跟上那少女。",
     "en": "Dizem que o reino místico fica bem aqui perto, brilhando e transbordando de Qi! Quem se importa se é verdade ou não? Vamos lá conferir!"
+  },
+  {
+    "id": "8260452",
+    "keyID": "drama_dialogue2810005",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "嘿嘿，你还是跟以前一样心狠手辣啊。我仿佛都能看见那少女惨呼痛哭的样子了。",
+    "tc": "嘿嘿，你還是跟以前一樣心狠手辣啊。我仿佛都能看見那少女慘呼痛哭的樣子了。",
+    "en": "Hehe, você continua tão cruel quanto antes. Quase consigo ver a garota gritando e chorando."
   },
   {
     "id": "8260453",
@@ -355773,6 +356324,25 @@
     "ch": "那名修士推着敖瑶前行，少女翻着白眼当先进入，他也随后没入裂隙之中。",
     "tc": "那名修士推著敖瑤前行，少女翻著白眼當先進入，他也隨後沒入裂隙之中。",
     "en": "Está pronto?"
+  },
+  {
+    "id": "8260522",
+    "keyID": "drama_dialogue2810511",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "咦，是你！快走快走！那家伙被妖兽逮住了！",
+    "tc": "咦，是你！快走快走！那傢伙被妖獸逮住了！",
+    "en": "Ora, é você! Vamos, rápido! Aquele sujeito foi pego por um monstro!"
   },
   {
     "id": "8260523",
@@ -359974,6 +360544,25 @@
     "en": "Espero que tudo dê certo para você."
   },
   {
+    "id": "8260745",
+    "keyID": "drama_dialogue2812119",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "别了。",
+    "tc": "別了。",
+    "en": "Adeus."
+  },
+  {
     "id": "8260746",
     "keyID": "drama_dialogue2812151",
     "part": "0",
@@ -362083,6 +362672,25 @@
     "en": "Encontrei um jeito de contornar isso. Este mundo não me afeta tanto agora. Só preciso encontrar um jeito de voltar de tempos em tempos, e isso basta."
   },
   {
+    "id": "8260860",
+    "keyID": "drama_dialogue2812741",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "是呢。",
+    "tc": "是呢。",
+    "en": "Sim."
+  },
+  {
     "id": "8260861",
     "keyID": "drama_dialogue2812751",
     "part": "0",
@@ -363242,6 +363850,25 @@
     "en": "Por quê?"
   },
   {
+    "id": "8261000",
+    "keyID": "drama_option28060022",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "好啊好啊",
+    "tc": "好啊好啊",
+    "en": "Claro, claro!"
+  },
+  {
     "id": "8261001",
     "keyID": "drama_option28064011",
     "part": "0",
@@ -363639,6 +364266,25 @@
     "ch": "我更在乎你",
     "tc": "我更在乎你",
     "en": "Me importo mais com você"
+  },
+  {
+    "id": "8261022",
+    "keyID": "drama_option28072052",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "正是如此",
+    "tc": "正是如此",
+    "en": "Exatamente."
   },
   {
     "id": "8261023",
@@ -381482,6 +382128,25 @@
     "en": "Eu nunca soube que Yuan'er poderia ser tão agitado..."
   },
   {
+    "id": "9000677",
+    "keyID": "drama_dialogue2015313",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "甲一，巳六，同人，大有……",
+    "tc": "甲一，巳六，同人，大有……",
+    "en": "A1, f6, Tongren, Dayou…"
+  },
+  {
     "id": "9000678",
     "keyID": "drama_dialogue2015314",
     "part": "0",
@@ -391017,7 +391682,7 @@
     "emotionID": "0",
     "ch": "盟主，你……你可要想明白了……刑天之强，实是匪夷所思，若非我替你突破境界，你可是全无胜机……",
     "tc": "盟主，你……你可要想明白了……刑天之強，實是匪夷所思，若非我替你突破境界，你可是全無勝機……",
-    "en": "Mestre, eu... eu espero que você tenha pensado bem... O poder de Xingtian é esmagador sem paralelo. Você não teria a menor chance se eu não tivesse ajudado você a fazer a descoberta do reino..."
+    "en": "Mestre, eu... eu espero que você tenha pensado bem... O poder de Xingtian é esmagador sem paralelo. Você não teria a menor chance se eu não tivesse ajudado você a avançar de reino..."
   },
   {
     "id": "9001192",
@@ -401619,7 +402284,7 @@
     "emotionID": "0",
     "ch": "宗主大人，我宗灵阁内现有的逆天改命为<r>{schoolFate|A}</r>，您确认要进行更改吗？",
     "tc": "宗主大人，我宗靈閣內現有的逆天改命為<r>{schoolFate|A}</r>，您確認要進行更改嗎？",
-    "en": "Líder da Seita, o atual Reescrever o Destino em nosso Pavilhão Espiritual é <r>{schoolFate|A}</r>. Tem certeza de que deseja alterá-lo?"
+    "en": "Líder da Seita, a Reescrita do Destino atual do nosso Pavilhão dos Espíritos é <r>{schoolFate|A}</r>. Tem certeza de que deseja alterá-la?"
   },
   {
     "id": "9102702",
@@ -401638,7 +402303,7 @@
     "emotionID": "0",
     "ch": "传闻本次在<g>永宁州</g>举办的拍卖会中，有稀世珍宝<b>太古残卷</b>现世，此物可更改宗门逆天改命，势必成为各大宗门的必争之物。",
     "tc": "傳聞本次在<g>永寧州</g>舉辦的拍賣會中，有稀世珍寶<b>太古殘卷</b>現世，此物可更改宗門逆天改命，勢必成為各大宗門的必爭之物。",
-    "en": "Dizem que no leilão de <g>Yong Ning</g> vai estar à disposição um tesouro raro chamado <b>Pergaminho Remanescente dos Éons</b>. Esse tesouro pode reescrever o destino de uma seita, e todas as grandes seitas vão disputá-lo."
+    "en": "Dizem que no leilão de <g>Yong Ning</g> vai estar à disposição um tesouro raro chamado <b>Pergaminho Remanescente dos Éons</b>. Esse tesouro pode alterar a Reescrita do Destino de uma seita, e todas as grandes seitas vão disputá-lo."
   },
   {
     "id": "9102703",
@@ -401657,7 +402322,7 @@
     "emotionID": "0",
     "ch": "传闻本次在<g>华封州</g>举办的拍卖会中，有稀世珍宝<b>太古残卷</b>现世，此物可更改宗门逆天改命，势必成为各大宗门的必争之物。",
     "tc": "傳聞本次在<g>華封州</g>舉辦的拍賣會中，有稀世珍寶<b>太古殘卷</b>現世，此物可更改宗門逆天改命，勢必成為各大宗門的必爭之物。",
-    "en": "Dizem que no leilão de <g>Hua Feng</g> vai estar à disposição um tesouro raro chamado <b>Pergaminho Remanescente dos Éons</b>. Esse tesouro pode reescrever o destino de uma seita, e todas as grandes seitas vão disputá-lo."
+    "en": "Dizem que no leilão de <g>Hua Feng</g> vai estar à disposição um tesouro raro chamado <b>Pergaminho Remanescente dos Éons</b>. Esse tesouro pode alterar a Reescrita do Destino de uma seita, e todas as grandes seitas vão disputá-lo."
   },
   {
     "id": "9102704",
@@ -401676,7 +402341,7 @@
     "emotionID": "0",
     "ch": "传闻本次在<g>云陌州</g>举办的拍卖会中，有稀世珍宝<b>太古残卷</b>现世，此物可更改宗门逆天改命，势必成为各大宗门的必争之物。",
     "tc": "傳聞本次在<g>雲陌州</g>舉辦的拍賣會中，有稀世珍寶<b>太古殘卷</b>現世，此物可更改宗門逆天改命，勢必成為各大宗門的必爭之物。",
-    "en": "Dizem que no leilão de <g>Yun Mo</g> vai estar à disposição um tesouro raro chamado <b>Pergaminho Remanescente dos Éons</b>. Esse tesouro pode reescrever o destino de uma seita, e todas as grandes seitas vão disputá-lo."
+    "en": "Dizem que no leilão de <g>Yun Mo</g> vai estar à disposição um tesouro raro chamado <b>Pergaminho Remanescente dos Éons</b>. Esse tesouro pode alterar a Reescrita do Destino de uma seita, e todas as grandes seitas vão disputá-lo."
   },
   {
     "id": "9102705",
@@ -401695,7 +402360,7 @@
     "emotionID": "0",
     "ch": "传闻本次在<g>暮仙州</g>举办的拍卖会中，有稀世珍宝<b>太古残卷</b>现世，此物可更改宗门逆天改命，势必成为各大宗门的必争之物。",
     "tc": "傳聞本次在<g>暮仙州</g>舉辦的拍賣會中，有稀世珍寶<b>太古殘卷</b>現世，此物可更改宗門逆天改命，勢必成為各大宗門的必爭之物。",
-    "en": "Dizem que no leilão de <g>Mu Xian</g> vai estar à disposição um tesouro raro chamado <b>Pergaminho Remanescente dos Éons</b>. Esse tesouro pode reescrever o destino de uma seita, e todas as grandes seitas vão disputá-lo."
+    "en": "Dizem que no leilão de <g>Mu Xian</g> vai estar à disposição um tesouro raro chamado <b>Pergaminho Remanescente dos Éons</b>. Esse tesouro pode alterar a Reescrita do Destino de uma seita, e todas as grandes seitas vão disputá-lo."
   },
   {
     "id": "9102706",
@@ -401714,7 +402379,7 @@
     "emotionID": "0",
     "ch": "传闻本次在<g>赤幽州</g>举办的拍卖会中，有稀世珍宝<b>太古残卷</b>现世，此物可更改宗门逆天改命，势必成为各大宗门的必争之物。",
     "tc": "傳聞本次在<g>赤幽州</g>舉辦的拍賣會中，有稀世珍寶<b>太古殘卷</b>現世，此物可更改宗門逆天改命，勢必成為各大宗門的必爭之物。",
-    "en": "Dizem que no leilão de <g>Chi You</g> vai estar à disposição um tesouro raro chamado <b>Pergaminho Remanescente dos Éons</b>. Esse tesouro pode reescrever o destino de uma seita, e todas as grandes seitas vão disputá-lo."
+    "en": "Dizem que no leilão de <g>Chi You</g> vai estar à disposição um tesouro raro chamado <b>Pergaminho Remanescente dos Éons</b>. Esse tesouro pode alterar a Reescrita do Destino de uma seita, e todas as grandes seitas vão disputá-lo."
   },
   {
     "id": "9102801",
@@ -402417,7 +403082,7 @@
     "emotionID": "7",
     "ch": "你送过我好东西，我也把这蛊雕的羽毛送你，希望能给你带来好运。",
     "tc": "你送過我好東西，我也把這蠱雕的羽毛送你，希望能給你帶來好運。",
-    "en": "Lembro-me de seus presentes. Aqui, pegue isso. Esta é a pena da Águia Demoníaca, e espero que possa lhe trazer boa sorte."
+    "en": "Lembro-me de seus presentes. Aqui, pegue isso. Esta é a pena do Gudiao, e espero que possa lhe trazer boa sorte."
   },
   {
     "id": "9102838",
@@ -403804,7 +404469,7 @@
     "emotionID": "0",
     "ch": "{0}偶遇一修仙者在准备突破境界，趁其不备偷得{1}；该修仙者最终因雷劫击打而丧生。",
     "tc": "{0}偶遇一修仙者在準備突破境界，趁其不備偷得{1}；該修仙者最終因雷劫擊打而喪生。",
-    "en": "{0} viu um cultivador prestes a fazer o Avanço e roubou {1} sem ser notado; o cultivador morreu atingido pela Provação do Raio."
+    "en": "{0} viu um cultivador prestes a fazer o Avanço e roubou {1} sem ser notado; o cultivador morreu atingido pela Tribulação do Raio."
   },
   {
     "id": "9200203",
@@ -403842,7 +404507,7 @@
     "emotionID": "0",
     "ch": "{0}于修仙者突破之际进行捣乱，使此人走火入魔。{0}趁其失常，取走此人{2}个{1}。",
     "tc": "{0}於修仙者突破之際進行搗亂，使此人走火入魔。{0}趁其失常，取走此人{2}個{1}。",
-    "en": "{0} perturbou um cultivador durante sua tentativa de fazer uma descoberta e fez com que eles desviassem o Qi. Então {0} levou {1} x{2} antes de se recuperar."
+    "en": "{0} perturbou um cultivador durante seu Avanço e fez com que eles desviassem o Qi. Então {0} levou {1} x{2} antes de se recuperar."
   },
   {
     "id": "9200205",
@@ -406578,7 +407243,7 @@
     "emotionID": "0",
     "ch": "目前炼妖壶版本各功能还在测试阶段，部分细节有待优化，非常感谢您的积极参与！",
     "tc": "目前煉妖壺版本各功能還在測試階段，部分細節有待優化，非常感謝您的積極參與！",
-    "en": "No momento, as funções da versão do pote de refino demoníaco ainda estão em fase de teste e alguns detalhes precisam ser otimizados. Muito obrigado por sua participação ativa!"
+    "en": "No momento, as funções da Cabaça Mítica ainda estão em fase de testes, e alguns detalhes ainda serão aprimorados. Muito obrigado pela sua participação!"
   },
   {
     "id": "9211052",
@@ -406597,7 +407262,7 @@
     "emotionID": "0",
     "ch": "开局选择了炼妖壶神器，战斗中击败部分妖兽可将其吸入壶中；随后在炼妖壶界面中将其炼化为壶妖并护卫您左右，战斗中可按F键召唤壶妖协助战斗。",
     "tc": "開局選擇了煉妖壺神器，戰鬥中擊敗部分妖獸可將其吸入壺中；隨後在煉妖壺界面中將其煉化為壺妖並護衛您左右，戰鬥中可按F鍵召喚壺妖協助戰鬥。",
-    "en": "O artefato pote mágico é selecionado no início do jogo, e alguns monstros podem ser sugados para dentro do pote ao derrotar alguns monstros na batalha; então, na interface do pote demoníaco, ele será refinado em um monstro pote e protegerá você Durante a batalha, você pode pressionar a tecla F para convocar o monstro do pote para ajudar na luta."
+    "en": "Você escolheu o artefato Cabaça Mítica no início do jogo: ao derrotar certas bestas em batalha, você pode absorvê-las na cabaça. Depois, na tela da Cabaça Mítica, refine-as em Diabretes, que protegerão você. Em batalha, pressione F para invocar o Diabrete e lutar ao seu lado."
   },
   {
     "id": "9211053",
@@ -428333,7 +428998,7 @@
     "emotionID": "0",
     "ch": "日夜思考着如何复仇在仇恨的驱动下，勤修苦练，修为大进突破到了{0}",
     "tc": "日夜思考著如何復仇在仇恨的驅動下，勤修苦練，修為大進突破到了{0}",
-    "en": "Consumido por pensamentos de vingança e movido pelo ódio, coloquei todo o meu esforço em meu treinamento. Valeu a pena e fiz uma grande descoberta para {0}."
+    "en": "Consumido por pensamentos de vingança e movido pelo ódio, coloquei todo o meu esforço em meu treinamento. Valeu a pena e avancei até {0}."
   },
   {
     "id": "10591202",
@@ -428960,7 +429625,7 @@
     "emotionID": "0",
     "ch": "振作心情，重练心法，然而一如往日，毫无动静。",
     "tc": "振作心情，重練心法，然而一如往日，毫無動靜。",
-    "en": "Tentou de novo praticar Técnicas Mentais, mas em vão, como sempre."
+    "en": "Tentou se animar e praticar de novo a Habilidade Mental, mas, como sempre, em vão."
   },
   {
     "id": "10591611",
@@ -429074,7 +429739,7 @@
     "emotionID": "0",
     "ch": "回到家中研读秘籍，数月不出。",
     "tc": "回到家中研讀秘笈，數月不出。",
-    "en": "De volta para casa para estudar cheats, sem sair por vários meses."
+    "en": "Voltou para casa para estudar manuais e passou vários meses sem sair."
   },
   {
     "id": "10591617",
@@ -439014,6 +439679,25 @@
     "en": "A figura em fuga corre como uma ventania feroz, mas, de repente, tropeça e cai no chão. Ela rola até a sua frente, e você vê um fio vermelho no canto da boca dela. A mulher respira com dificuldade; ela se apoia no chão com os braços, tentando se levantar de novo."
   },
   {
+    "id": "10303005",
+    "keyID": "drama_dialogue2661005",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "-1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "可恶……",
+    "tc": "可惡……",
+    "en": "Maldição..."
+  },
+  {
     "id": "10303006",
     "keyID": "drama_dialogue2661006",
     "part": "0",
@@ -439468,6 +440152,25 @@
     "ch": "你要不要跟我一起去？找到好东西的话归你，怎样？",
     "tc": "你要不要跟我一起去？找到好東西的話歸你，怎樣？",
     "en": "Quer vir comigo? Qualquer tesouro encontrado na jornada será seu, combinado?"
+  },
+  {
+    "id": "10303030",
+    "keyID": "drama_dialogue2661046",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "-1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "那走吧！",
+    "tc": "那走吧！",
+    "en": "Então vamos!"
   },
   {
     "id": "10303031",
@@ -440266,6 +440969,25 @@
     "ch": "哼，你看我日记？",
     "tc": "哼，你看我日記？",
     "en": "Ora? Está lendo o meu diário?"
+  },
+  {
+    "id": "10303073",
+    "keyID": "drama_dialogue2661114",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "-1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "噗呲，没有生气。",
+    "tc": "噗呲，沒有生氣。",
+    "en": "Hehe, não estou com raiva."
   },
   {
     "id": "10303074",
@@ -441408,6 +442130,25 @@
     "en": "Junto comigo? E se eu te disser que agora estou planejando uma viagem ao submundo?"
   },
   {
+    "id": "10303135",
+    "keyID": "drama_dialogue2661308",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "-1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "10",
+    "ch": "咳咳……咳咳……",
+    "tc": "咳咳……咳咳……",
+    "en": "Cof, cof..."
+  },
+  {
     "id": "10303136",
     "keyID": "drama_dialogue2661309",
     "part": "0",
@@ -441444,6 +442185,25 @@
     "ch": "她一言不发在附近搜寻半天，终于在午后停下来坐倒地上。只见伊人嘴唇上血色褪尽，脸色煞白已是十分难受的样子。",
     "tc": "她一言不發在附近搜尋半天，終於在午後停下來坐倒地上。只見伊人嘴唇上血色褪盡，臉色煞白已是十分難受的樣子。",
     "en": "Ela continua procurando algo neste lugar em silêncio e só para à tarde. Agora está sentada no chão; os lábios e o rosto estão pálidos, como se tivesse gastado todas as forças."
+  },
+  {
+    "id": "10303138",
+    "keyID": "drama_dialogue2661311",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "-1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "10",
+    "ch": "哼，假惺惺的家伙。",
+    "tc": "哼，假惺惺的傢伙。",
+    "en": "Hmph. Que falsidade."
   },
   {
     "id": "10303139",
@@ -444277,6 +445037,25 @@
     "en": "Todos os seres prezam a própria vida. E agora você quer desistir dela?"
   },
   {
+    "id": "10303291",
+    "keyID": "drama_dialogue2661599",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "-1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "闭嘴！",
+    "tc": "閉嘴！",
+    "en": "Cale-se!"
+  },
+  {
     "id": "10303292",
     "keyID": "drama_dialogue2661600",
     "part": "0",
@@ -444294,6 +445073,25 @@
     "ch": "{name|B}正在两重人格正在互相争执，下方道心阁与蚀心殿的首领同时发现这边的声息，一起朝这边看来。",
     "tc": "{name|B}正在兩重人格正在互相爭執，下方道心閣與蝕心殿的首領同時發現這邊的聲息，一起朝這邊看來。",
     "en": "Os líderes do Pavilhão e do Templo notam a discussão entre as duas personalidades de {name|B}. Os dois olham para o local ao mesmo tempo."
+  },
+  {
+    "id": "10303293",
+    "keyID": "drama_dialogue2661601",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "-1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "是谁？！",
+    "tc": "是誰？！",
+    "en": "Quem está aí?!"
   },
   {
     "id": "10303294",
@@ -446101,6 +446899,25 @@
     "en": "Isso não é verdade"
   },
   {
+    "id": "10303391",
+    "keyID": "drama_option26611442",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "-1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "也许吧",
+    "tc": "也許吧",
+    "en": "Talvez."
+  },
+  {
     "id": "10303392",
     "keyID": "drama_option26611601",
     "part": "0",
@@ -447334,6 +448151,25 @@
     "ch": "你跟我走",
     "tc": "你跟我走",
     "en": "Venha comigo"
+  },
+  {
+    "id": "10303458",
+    "keyID": "drama_option26616031",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "-1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "救援{name|B}",
+    "tc": "救援{name|B}",
+    "en": "Resgatar {name|B}"
   },
   {
     "id": "10303459",
@@ -451155,6 +451991,25 @@
     "en": "Sinto muito a sua falta... Você tem tempo livre agora? Vamos fazer um Cultivo Duplo, que tal?"
   },
   {
+    "id": "10303660",
+    "keyID": "drama_dialogue2680725",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "-1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "……嗯！",
+    "tc": "……嗯！",
+    "en": "...Sim!"
+  },
+  {
     "id": "10303661",
     "keyID": "drama_dialogue2680730",
     "part": "0",
@@ -453414,6 +454269,25 @@
     "ch": "不过在下总有一天我会送你一份大礼的！但是哪一天就说不清了。哈哈哈哈哈。",
     "tc": "不過在下總有一天我會送你一份大禮的！但是哪一天就說不清了。哈哈哈哈哈。",
     "en": "Mas um dia com certeza vou te trazer algo valioso! Bem, \\\"um dia\\\" quer dizer que não sei a data. Hahaha."
+  },
+  {
+    "id": "10303782",
+    "keyID": "drama_dialogue2710000",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "一阶段",
+    "tc": "一階段",
+    "en": "Primeira fase"
   },
   {
     "id": "10303783",
@@ -456150,6 +457024,25 @@
     "ch": "恩人，你来了呀，真抱歉呢，上回在外忙乎，没能与你一同外出探索。走，咱们出去走走！",
     "tc": "恩人，你來了呀，真抱歉呢，上回在外忙乎，沒能與你一同外出探索。走，咱們出去走走！",
     "en": "Saudações, meu salvador! Da última vez eu estava fora resolvendo umas coisas e não pude explorar com você. Mas vamos partir agora!"
+  },
+  {
+    "id": "10303928",
+    "keyID": "drama_dialogue2710810",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "走走走！恩人，这就出发！",
+    "tc": "走走走！恩人，這就出發！",
+    "en": "Vamos, vamos! Benfeitor, partiremos agora mesmo!"
   },
   {
     "id": "10303929",
@@ -463866,6 +464759,44 @@
     "en": "O que você está fazendo, afinal?"
   },
   {
+    "id": "10304346",
+    "keyID": "drama_option27203371",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "阻止{name|B}",
+    "tc": "阻止{name|B}",
+    "en": "Impedir {name|B}"
+  },
+  {
+    "id": "10304347",
+    "keyID": "drama_option27203372",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "放走{name|B}",
+    "tc": "放走{name|B}",
+    "en": "Deixar {name|B} ir"
+  },
+  {
     "id": "10304348",
     "keyID": "drama_option27203831",
     "part": "0",
@@ -467229,6 +468160,25 @@
     "en": "Parar enquanto está ganhando"
   },
   {
+    "id": "10305022",
+    "keyID": "drama_option81162001",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "再抽一次",
+    "tc": "再抽一次",
+    "en": "Sortear novamente"
+  },
+  {
     "id": "10305023",
     "keyID": "drama_option81162002",
     "part": "0",
@@ -467645,6 +468595,44 @@
     "ch": "剑上诡异危险的气息吸引着你，等回过神来的时候才发现，不知何时剑已被你牢牢抓在手中…",
     "tc": "劍上詭異危險的氣息吸引著你，等回過神來的時候才發現，不知何時劍已被你牢牢抓在手中…",
     "en": "Esta espada não é uma arma comum. É uma lâmina amaldiçoada que irradia uma energia sinistra, faminta por almas."
+  },
+  {
+    "id": "10306002",
+    "keyID": "drama_dialogue8117002",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "一种仿佛不是来自于这个世界的凄厉声音从剑上传来，剑也随之失去灵性慢慢消散…",
+    "tc": "一種仿佛不是來自於這個世界的悽厲聲音從劍上傳來，劍也隨之失去靈性慢慢消散…",
+    "en": "Um som agudo e lúgubre, como se viesse de outro mundo, irrompe da espada. A lâmina perde a espiritualidade e se dissipa aos poucos…"
+  },
+  {
+    "id": "10306003",
+    "keyID": "drama_dialogue8117003",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "一股狂暴邪恶的力量从剑中冲出，吞噬了对方的元魂。",
+    "tc": "一股狂暴邪惡的力量從劍中衝出，吞噬了對方的元魂。",
+    "en": "Uma força violenta e maligna irrompe da espada e devora a alma do adversário."
   },
   {
     "id": "10306004",
@@ -468160,6 +469148,44 @@
     "en": "Devorar a alma"
   },
   {
+    "id": "10306511",
+    "keyID": "drama_option81170001",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "拾取",
+    "tc": "拾取",
+    "en": "Pegar"
+  },
+  {
+    "id": "10306512",
+    "keyID": "drama_option81170002",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "销毁",
+    "tc": "銷毀",
+    "en": "Destruir"
+  },
+  {
     "id": "10306513",
     "keyID": "drama_option81170003",
     "part": "0",
@@ -468196,6 +469222,25 @@
     "ch": "追杀",
     "tc": "追殺",
     "en": "Perseguir"
+  },
+  {
+    "id": "10306515",
+    "keyID": "drama_option81173012",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "放过",
+    "tc": "放過",
+    "en": "Poupar"
   },
   {
     "id": "10306517",
@@ -480491,6 +481536,25 @@
     "en": "{name|B} olha para longe, parecendo ter tomado uma decisão no coração {gender1|B}. Com um aceno firme, {gender|B} parte rumo ao horizonte."
   },
   {
+    "id": "10310510",
+    "keyID": "drama_option28301051",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "观察",
+    "tc": "觀察",
+    "en": "Observar"
+  },
+  {
     "id": "10310511",
     "keyID": "drama_option28301052",
     "part": "0",
@@ -481610,6 +482674,25 @@
     "ch": "沙盘日志之二",
     "tc": "沙盤日誌之二",
     "en": "Registro da Mesa de Areia II"
+  },
+  {
+    "id": "10310570",
+    "keyID": "drama_option28327042",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "寻找{name|B}",
+    "tc": "尋找{name|B}",
+    "en": "Procurar {name|B}"
   },
   {
     "id": "10310571",
@@ -483151,6 +484234,25 @@
     "en": "Sair por enquanto"
   },
   {
+    "id": "10310656",
+    "keyID": "drama_option28334231",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "帮助{name|B}",
+    "tc": "幫助{name|B}",
+    "en": "Ajudar {name|B}"
+  },
+  {
     "id": "10310657",
     "keyID": "drama_option28334232",
     "part": "0",
@@ -484006,6 +485108,63 @@
     "en": "Ficar em silêncio"
   },
   {
+    "id": "10310702",
+    "keyID": "item_name2830110",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "不明残灵",
+    "tc": "不明殘靈",
+    "en": "Fragmento de Alma Misterioso"
+  },
+  {
+    "id": "10310703",
+    "keyID": "item_name2830717",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "幽冥幻方",
+    "tc": "幽冥幻方",
+    "en": "Cubo Ilusório do Submundo"
+  },
+  {
+    "id": "10310704",
+    "keyID": "item_name2831212",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "日月明环",
+    "tc": "日月明環",
+    "en": "Anel Luminoso do Sol e da Lua"
+  },
+  {
     "id": "10310705",
     "keyID": "item_name2833781",
     "part": "0",
@@ -484327,6 +485486,25 @@
     "ch": "帮助银耳寻找物品，来和修仙者进行交换。\\n需要灵石×1000，{itemLink5021164}×2。",
     "tc": "幫助銀耳尋找物品，來和修仙者進行交換。\\n需要靈石×1000，{itemLink5021164}×2。",
     "en": "Ajude Yin'er a reunir itens para trocar com o cultivador.\nNecessário: Pedras Espirituais x1.000, {itemLink5021164} x2."
+  },
+  {
+    "id": "10310722",
+    "keyID": "taskName2833749",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "危在旦夕",
+    "tc": "危在旦夕",
+    "en": "Perigo Iminente"
   },
   {
     "id": "10310723",
@@ -488224,6 +489402,25 @@
     "en": "Hmm, você é adversário de {name|B} e não vai a lugar nenhum até a sua seita cair em ruína. E, a julgar pelo seu estado atual..."
   },
   {
+    "id": "10310932",
+    "keyID": "drama_dialogue2837612",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "哈哈哈哈哈哈哈！",
+    "tc": "哈哈哈哈哈哈哈！",
+    "en": "Hahahahahaha!"
+  },
+  {
     "id": "10310933",
     "keyID": "drama_dialogue2837613",
     "part": "0",
@@ -488298,6 +489495,25 @@
     "ch": "宗主日理万机，难展欢颜，如今这样，不好吗？这禁制却是万万不能解的。",
     "tc": "宗主日理萬機，難展歡顏，如今這樣，不好嗎？這禁制卻是萬萬不能解的。",
     "en": "Ei, você vive tão ocupado com os assuntos da seita, sem nunca dar um sorriso. Este estado não é muito melhor? Na minha opinião, o selo é absolutamente necessário."
+  },
+  {
+    "id": "10310937",
+    "keyID": "drama_dialogue2837617",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "哈哈哈哈哈，哼！哈哈哈哈……嗝！",
+    "tc": "哈哈哈哈哈，哼！哈哈哈哈……嗝！",
+    "en": "Hahahahaha, hmph! Hahahaha... *hic*!"
   },
   {
     "id": "10310938",
@@ -489001,6 +490217,25 @@
     "ch": "阁下见识高明，在下佩服……",
     "tc": "閣下見識高明，在下佩服……",
     "en": "A sua sabedoria é profunda, tenho de admitir..."
+  },
+  {
+    "id": "10310976",
+    "keyID": "drama_dialogue2837656",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "承认。",
+    "tc": "承認。",
+    "en": "De fato."
   },
   {
     "id": "10310977",
@@ -492024,6 +493259,25 @@
     "en": "Hmph, sempre esperei dos outros nada além de olhares frios e armas em punho. Venha!"
   },
   {
+    "id": "10440002",
+    "keyID": "drama_dialogue2850002",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "无耻！",
+    "tc": "無恥！",
+    "en": "Sem-vergonha!"
+  },
+  {
     "id": "10440003",
     "keyID": "drama_dialogue2850003",
     "part": "0",
@@ -492269,6 +493523,25 @@
     "ch": "我早就知道会有这么一天，来战吧！",
     "tc": "我早就知道會有這麼一天，來戰吧！",
     "en": "Eu sabia que este dia chegaria. Vamos lutar!"
+  },
+  {
+    "id": "10440102",
+    "keyID": "drama_dialogue2850102",
+    "part": "0",
+    "goal": "0",
+    "active": "0",
+    "characterGroup": "0",
+    "relation": "0",
+    "condition": "0",
+    "weight": "1",
+    "group": "0",
+    "icon": "0",
+    "pointColor": "01",
+    "vocal": "0",
+    "emotionID": "0",
+    "ch": "无耻。",
+    "tc": "無恥。",
+    "en": "Sem-vergonha."
   },
   {
     "id": "10440103",
