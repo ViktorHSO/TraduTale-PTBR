@@ -450,12 +450,16 @@ def preparar(conn: sqlite3.Connection, saida: Path,
         if not divergentes:
             continue
         grupos: dict[str, dict] = {}
+        exatos: dict[str, dict] = {}
         for r in ocorrencias:
             grupo = grupo_contexto(r["contexto"], r["tipo_texto"])
             g = grupos.setdefault(grupo, {"total": 0, "divergentes": 0, "amostras": []})
             g["total"] += 1
+            e = exatos.setdefault(r["contexto"], {"total": 0, "divergentes": 0})
+            e["total"] += 1
             if r in divergentes:
                 g["divergentes"] += 1
+                e["divergentes"] += 1
                 if len(g["amostras"]) < 5:
                     g["amostras"].append({
                         "tabela": r["tabela"], "id": str(r["entrada_id"]),
@@ -468,6 +472,9 @@ def preparar(conn: sqlite3.Connection, saida: Path,
             "total_com_termo": len(ocorrencias),
             "total_divergente": len(divergentes),
             "por_grupo": grupos,
+            "por_contexto_exato": dict(sorted(
+                exatos.items(), key=lambda kv: -kv[1]["divergentes"]
+            )),
             "acao": "revisar_por_contexto_sem_substituicao_global",
         })
     termos.sort(key=lambda x: -x["total_divergente"])

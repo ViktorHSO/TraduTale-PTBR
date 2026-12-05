@@ -89,7 +89,9 @@ termo chinês no original e a forma esperada no destino. O resultado foi agrupad
 por contexto: notas de patch, diálogo, item, interface, questionário, missão,
 habilidade, nome e outros.
 
-O agrupamento deixa claro que:
+O arquivo traz a contagem por grupo de contexto e por contexto exato, para que a
+decisão não seja tomada a partir de uma contagem agregada. O agrupamento deixa
+claro que:
 
 - notas de patch históricas concentram parte das divergências e não devem
   orientar substituição global;
