@@ -4,15 +4,15 @@ Tradução para o português do Brasil de **Tale of Immortal** (鬼谷八荒), f
 
 Interface, itens, habilidades, destinos, missões, diálogos de história e o registro de vida dos NPCs.
 
-> **Branch `release/v1.1-rc1`: candidata experimental v1.1 RC1.** Esta branch traz os arquivos de tradução da candidata à versão 1.1, ainda em homologação no jogo.
-> - Ela **não é uma release estável**: os textos podem mudar depois dos testes.
-> - A versão estável continua sendo a **v1.0.0**, na branch `main` e na aba Releases.
-> - O que mudou está em [`CHANGELOG.md`](CHANGELOG.md).
-> - Ainda não há pacote exportado da RC1 na aba Releases.
+> **Versão atual: v1.1 RC1 (candidata à 1.1).** A branch `main` contém os arquivos de tradução da v1.1 RC1.
+> - **Pré-lançamento:** [**v1.1.0-rc.1**](https://github.com/ViktorHSO/TraduTale-PTBR/releases/tag/v1.1.0-rc.1) na aba Releases. Traz melhorias significativas em relação à 1.0; o que mudou está em [`CHANGELOG.md`](CHANGELOG.md).
+> - **Versão estável:** [**v1.0.0**](https://github.com/ViktorHSO/TraduTale-PTBR/releases/tag/v1.0.0), que continua disponível para quem preferir ou quiser voltar.
+> - Os testes finais dentro do jogo estão em andamento, então alguns textos da RC1 ainda podem mudar até a 1.1 estável.
+> - Encontrou um problema? Relate na aba [Issues](https://github.com/ViktorHSO/TraduTale-PTBR/issues).
 
 ## Instalação
 
-1. Baixe o `.zip` da versão mais recente na aba [**Releases**](https://github.com/ViktorHSO/TraduTale-PTBR/releases).
+1. Baixe o `.zip` na aba [**Releases**](https://github.com/ViktorHSO/TraduTale-PTBR/releases): o da v1.1.0-rc.1 (pré-lançamento) ou o da v1.0.0 (estável).
 2. Extraia a pasta `Mod_a21Qjs` dentro de `ModExportData`, na pasta de instalação do jogo:
    ```
    <pasta do jogo>\ModExportData\Mod_a21Qjs\
