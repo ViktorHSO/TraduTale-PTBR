@@ -108,8 +108,8 @@
     "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [每使用X次技能 = a cada X usos (não 'usar as habilidades X'); 蛟龙 = Jiaolong (5595)]"
    },
    "52016": {
-    "en": "A cada &1000341_moveLength& jardas percorridas, uma Sombra Inflexível irrompe na posição do inimigo mais próximo, causando dano com poder &27403_shwl|x10|f0& por segundo aos inimigos na área.",
-    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [码 = jardas; 威力/秒 = poder por segundo; 不屈之影 = Sombra Inflexível]"
+    "en": "A cada &1000341_moveLength& jardas percorridas, um Espírito Inflexível irrompe na posição do inimigo mais próximo, causando dano com poder &27403_shwl|x10|f0& por segundo aos inimigos na área.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [码 = jardas; 威力/秒 = poder por segundo; 不屈之影 = Espírito Inflexível (mesma entidade do título fateName100034/51906; EN Unyielding Spirit nas duas linhas) — RC1, revisão independente]"
    },
    "52028": {
     "en": "Atributo de Lâmina &10104_bladeBasUp&. Cada ponto de Atributo de Lâmina concede &10104_bladeToCritV&% de Dano Crítico.",
