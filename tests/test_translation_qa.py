@@ -104,6 +104,30 @@ class Tables(unittest.TestCase):
             self.full["1"]["en"] = "Outro {0}"
             self.assertIn(("critico","C4_C4b_pendente_de_jogo"),self.check("RoleLogLocal",ids=["1"]))
 
+    def test_correcao_de_fonte_exige_assinatura_exata(self):  # Etapa 19: LocalText 13771 (link) e 37299 (tag)
+        self.source["1"] = {"id": "1", "ch": "<r>甲</g>{a}", "en": "<r>First</g> {a}"}
+        self.full["1"] = dict(self.source["1"], en="<r>Primeiro</r> {b}")
+        self.light["1"] = self.full["1"]
+        self.public["1"] = dict(self.source["1"], en="<r>Primeiro</g> {a}")
+        sig = qa.digest(json.dumps(["<r>First</g> {a}", "<r>甲</g>{a}", "<r>Primeiro</r> {b}"],
+                                   ensure_ascii=False, separators=(",", ":")))
+        sem = self.check(ids=["1"])
+        self.assertIn(("critico", "placeholders"), sem)
+        self.assertIn(("critico", "inventario_tags"), sem)
+        with patch.dict(qa.FONTE_CORRIGIDA, {"LocalText/1": sig}):
+            r = self.check(ids=["1"])
+            self.assertEqual([x for x in r if x[0] == "critico"], [])
+            self.assertIn(("excecao", "correcao_de_fonte"), r)
+            # Outro texto no mesmo ID: a exceção não vale.
+            self.full["1"]["en"] = "<r>Outro</r> {b}"
+            self.assertIn(("critico", "placeholders"), self.check(ids=["1"]))
+            # A mesma assinatura não autoriza outra tabela.
+            self.full["1"]["en"] = "<r>Primeiro</r> {b}"
+            self.assertIn(("critico", "placeholders"), self.check("RoleLogLocal", ids=["1"]))
+
+    def test_assinaturas_de_fonte_corrigida_registradas(self):
+        self.assertEqual(sorted(qa.FONTE_CORRIGIDA), ["LocalText/13771", "LocalText/37299"])
+
     def test_teclas_excecao_apenas_no_modo_historico(self):
         for key,(name,text) in qa.KEYS.items():
             row = {"id":key,"key":name,"en":text}

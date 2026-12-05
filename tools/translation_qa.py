@@ -22,6 +22,14 @@ C4 = {
     "121422": "5753e24045822275f97f765e79eb4f2819563b08e25dce5c7a956347bd6fc1e5",
     "1101158": "02a95ba2899d91f713959ec68434f7a76c475663a4d1c368d18a8b016cfaddeb",
 }
+# Etapa 19: defeitos comprovados na própria fonte oficial (chinês e inglês), corrigidos na tradução.
+# Assinatura de [inglês oficial, chinês, destino]: qualquer outro texto, ou o mesmo texto em outro ID, segue crítico.
+# 13771: o requisito do Núcleo Dourado G5 exige 三花丹 (14328, 4062, 8394); a fonte repete o link 1011531 (云中丹)
+#        e a tradução usa 1011541 (六品三花丹). 37299: a fonte abre <r> e fecha </g>; a tradução fecha </r>.
+FONTE_CORRIGIDA = {
+    "LocalText/13771": "a358f62fdefbe77333128f4e472c2b6a192aca2186858876bcfff0b067d6ba38",
+    "LocalText/37299": "56e7c62872f594bde616f21f861f1cff6e35fa2b56714923e65bb0d55d667faa",
+}
 TOKENS = re.compile(r"\{[^{}]*\}|&[^&\s]+&|\$[^$\s]+\$")
 TAGS = re.compile(r"<[^<>\n]+>")
 TAG = re.compile(r"<(/?)([a-z][\w-]*)(?:[ =][^<>]*)?>", re.I)
@@ -87,11 +95,14 @@ def validate_text(table, key, text, source, baseline, emit):
     if not isinstance(ch, str):
         raise ValueError(f"Fonte chinesa inválida: {table}/{key}")
     sources = (en, ch)
+    signature = digest(json.dumps([en, ch, text], ensure_ascii=False, separators=(",", ":")))
+    fonte_corrigida = FONTE_CORRIGIDA.get(f"{table}/{key}") == signature
     tokens = Counter(TOKENS.findall(text))
     if all(tokens != Counter(TOKENS.findall(s)) for s in sources):
-        signature = digest(json.dumps([en, ch, text], ensure_ascii=False, separators=(",", ":")))
         if table == "RoleLogLocal" and C4.get(key) == signature:
             emit("excecao", "C4_C4b_pendente_de_jogo", key)
+        elif fonte_corrigida:
+            emit("excecao", "correcao_de_fonte", key)
         else:
             emit("critico", "placeholders", key)
     if text.count("{") != text.count("}") and en.count("{") == en.count("}"):
@@ -121,7 +132,10 @@ def validate_text(table, key, text, source, baseline, emit):
         # Divergência herdada: o texto mudou, mas as tags continuam exatamente as da versão aprovada anterior
         # (ex.: 36574, emoticons ">_<" lidos como tag). Qualquer tag nova, removida ou alterada segue crítica.
         inherited = isinstance(baseline, str) and tags == TAGS.findall(baseline)
-        emit("aviso" if text == baseline or inherited else "critico", "inventario_tags", key)
+        if fonte_corrigida:
+            emit("excecao", "correcao_de_fonte", key)
+        else:
+            emit("aviso" if text == baseline or inherited else "critico", "inventario_tags", key)
 
 
 def validate_table(table, source, full, light, public, allowed, reproduction):
