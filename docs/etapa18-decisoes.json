@@ -1,0 +1,690 @@
+{
+ "etapa": 18,
+ "reverter_oficial": {},
+ "ajustes": {
+  "LocalText": {
+   "3661": {
+    "en": "Orbe contendo Qi do Vento. É um dos 6 Orbes de Qi e pode ajudar os Cultivadores a alcançar o Núcleo Dourado. Quanto maior sua pureza, maior ajuda ele fornecerá.\n<g>●</g> Obtenha-o matando <r>{#battle_unit_name721}</r> em <r>{#building1001Name4}</r> ( <g>{#areaName4}</g> ). Se <r>{#building1001Name4}</r> não foi gerado no mapa, <r>{#battle_unit_name721}</r> aparecerá em outro lugar.\n<g>●</g> Alternativamente, você pode matar monstros em <r>{#building1001Name4}</r> ( <g>{#areaName4}</g> ) obter <g>Estilhaços de Orbe de Qi do Vento</g>, depois combine-os em Oficinas em várias cidades.",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "3662": {
+    "en": "Orbe contendo Qi do Vento. É um dos 6 Orbes de Qi e pode ajudar os Cultivadores a alcançar o Núcleo Dourado. Quanto maior sua pureza, maior ajuda ele fornecerá.\n<g>●</g> Obtenha-o matando <r>{#battle_unit_name721}</r> em <r>{#building1001Name4}</r> ( <g>{#areaName4}</g> ). Se <r>{#building1001Name4}</r> não foi gerado no mapa, <r>{#battle_unit_name721}</r> aparecerá em outro lugar.\n<g>●</g> Alternativamente, você pode matar monstros em <r>{#building1001Name4}</r> ( <g>{#areaName4}</g> ) obter <g>Estilhaços de Orbe de Qi do Vento</g>, depois combine-os em Oficinas em várias cidades.",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "3663": {
+    "en": "Orbe contendo Qi do Vento. É um dos 6 Orbes de Qi e pode ajudar os Cultivadores a alcançar o Núcleo Dourado. Quanto maior sua pureza, maior ajuda ele fornecerá.\n<g>●</g> Obtenha-o matando <r>{#battle_unit_name721}</r> em <r>{#building1001Name4}</r> ( <g>{#areaName4}</g> ). Se <r>{#building1001Name4}</r> não foi gerado no mapa, <r>{#battle_unit_name721}</r> aparecerá em outro lugar.\n<g>●</g> Alternativamente, você pode matar monstros em <r>{#building1001Name4}</r> ( <g>{#areaName4}</g> ) obter <g>Estilhaços de Orbe de Qi do Vento</g>, depois combine-os em Oficinas em várias cidades.",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "6149": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "6179": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "6204": {
+    "en": "Teleporta-se &510121_ydjl& na direção do movimento e deixa uma imagem ilusória no ponto de partida. A imagem causa &510121_hysh&% de dano e recebe &510121_hyss&% de dano; dura &510121_cxsj& s.\n\nEquipe para receber os atributos abaixo\n    Velocidade de Movimento: &510121_ydsd&\n    Resistência a Crítico: &510121_huxin&",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A19]"
+   },
+   "6981": {
+    "en": "Rio",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "13376": {
+    "en": "Desafie Wuluo novamente",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A20]"
+   },
+   "13735": {
+    "en": "Afaste o Lingyu encrenqueiro desta área para que A Kua possa beber à vontade.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A30]"
+   },
+   "15321": {
+    "en": "A cada &700011_ddcs& vezes que seu escudo bloqueia dano, ele libera uma onda de choque que causa &700011_shwl& de dano $s_tu$ aos inimigos próximos e altera a Velocidade de Movimento deles em &700011_jdys&% por &700011_jssj& s. Sempre que o escudo lançar chamas, escolherá mais &700011_sxsl& alvos aleatórios para receber chamas também. (Selecione para substituir o Escudo Misterioso I; pode ser atualizado para o Escudo Misterioso III)",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A33]"
+   },
+   "15461": {
+    "en": "A cada &700157_shcs& acertos, os ataques dos próximos &700157_bjsj& s são sempre críticos. Recarga &700157_lqsj& s.",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A01/A50/A55 次伤害]"
+   },
+   "15465": {
+    "en": "Cada invocação aliada concede a você &700161_shts&% de dano, até &700161_shts|x700161_djcs|f2&%. Ao receber dano fatal, uma invocação morre em seu lugar e você recupera &700161_tlhf&% da sua Vida Máxima. A substituição da morte ocorre no máximo 1 vez a cada &700161_lqsj& s.",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A12-A14/A35-A39 友方召唤物]"
+   },
+   "15688": {
+    "en": "Ao fazer o Avanço, por um instante sua consciência deixa este mundo; ainda assim, o mundo já está em seu coração.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A22]"
+   },
+   "16285": {
+    "en": "Ren",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16298": {
+    "en": "Ren",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16323": {
+    "en": "Ren",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16359": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16368": {
+    "en": "Ren",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16377": {
+    "en": "Arrebatamento",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16392": {
+    "en": "Ren",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16401": {
+    "en": "Arrebatamento",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16488": {
+    "en": "Ren",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16491": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16524": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16548": {
+    "en": "Ren",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16598": {
+    "en": "Ren",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16606": {
+    "en": "Ren",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16657": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16682": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16707": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16799": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16886": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16918": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16943": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16971": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "16979": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "17055": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "17090": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "17114": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "17139": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "17185": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "17258": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "17304": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "17343": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "17399": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "17413": {
+    "en": "Ren",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "17474": {
+    "en": "Ren",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "17499": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "17547": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "17591": {
+    "en": "Ren",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "17593": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "17630": {
+    "en": "Ren",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "17640": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "17678": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "17703": {
+    "en": "Ren",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "17786": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "17820": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "18252": {
+    "en": "O escudo absorve o dano que você recebe. Acumula até &15112_hdsx& pontos e dura &15112_hdsj& s.",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A01 抵消伤害/点]"
+   },
+   "19366": {
+    "en": "Cada vez que o $s_dulonghua$ devora um inimigo, a Vida de todas as invocações aliadas em campo é restaurada em &66111_tshx&%.",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A12-A14/A35-A39 友方召唤物]"
+   },
+   "20097": {
+    "en": "Montanha",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "20099": {
+    "en": "Marca",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "20109": {
+    "en": "Rio",
+    "motivo": "etapa18:nomes de um caractere (A25/A26/A43/A44/A56/A57/A58 e regressões): 痕 = Marca (igual a skill_name_second e ultimate_base_name), 仞 = Ren (valor da 1.0), 夺 = Arrebatamento, 川 = Rio, 岳 isolado (ability_name) = Montanha"
+   },
+   "22667": {
+    "en": "Este modo é <r>extremamente desafiador</r> e não é recomendado para novos jogadores.\n<r>Não adianta salvar e recarregar (SL)!</r>\n(Recarregar não altera os resultados da Reescrita do Destino, do Leilão nem da Biblioteca de Manuais/Pavilhão dos Manuais)\n<r>As Bestas Míticas ficam muito furiosas!</r>\n(Lançam habilidades em intervalos mais curtos)\n<r>Os NPCs ficam mais fortes!</r>\n(Usam habilidades de qualidade superior; em compensação, neste modo o Pavilhão dos Manuais e a Biblioteca de Manuais oferecem manuais de alto nível com mais facilidade)\n<color=#00ffff>Monstros de algumas masmorras podem deixar cair o dobro de itens.</color>\n<color=#00ffff>(Bestas Míticas especiais deixam cair o dobro de manuais! E até 9 opções de Reescrita do Destino podem aparecer ao avançar de Reino)</color>",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês (substituição pontual) [A34]"
+   },
+   "23608": {
+    "en": "Resistência a Crítico",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A16]"
+   },
+   "23609": {
+    "en": "Dano Crítico",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A16/A17 会心倍率]"
+   },
+   "23610": {
+    "en": "Redução de Dano Crítico",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A16/A17 护心倍率]"
+   },
+   "25881": {
+    "en": "Resistência a Crítico",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A17]"
+   },
+   "25882": {
+    "en": "Redução de Dano Crítico",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A16/A17 护心倍率]"
+   },
+   "26781": {
+    "en": "Dentro do Campo, sempre que uma invocação aliada estiver prestes a morrer, ela não morre imediatamente: continua lutando por &336002_cxsj& s, com intervalo de ataque &336002_jscd&%, mas não pode receber dano.",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A12-A14/A35-A39 友方召唤物]"
+   },
+   "26782": {
+    "en": "Dentro do Campo, sempre que uma invocação aliada estiver prestes a morrer, ela não morre imediatamente: continua lutando por &336003_cxsj& s, com intervalo de ataque &336003_jscd&%, mas não pode receber dano, e cada ataque dela tem &336003_cfgl&% de chance de aplicar 1 acúmulo de Espinho Venenoso no alvo.",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A12-A14/A35-A39 友方召唤物]"
+   },
+   "26867": {
+    "en": "Selecione uma Reescrita do Destino de {0} ou inferior",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A07]"
+   },
+   "27892": {
+    "en": "Chance de Crítico +&91021_zjbj&%",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A15]"
+   },
+   "27893": {
+    "en": "Disponível quando {#skill_name_middle91021} for lançado &91021_mhcs& vezes. Jiuchen ativa Encantar. Como resultado, {#skill_name_middle91021} causará dano AoE e aumentará a Chance de Crítico em &91021_mhbj&% adicionais.",
+    "motivo": "etapa18:recorrência A15/A47 — 暴击概率/暴击率 = Chance de Crítico; 暴击倍率 = Dano Crítico (glossário DEF), confirmada no chinês"
+   },
+   "27959": {
+    "en": "Disponível após disparar &92361_cfcsxq& bolas venenosas. A bola venenosa disparada desta vez altera em &92361_jdbjblbl& o Dano Crítico das unidades atingidas por &92361_cmcj& s.",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A47-A49 暴击倍率]"
+   },
+   "29036": {
+    "en": "Ao equipar o Artefato fundido a este Espírito de Artefato, cada invocação aliada em campo aumenta em &91011_zhsh&% o dano de todas as invocações aliadas (máximo: &91011_zhsh|x91011_shcs|f2&%).",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A35]"
+   },
+   "29048": {
+    "en": "Ao equipar o Artefato fundido a este Espírito de Artefato, cada invocação aliada em campo aumenta em &91011_zhsh|+91011_zhsh%1+1|f2&% o dano de todas as invocações aliadas (máximo: &91011_zhsh|+91011_zhsh%1+1|x91011_shcs|f2&%). Substitui o efeito anterior.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A36]"
+   },
+   "29072": {
+    "en": "Ao equipar o Artefato fundido a este Espírito de Artefato, cada invocação aliada em campo aumenta em &91011_zhsh|+91011_zhsh%1+1|+91011_zhsh%2+1|f2&% o dano de todas as invocações aliadas (máximo: &91011_zhsh|+91011_zhsh%1+1|+91011_zhsh%2+1|x91011_shcs|f2&%). Substitui o efeito anterior.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A37]"
+   },
+   "29136": {
+    "en": "Ao equipar o Artefato fundido a este Espírito de Artefato, há &91021_yfmh&% de chance de aplicar Encantar às invocações aliadas em batalha (dano recebido &91021_yfjs&%, intervalo de ataque &91021_yfcd&%, Chance de Crítico +&91021_yfbj&%).",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A12]"
+   },
+   "29143": {
+    "en": "Chance de Crítico de {#skill_name_middle91021} +&91021_zjbj+1&%",
+    "motivo": "etapa18:recorrência A15/A47 — 暴击概率/暴击率 = Chance de Crítico; 暴击倍率 = Dano Crítico (glossário DEF), confirmada no chinês"
+   },
+   "29151": {
+    "en": "Ao equipar o Artefato fundido a este Espírito de Artefato, há &91021_yfmh|+91021_yfmh%1+1|f0&% de chance de aplicar Encantar às invocações aliadas em batalha (dano recebido &91021_yfjs&%, intervalo de ataque &91021_yfcd&%, Chance de Crítico +&91021_yfbj&%). Substitui o efeito anterior.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A13]"
+   },
+   "29168": {
+    "en": "Após ativar Encantar, o bônus de Chance de Crítico de {#skill_name_middle91022} aumenta mais &91021_mhbj+1&%.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A03]"
+   },
+   "29187": {
+    "en": "Ao equipar o Artefato fundido a este Espírito de Artefato, há &91021_yfmh|+91021_yfmh%1+1|+91021_yfmh%2+1|f0&% de chance de aplicar Encantar às invocações aliadas em batalha (dano recebido &91021_yfjs&%, intervalo de ataque &91021_yfcd&%, Chance de Crítico +&91021_yfbj&%). Substitui o efeito anterior.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A14]"
+   },
+   "29311": {
+    "en": "Ao equipar o Artefato fundido a este Espírito de Artefato, sempre que o portador do Artefato se deslocar de repente com uma habilidade de investida ou de teleporte, a próxima Habilidade Especial dele causa &91051_tjts&% a mais de dano. Duração: &91051_tssj& s.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A40]"
+   },
+   "29335": {
+    "en": "Ao equipar o Artefato fundido a este Espírito de Artefato, sempre que o portador do Artefato se deslocar de repente com uma habilidade de investida ou de teleporte, a próxima Habilidade Especial dele causa &91051_tjts|+91051_tjts%1+1|f0&% a mais de dano. Duração: &91051_tssj& s. Substitui o efeito anterior.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A41]"
+   },
+   "29347": {
+    "en": "Ao equipar o Artefato fundido a este Espírito de Artefato, sempre que o portador do Artefato se deslocar de repente com uma habilidade de investida ou de teleporte, a próxima Habilidade Especial dele causa &91051_tjts|+91051_tjts%1+1|+91051_tjts%2+1|f0&% a mais de dano. Duração: &91051_tssj& s. Substitui o efeito anterior.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A42]"
+   },
+   "29827": {
+    "en": "Ao equipar o Artefato fundido a este Espírito de Artefato, a Vida Máxima de todas as invocações aliadas aumenta em &91031_zdtl&%.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A38]"
+   },
+   "29839": {
+    "en": "Ao equipar o Artefato fundido a este Espírito de Artefato, a Vida Máxima de todas as invocações aliadas aumenta em &91031_zdtl|+91031_zdtl%1+1|f2&%. Substitui o efeito anterior.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A39]"
+   },
+   "30141": {
+    "en": "Aprendeu \"{#sprite_race_7_passive_1}.\" Dano Crítico de todos os inimigos &910743_bjbl& por &910743_bjcj&s. Recarga: &910743_bjjg&s.",
+    "motivo": "etapa18:recorrência A15/A47 — 暴击概率/暴击率 = Chance de Crítico; 暴击倍率 = Dano Crítico (glossário DEF), confirmada no chinês"
+   },
+   "30143": {
+    "en": "Duração da redução de Dano Crítico de {#sprite_race_7_passive_1} sobre os inimigos +&910743_bjcj%1+1& s.",
+    "motivo": "etapa18:inconclusivo resolvido por tabela relacionada — a passiva {#sprite_race_7_passive_1} reduz o 暴击倍率 (Dano Crítico) dos inimigos (30141/30143) [irmão de 30346; mesmo efeito]"
+   },
+   "30234": {
+    "en": "Dano Crítico do Artefato fundido a este Espírito de Artefato +30%",
+    "motivo": "etapa18:recorrência A15/A47 — 暴击概率/暴击率 = Chance de Crítico; 暴击倍率 = Dano Crítico (glossário DEF), confirmada no chinês"
+   },
+   "30268": {
+    "en": "Dano Crítico do Artefato fundido a este Espírito de Artefato +30%",
+    "motivo": "etapa18:recorrência A15/A47 — 暴击概率/暴击率 = Chance de Crítico; 暴击倍率 = Dano Crítico (glossário DEF), confirmada no chinês"
+   },
+   "30316": {
+    "en": "Dano Crítico do Artefato fundido a este Espírito de Artefato +30%",
+    "motivo": "etapa18:recorrência A15/A47 — 暴击概率/暴击率 = Chance de Crítico; 暴击倍率 = Dano Crítico (glossário DEF), confirmada no chinês"
+   },
+   "30333": {
+    "en": "Aprendeu \"{#sprite_race_7_passive_1}.\" Dano Crítico de todos os inimigos &910743_bjbl& por &910743_bjcj&s. Recarga: &910743_bjjg&s.",
+    "motivo": "etapa18:recorrência A15/A47 — 暴击概率/暴击率 = Chance de Crítico; 暴击倍率 = Dano Crítico (glossário DEF), confirmada no chinês"
+   },
+   "30337": {
+    "en": "Dano Crítico do Artefato fundido a este Espírito de Artefato +30%",
+    "motivo": "etapa18:recorrência A15/A47 — 暴击概率/暴击率 = Chance de Crítico; 暴击倍率 = Dano Crítico (glossário DEF), confirmada no chinês"
+   },
+   "30346": {
+    "en": "Duração da redução de Dano Crítico de {#sprite_race_7_passive_1} sobre todos os inimigos +&910743_bjcj%1+1& s.",
+    "motivo": "etapa18:inconclusivo resolvido por tabela relacionada — a passiva {#sprite_race_7_passive_1} reduz o 暴击倍率 (Dano Crítico) dos inimigos (30141/30143) [inconclusivo; evidência 30141/30143]"
+   },
+   "30379": {
+    "en": "Aprendeu \"{#sprite_race_7_passive_1}.\" Dano Crítico de todos os inimigos &910743_bjbl& por &910743_bjcj&s. Recarga: &910743_bjjg&s.",
+    "motivo": "etapa18:recorrência A15/A47 — 暴击概率/暴击率 = Chance de Crítico; 暴击倍率 = Dano Crítico (glossário DEF), confirmada no chinês"
+   },
+   "30388": {
+    "en": "Dano Crítico do Artefato fundido a este Espírito de Artefato +30%",
+    "motivo": "etapa18:recorrência A15/A47 — 暴击概率/暴击率 = Chance de Crítico; 暴击倍率 = Dano Crítico (glossário DEF), confirmada no chinês"
+   },
+   "30414": {
+    "en": "Aprendeu \"{#sprite_race_7_passive_1}.\" Dano Crítico de todos os inimigos &910743_bjbl& por &910743_bjcj&s. Recarga: &910743_bjjg&s.",
+    "motivo": "etapa18:recorrência A15/A47 — 暴击概率/暴击率 = Chance de Crítico; 暴击倍率 = Dano Crítico (glossário DEF), confirmada no chinês"
+   },
+   "30432": {
+    "en": "Dano Crítico do Artefato fundido a este Espírito de Artefato +30%",
+    "motivo": "etapa18:recorrência A15/A47 — 暴击概率/暴击率 = Chance de Crítico; 暴击倍率 = Dano Crítico (glossário DEF), confirmada no chinês"
+   },
+   "31108": {
+    "en": "Dano Crítico +15%, Redução de Dano Crítico -15%",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A48]"
+   },
+   "31109": {
+    "en": "Dano Crítico -15%, Redução de Dano Crítico +15%",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A49]"
+   },
+   "33463": {
+    "en": "Chance de Crítico +&6120106_hxts&%, Dano Crítico +&6120106_bjbl&.",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A15/A47 暴击率/暴击倍率]"
+   },
+   "34473": {
+    "en": "Os prodígios possuem uma Mente Taoísta e têm sua própria compreensão e busca do Tao Celestial. Ao avançar de Reino, podem compreender uma Reescrita do Destino. São verdadeiros dragões e fênix entre os homens.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A23]"
+   },
+   "35374": {
+    "en": "A Dedicação da Mente Taoísta pode ser <g>aumentada</g> das seguintes maneiras:\n<g>1. Treine com outros Cultivadores.\n2. Debata com outros Cultivadores.\n3. Pratique Cultivo Duplo com outros Cultivadores.</g>\nA Dedicação da Mente Taoísta pode ser <r>diminuída</r> das seguintes maneiras:\n<r>1. Derrotado por outros Cultivadores.\n2. Humilhado por outros Cultivadores.\n3. Sua seita foi destruída.\n4. Um membro da família renega você.\n5. Um membro da família morre.</r>\nQuando a Dedicação cai para zero, o estado da Mente Taoísta se deteriora.\nQuando o estado da Mente Taoísta chegar a Desaparecido, ela se romperá por completo. <r>Uma Mente Taoísta quebrada não pode mais ganhar Dedicação.</r>",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "35375": {
+    "en": "A Dedicação da Mente Taoísta pode ser <g>aumentada</g> das seguintes maneiras:\n<g>1. Treine com outros Cultivadores.\n2. Debata com outros Cultivadores.\n3. Pratique Cultivo Duplo com outros Cultivadores.</g>\nA Dedicação da Mente Taoísta pode ser <r>diminuída</r> das seguintes maneiras:\n<r>1. Derrotado por outros Cultivadores.\n2. Humilhado por outros Cultivadores.\n3. Sua seita foi destruída.\n4. Um membro da família renega você.\n5. Um membro da família morre.</r>\nQuando a Dedicação cai para zero, o estado da Mente Taoísta se deteriora.\nQuando o estado da Mente Taoísta chegar a Desaparecido, ela se romperá por completo. <r>Uma Mente Taoísta quebrada não pode mais ganhar Dedicação.</r>",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "35376": {
+    "en": "A Dedicação da Mente Taoísta pode ser <g>aumentada</g> das seguintes maneiras:\n<g>1. Treine com outros Cultivadores.\n2. Debata com outros Cultivadores.\n3. Pratique Cultivo Duplo com outros Cultivadores.</g>\nA Dedicação da Mente Taoísta pode ser <r>diminuída</r> das seguintes maneiras:\n<r>1. Derrotado por outros Cultivadores.\n2. Humilhado por outros Cultivadores.\n3. Sua seita foi destruída.\n4. Um membro da família renega você.\n5. Um membro da família morre.</r>\nQuando a Dedicação cai para zero, o estado da Mente Taoísta se deteriora.\nQuando o estado da Mente Taoísta chegar a Desaparecido, ela se romperá por completo. <r>Uma Mente Taoísta quebrada não pode mais ganhar Dedicação.</r>",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "35377": {
+    "en": "A Dedicação da Mente Taoísta pode ser <g>aumentada</g> das seguintes maneiras:\n<g>1. Treine com outros Cultivadores.\n2. Debata com outros Cultivadores.\n3. Pratique Cultivo Duplo com outros Cultivadores.</g>\nA Dedicação da Mente Taoísta pode ser <r>diminuída</r> das seguintes maneiras:\n<r>1. Derrotado por outros Cultivadores.\n2. Humilhado por outros Cultivadores.\n3. Sua seita foi destruída.\n4. Um membro da família renega você.\n5. Um membro da família morre.</r>\nQuando a Dedicação cai para zero, o estado da Mente Taoísta se deteriora.\nQuando o estado da Mente Taoísta chegar a Desaparecido, ela se romperá por completo. <r>Uma Mente Taoísta quebrada não pode mais ganhar Dedicação.</r>",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "35378": {
+    "en": "A Dedicação da Mente Taoísta pode ser <g>aumentada</g> das seguintes maneiras:\n<g>1. Treine com outros Cultivadores.\n2. Debata com outros Cultivadores.\n3. Pratique Cultivo Duplo com outros Cultivadores.</g>\nA Dedicação da Mente Taoísta pode ser <r>diminuída</r> das seguintes maneiras:\n<r>1. Derrotado por outros Cultivadores.\n2. Humilhado por outros Cultivadores.\n3. Sua seita foi destruída.\n4. Um membro da família renega você.\n5. Um membro da família morre.</r>\nQuando a Dedicação cai para zero, o estado da Mente Taoísta se deteriora.\nQuando o estado da Mente Taoísta chegar a Desaparecido, ela se romperá por completo. <r>Uma Mente Taoísta quebrada não pode mais ganhar Dedicação.</r>",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "35379": {
+    "en": "A Dedicação da Mente Taoísta pode ser <g>aumentada</g> das seguintes maneiras:\n<g>1. Treine com outros Cultivadores.\n2. Debata com outros Cultivadores.\n3. Pratique Cultivo Duplo com outros Cultivadores.</g>\nA Dedicação da Mente Taoísta pode ser <r>diminuída</r> das seguintes maneiras:\n<r>1. Derrotado por outros Cultivadores.\n2. Humilhado por outros Cultivadores.\n3. Sua seita foi destruída.\n4. Um membro da família renega você.\n5. Um membro da família morre.</r>\nQuando a Dedicação cai para zero, o estado da Mente Taoísta se deteriora.\nQuando o estado da Mente Taoísta chegar a Desaparecido, ela se romperá por completo. <r>Uma Mente Taoísta quebrada não pode mais ganhar Dedicação.</r>",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "35380": {
+    "en": "A Dedicação da Mente Taoísta pode ser <g>aumentada</g> das seguintes maneiras:\n<g>1. Treine com outros Cultivadores.\n2. Debata com outros Cultivadores.\n3. Pratique Cultivo Duplo com outros Cultivadores.</g>\nA Dedicação da Mente Taoísta pode ser <r>diminuída</r> das seguintes maneiras:\n<r>1. Derrotado por outros Cultivadores.\n2. Humilhado por outros Cultivadores.\n3. Sua seita foi destruída.\n4. Um membro da família renega você.\n5. Um membro da família morre.</r>\nQuando a Dedicação cai para zero, o estado da Mente Taoísta se deteriora.\nQuando o estado da Mente Taoísta chegar a Desaparecido, ela se romperá por completo. <r>Uma Mente Taoísta quebrada não pode mais ganhar Dedicação.</r>",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "35381": {
+    "en": "A Dedicação da Mente Taoísta pode ser <g>aumentada</g> das seguintes maneiras:\n<g>1. Treine com outros Cultivadores.\n2. Debata com outros Cultivadores.\n3. Pratique Cultivo Duplo com outros Cultivadores.</g>\nA Dedicação da Mente Taoísta pode ser <r>diminuída</r> das seguintes maneiras:\n<r>1. Derrotado por outros Cultivadores.\n2. Humilhado por outros Cultivadores.\n3. Sua seita foi destruída.\n4. Um membro da família renega você.\n5. Um membro da família morre.</r>\nQuando a Dedicação cai para zero, o estado da Mente Taoísta se deteriora.\nQuando o estado da Mente Taoísta chegar a Desaparecido, ela se romperá por completo. <r>Uma Mente Taoísta quebrada não pode mais ganhar Dedicação.</r>",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "35382": {
+    "en": "A Dedicação da Mente Taoísta pode ser <g>aumentada</g> das seguintes maneiras:\n<g>1. Treine com outros Cultivadores.\n2. Debata com outros Cultivadores.\n3. Pratique Cultivo Duplo com outros Cultivadores.</g>\nA Dedicação da Mente Taoísta pode ser <r>diminuída</r> das seguintes maneiras:\n<r>1. Derrotado por outros Cultivadores.\n2. Humilhado por outros Cultivadores.\n3. Sua seita foi destruída.\n4. Um membro da família renega você.\n5. Um membro da família morre.</r>\nQuando a Dedicação cai para zero, o estado da Mente Taoísta se deteriora.\nQuando o estado da Mente Taoísta chegar a Desaparecido, ela se romperá por completo. <r>Uma Mente Taoísta quebrada não pode mais ganhar Dedicação.</r>",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "35383": {
+    "en": "A Dedicação da Mente Taoísta pode ser <g>aumentada</g> das seguintes maneiras:\n<g>1. Treine com outros Cultivadores.\n2. Debata com outros Cultivadores.\n3. Pratique Cultivo Duplo com outros Cultivadores.</g>\nA Dedicação da Mente Taoísta pode ser <r>diminuída</r> das seguintes maneiras:\n<r>1. Derrotado por outros Cultivadores.\n2. Humilhado por outros Cultivadores.\n3. Sua seita foi destruída.\n4. Um membro da família renega você.\n5. Um membro da família morre.</r>\nQuando a Dedicação cai para zero, o estado da Mente Taoísta se deteriora.\nQuando o estado da Mente Taoísta chegar a Desaparecido, ela se romperá por completo. <r>Uma Mente Taoísta quebrada não pode mais ganhar Dedicação.</r>",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "35384": {
+    "en": "A Dedicação da Mente Taoísta pode ser <g>aumentada</g> das seguintes maneiras:\n<g>1. Treine com outros Cultivadores.\n2. Debata com outros Cultivadores.\n3. Pratique Cultivo Duplo com outros Cultivadores.</g>\nA Dedicação da Mente Taoísta pode ser <r>diminuída</r> das seguintes maneiras:\n<r>1. Derrotado por outros Cultivadores.\n2. Humilhado por outros Cultivadores.\n3. Sua seita foi destruída.\n4. Um membro da família renega você.\n5. Um membro da família morre.</r>\nQuando a Dedicação cai para zero, o estado da Mente Taoísta se deteriora.\nQuando o estado da Mente Taoísta chegar a Desaparecido, ela se romperá por completo. <r>Uma Mente Taoísta quebrada não pode mais ganhar Dedicação.</r>",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "35385": {
+    "en": "A Dedicação da Mente Taoísta pode ser <g>aumentada</g> das seguintes maneiras:\n<g>1. Treine com outros Cultivadores.\n2. Debata com outros Cultivadores.\n3. Pratique Cultivo Duplo com outros Cultivadores.</g>\nA Dedicação da Mente Taoísta pode ser <r>diminuída</r> das seguintes maneiras:\n<r>1. Derrotado por outros Cultivadores.\n2. Humilhado por outros Cultivadores.\n3. Sua seita foi destruída.\n4. Um membro da família renega você.\n5. Um membro da família morre.</r>\nQuando a Dedicação cai para zero, o estado da Mente Taoísta se deteriora.\nQuando o estado da Mente Taoísta chegar a Desaparecido, ela se romperá por completo. <r>Uma Mente Taoísta quebrada não pode mais ganhar Dedicação.</r>",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "35386": {
+    "en": "A Dedicação da Mente Taoísta pode ser <g>aumentada</g> das seguintes maneiras:\n<g>1. Treine com outros Cultivadores.\n2. Debata com outros Cultivadores.\n3. Pratique Cultivo Duplo com outros Cultivadores.</g>\nA Dedicação da Mente Taoísta pode ser <r>diminuída</r> das seguintes maneiras:\n<r>1. Derrotado por outros Cultivadores.\n2. Humilhado por outros Cultivadores.\n3. Sua seita foi destruída.\n4. Um membro da família renega você.\n5. Um membro da família morre.</r>\nQuando a Dedicação cai para zero, o estado da Mente Taoísta se deteriora.\nQuando o estado da Mente Taoísta chegar a Desaparecido, ela se romperá por completo. <r>Uma Mente Taoísta quebrada não pode mais ganhar Dedicação.</r>",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "35387": {
+    "en": "A Dedicação da Mente Taoísta pode ser <g>aumentada</g> das seguintes maneiras:\n<g>1. Treine com outros Cultivadores.\n2. Debata com outros Cultivadores.\n3. Pratique Cultivo Duplo com outros Cultivadores.</g>\nA Dedicação da Mente Taoísta pode ser <r>diminuída</r> das seguintes maneiras:\n<r>1. Derrotado por outros Cultivadores.\n2. Humilhado por outros Cultivadores.\n3. Sua seita foi destruída.\n4. Um membro da família renega você.\n5. Um membro da família morre.</r>\nQuando a Dedicação cai para zero, o estado da Mente Taoísta se deteriora.\nQuando o estado da Mente Taoísta chegar a Desaparecido, ela se romperá por completo. <r>Uma Mente Taoísta quebrada não pode mais ganhar Dedicação.</r>",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "35388": {
+    "en": "A Dedicação da Mente Taoísta pode ser <g>aumentada</g> das seguintes maneiras:\n<g>1. Treine com outros Cultivadores.\n2. Debata com outros Cultivadores.\n3. Pratique Cultivo Duplo com outros Cultivadores.</g>\nA Dedicação da Mente Taoísta pode ser <r>diminuída</r> das seguintes maneiras:\n<r>1. Derrotado por outros Cultivadores.\n2. Humilhado por outros Cultivadores.\n3. Sua seita foi destruída.\n4. Um membro da família renega você.\n5. Um membro da família morre.</r>\nQuando a Dedicação cai para zero, o estado da Mente Taoísta se deteriora.\nQuando o estado da Mente Taoísta chegar a Desaparecido, ela se romperá por completo. <r>Uma Mente Taoísta quebrada não pode mais ganhar Dedicação.</r>",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "35389": {
+    "en": "A Dedicação da Mente Taoísta pode ser <g>aumentada</g> das seguintes maneiras:\n<g>1. Treine com outros Cultivadores.\n2. Debata com outros Cultivadores.\n3. Pratique Cultivo Duplo com outros Cultivadores.</g>\nA Dedicação da Mente Taoísta pode ser <r>diminuída</r> das seguintes maneiras:\n<r>1. Derrotado por outros Cultivadores.\n2. Humilhado por outros Cultivadores.\n3. Sua seita foi destruída.\n4. Um membro da família renega você.\n5. Um membro da família morre.</r>\nQuando a Dedicação cai para zero, o estado da Mente Taoísta se deteriora.\nQuando o estado da Mente Taoísta chegar a Desaparecido, ela se romperá por completo. <r>Uma Mente Taoísta quebrada não pode mais ganhar Dedicação.</r>",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "35390": {
+    "en": "A Dedicação da Mente Taoísta pode ser <g>aumentada</g> das seguintes maneiras:\n<g>1. Treine com outros Cultivadores.\n2. Debata com outros Cultivadores.\n3. Pratique Cultivo Duplo com outros Cultivadores.</g>\nA Dedicação da Mente Taoísta pode ser <r>diminuída</r> das seguintes maneiras:\n<r>1. Derrotado por outros Cultivadores.\n2. Humilhado por outros Cultivadores.\n3. Sua seita foi destruída.\n4. Um membro da família renega você.\n5. Um membro da família morre.</r>\nQuando a Dedicação cai para zero, o estado da Mente Taoísta se deteriora.\nQuando o estado da Mente Taoísta chegar a Desaparecido, ela se romperá por completo. <r>Uma Mente Taoísta quebrada não pode mais ganhar Dedicação.</r>",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "35391": {
+    "en": "A dedicação da mente taoísta pode ser <g>aumentada</g> das seguintes maneiras:\n<g>1. Treine com outros Cultivadores.\n2. Debata com outros Cultivadores.\n3. Pratique Cultivo Duplo com outros Cultivadores.</g>\nA dedicação da mente taoísta pode ser <r>diminuída</r> das seguintes maneiras:\n<r>1. Derrotado por outros Cultivadores.\n2. Humilhado por outros Cultivadores.\n3. Sua seita foi destruída.\n4. Um membro da família renega você.\n5. Um membro da família morre.</r>\nQuando a Dedicação cai a zero, o estado da Mente Taoísta se deteriora.\nQuando o estado da Mente Taoísta cai para Desaparecida, ela se quebra completamente. <r>Uma Mente Taoísta quebrada não pode mais merecer Dedicação.</r>",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "35392": {
+    "en": "A dedicação da mente taoísta pode ser <g>aumentada</g> das seguintes maneiras:\n<g>1. Treine com outros Cultivadores.\n2. Debata com outros Cultivadores.\n3. Pratique Cultivo Duplo com outros Cultivadores.</g>\nA dedicação da mente taoísta pode ser <r>diminuída</r> das seguintes maneiras:\n<r>1. Derrotado por outros Cultivadores.\n2. Humilhado por outros Cultivadores.\n3. Sua seita foi destruída.\n4. Um membro da família renega você.\n5. Um membro da família morre.</r>\nQuando a Dedicação cai a zero, o estado da Mente Taoísta se deteriora.\nQuando o estado da Mente Taoísta cai para Desaparecida, ela se quebra completamente. <r>Uma Mente Taoísta quebrada não pode mais merecer Dedicação.</r>",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "35393": {
+    "en": "A dedicação da mente taoísta pode ser <g>aumentada</g> das seguintes maneiras:\n<g>1. Treine com outros Cultivadores.\n2. Debata com outros Cultivadores.\n3. Pratique Cultivo Duplo com outros Cultivadores.</g>\nA dedicação da mente taoísta pode ser <r>diminuída</r> das seguintes maneiras:\n<r>1. Derrotado por outros Cultivadores.\n2. Humilhado por outros Cultivadores.\n3. Sua seita foi destruída.\n4. Um membro da família renega você.\n5. Um membro da família morre.</r>\nQuando a Dedicação cai a zero, o estado da Mente Taoísta se deteriora.\nQuando o estado da Mente Taoísta cai para Desaparecida, ela se quebra completamente. <r>Uma Mente Taoísta quebrada não pode mais merecer Dedicação.</r>",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "35394": {
+    "en": "A dedicação da mente taoísta pode ser <g>aumentada</g> das seguintes maneiras:\n<g>1. Treine com outros Cultivadores.\n2. Debata com outros Cultivadores.\n3. Pratique Cultivo Duplo com outros Cultivadores.</g>\nA dedicação da mente taoísta pode ser <r>diminuída</r> das seguintes maneiras:\n<r>1. Derrotado por outros Cultivadores.\n2. Humilhado por outros Cultivadores.\n3. Sua seita foi destruída.\n4. Um membro da família renega você.\n5. Um membro da família morre.</r>\nQuando a Dedicação cai a zero, o estado da Mente Taoísta se deteriora.\nQuando o estado da Mente Taoísta cai para Desaparecida, ela se quebra completamente. <r>Uma Mente Taoísta quebrada não pode mais merecer Dedicação.</r>",
+    "motivo": "etapa18:tags reparadas para a sequência exata do chinês (A10/A60 e incompatibilidades estáticas da auditoria)"
+   },
+   "36865": {
+    "en": "Você se senta de pernas cruzadas e circula sua energia, sentindo os mistérios da Semente Taoísta. Não só a converte diretamente em uma Mente Taoísta, como também ganha uma chance de refazer uma Reescrita do Destino!",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A24]"
+   },
+   "37566": {
+    "en": "A cada &715201_shcs& acertos desta habilidade, o Poder das suas Habilidades Supremas nesta batalha aumenta &715201_tsst&% (acumula até &715201_stcs& vezes).",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A01/A50/A55 次伤害]"
+   },
+   "37577": {
+    "en": "A cada &11004101_shcs& acertos desta habilidade, o Poder das suas Habilidades Especiais nesta batalha aumenta &11004101_tsjj&% (acumula até &11004101_jjcs& vezes).",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A01/A50/A55 次伤害]"
+   },
+   "37585": {
+    "en": "A cada &716201_shcs& acertos desta habilidade, sua Chance de Crítico nesta batalha aumenta &716201_bjgl&% (acumula até &716201_bjcs& vezes).",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A01/A50/A55 次伤害 + A15 暴击率]"
+   },
+   "37644": {
+    "en": "Cada pilha dá Dano Crítico +&7572101_bjbl&",
+    "motivo": "etapa18:recorrência A15/A47 — 暴击概率/暴击率 = Chance de Crítico; 暴击倍率 = Dano Crítico (glossário DEF), confirmada no chinês"
+   },
+   "37646": {
+    "en": "Cada pilha dá Dano Crítico +&732401_bjbl&",
+    "motivo": "etapa18:recorrência A15/A47 — 暴击概率/暴击率 = Chance de Crítico; 暴击倍率 = Dano Crítico (glossário DEF), confirmada no chinês"
+   },
+   "37656": {
+    "en": "Cada pilha dá Chance de Crítico +&716201_bjgl&%",
+    "motivo": "etapa18:recorrência A15/A47 — 暴击概率/暴击率 = Chance de Crítico; 暴击倍率 = Dano Crítico (glossário DEF), confirmada no chinês"
+   },
+   "37662": {
+    "en": "Cada pilha dá Chance de Crítico +&721201_bjgl&%",
+    "motivo": "etapa18:recorrência A15/A47 — 暴击概率/暴击率 = Chance de Crítico; 暴击倍率 = Dano Crítico (glossário DEF), confirmada no chinês"
+   },
+   "37668": {
+    "en": "Cada pilha dá Chance de Crítico +&515101_bjgl&%",
+    "motivo": "etapa18:recorrência A15/A47 — 暴击概率/暴击率 = Chance de Crítico; 暴击倍率 = Dano Crítico (glossário DEF), confirmada no chinês"
+   },
+   "37673": {
+    "en": "Cada pilha dá Dano Crítico +&51522_bjbl&",
+    "motivo": "etapa18:recorrência A15/A47 — 暴击概率/暴击率 = Chance de Crítico; 暴击倍率 = Dano Crítico (glossário DEF), confirmada no chinês"
+   },
+   "37686": {
+    "en": "Cada pilha dá Chance de Crítico +&7122_zjbj&%",
+    "motivo": "etapa18:recorrência A15/A47 — 暴击概率/暴击率 = Chance de Crítico; 暴击倍率 = Dano Crítico (glossário DEF), confirmada no chinês"
+   },
+   "37689": {
+    "en": "Cada pilha dá Chance de Crítico +&7541_bjgl&%",
+    "motivo": "etapa18:recorrência A15/A47 — 暴击概率/暴击率 = Chance de Crítico; 暴击倍率 = Dano Crítico (glossário DEF), confirmada no chinês"
+   },
+   "38310": {
+    "en": "Durante o Poder Etéreo, a cada &37000503_shcs& acertos críticos das penas douradas, &11114_zdsl& penas douradas extras são disparadas em leque; cada pena causa &800711_jnwl& de dano do seu atributo de habilidade mais alto.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A18]"
+   },
+   "38311": {
+    "en": "Quando as penas douradas do Poder Etéreo acertam criticamente uma unidade mais de &37000602_djcs& vezes, o alvo fica marcado por &37000604_cxsj& s. Enquanto estiver marcado, ao receber dano de Habilidade Suprema, sofre &37000606_wl& de dano extra do seu atributo de habilidade mais alto. Recarga: 1 s.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A08]"
+   },
+   "41821": {
+    "en": "Canglong não auxilia mais no ataque. Em vez disso, uma matriz de símbolos taoístas será gerada com uma área de efeito de &710007_zyfzfw& para &710007_zyfzsj&s. As unidades dentro da matriz sofrem &710007_zyshwl& de dano a cada &710007_zyshjg&s, e sua Velocidade de Movimento será &710007_zyjsbl&%. A matriz também selará as habilidades de movimento das unidades nela.",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A01 受到伤害 (sujeito invertido)]"
+   },
+   "42998": {
+    "en": "Após a aniquilação de {#battle_unit_name291}, as invocações aliadas dentro do alcance ganham &81091_xkzbzsbl&% de bônus de dano, acumulando até &81091_xkzbzscs& vezes, por &81091_xkzbzssj& s.",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A12-A14/A35-A39 友方召唤物]"
+   },
+   "43899": {
+    "en": "Sopro Condensado do Cão Bípede. Dano Crítico +5%.",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A47 会心倍率]"
+   },
+   "43900": {
+    "en": "Sopro Condensado do Rato Voador. Redução de Dano Crítico +5%.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A47]"
+   },
+   "51301": {
+    "en": "Ao usar esta habilidade, se houver outros Golems de Terra em campo, também provoca uma explosão na posição de cada Golem de Terra",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A54]"
+   },
+   "51408": {
+    "en": "A cada &10205_getMoney& coletas de Pedras Espirituais, ganha 1 ponto de carga",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A53]"
+   },
+   "51741": {
+    "en": "A cada &11503_hurtSum& vezes que sofrer dano, Resistência &11503_pfr& (até &11503_pfrUpMax& acúmulos) até o fim da batalha",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A55]"
+   },
+   "52009": {
+    "en": "A cada &700141_gjcs& ataques recebidos, você fica imune ao dano do próximo ataque.",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A01/A50/A55 次攻击]"
+   },
+   "52013": {
+    "en": "A cada &700157_shcs& vezes que causar dano, Chance de Crítico &700157_critUp&% nos próximos &700157_bjsj& s; o efeito ocorre no máximo uma vez a cada &700157_lqsj& s.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A50]"
+   },
+   "52031": {
+    "en": "Atributo de Punho &10404_fistBasUp&. Cada ponto de Atributo de Punho concede &10404_fistToCrit&% de Chance de Crítico.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A09]"
+   },
+   "52211": {
+    "en": "Todos os Atributos e Raízes &44101_basAllUp&; duração das invocações &44101_zhsjDown&%.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A45]"
+   },
+   "52222": {
+    "en": "Vida Máxima &210142_hpMax&; todos os Atributos e Raízes funcionam com apenas &210142_efficiency&% de eficácia.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A46]"
+   },
+   "53122": {
+    "en": "Copia aleatoriamente uma invocação aliada e se conecta a ela por &42101_time& s. Enquanto conectada, a invocação recebe todo o bônus de Velocidade de Ataque de Wuluo, e o dano que ela causar concede a Wuluo 7% de Roubo de Vida. Recarga: &42101_cd& s.",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A12-A14/A35-A39 友方召唤物 + A20 武罗]"
+   },
+   "53130": {
+    "en": "Libera o poder do relâmpago por &21013_time|-500|f0& s. Durante esse tempo, invoca um raio a cada segundo; a rede elétrica se espalha ao redor e atinge os inimigos próximos, paralisando-os por &11320_conTime& s a cada vez (sem efeito em Bestas Míticas). Raio da habilidade: &21013_range&% (afetado pelo atributo Raio das habilidades). A cada &21013_abilitySum& afixos de Habilidade Mental aprendidos, a duração desta habilidade ganha &21013_upTime& s, até &21013_upTimeEnd|+5|f0& s.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A52]"
+   },
+   "53322": {
+    "en": "A cada 10 vezes que o escudo bloqueia dano, ele emite uma onda de choque que causa dano a todos os inimigos em campo, reduz em &700012_jdsh&% o dano que eles causam e aplica Lentidão de &700011_jdys&% por &700012_jdsj& s (máx. 1 vez a cada &700012_shockCD& s)",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A01]"
+   },
+   "53420": {
+    "en": "Condição de desbloqueio: ter três tipos distintos de habilidade de Lâmina ao fim da campanha.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A61]"
+   },
+   "53421": {
+    "en": "Condição de desbloqueio: ter pelo menos 20 de Atributo de Lança ao fim da campanha.",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A05/A06/A65 达到]"
+   },
+   "53425": {
+    "en": "Condição de desbloqueio: ter sido atingido pelo menos 20 vezes ao fim da campanha.",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A05/A06/A65 达到]"
+   },
+   "53426": {
+    "en": "Condição de desbloqueio: ter causado pelo menos 1000 de dano em um único golpe ao fim da campanha.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A65]"
+   },
+   "53435": {
+    "en": "Condição de desbloqueio: ter se esquivado pelo menos 20 vezes ao fim da campanha.",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A05/A06/A65 达到]"
+   },
+   "53440": {
+    "en": "Condição de desbloqueio: ter três tipos distintos de habilidade de Raio ao fim da campanha.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A62]"
+   },
+   "53448": {
+    "en": "Condição de desbloqueio: ter três tipos distintos de habilidade de Espada ao fim da campanha.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A63]"
+   },
+   "53449": {
+    "en": "Condição de desbloqueio: ter três tipos distintos de habilidade de carga ao fim da campanha.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A64]"
+   },
+   "53457": {
+    "en": "Condição de desbloqueio: ter pelo menos 200% de Velocidade de Ataque ao fim da campanha.",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A05/A06/A65 达到]"
+   },
+   "53459": {
+    "en": "Condição de desbloqueio: ter causado pelo menos 10000 de dano com acertos críticos ao fim da campanha.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A06]"
+   },
+   "53461": {
+    "en": "Condição de desbloqueio: ter sido atingido pelo menos 100 vezes ao fim da campanha.",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A05/A06/A65 达到]"
+   },
+   "53464": {
+    "en": "Condição de desbloqueio: ter pelo menos 200 de Raio das habilidades ao fim da campanha.",
+    "motivo": "etapa18:recorrência de padrão apontado pela auditoria, confirmada no chinês [rec A05/A06/A65 达到]"
+   },
+   "53465": {
+    "en": "Condição de desbloqueio: ter obtido pelo menos 15 Habilidades Mentais ao fim da campanha.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A05]"
+   },
+   "53468": {
+    "en": "Condição de desbloqueio: ter três tipos distintos de habilidade de Madeira ao fim da campanha.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês [A02]"
+   }
+  },
+  "RoleLogLocal": {
+   "9000677": {
+    "en": "A1, f6, Tongren, Dayou…",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês e nas tabelas relacionadas [A29 (rótulos do menu: LocalText 42447 = A1, 42455 = f6)]"
+   },
+   "10440002": {
+    "en": "Sem-vergonha!",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês e nas tabelas relacionadas [A51]"
+   },
+   "10440102": {
+    "en": "Sem-vergonha.",
+    "motivo": "etapa18:achado da auditoria independente confirmado no chinês e nas tabelas relacionadas [A28]"
+   }
+  }
+ }
+}
