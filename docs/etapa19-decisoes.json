@@ -15,25 +15,217 @@
     "en": "<r>O Pavilhão da Mente Taoísta sofreu um revés, e o número de Frutos da Mente Taoísta dados como recompensa no Torneio Imortal diminuiu.</r>",
     "motivo": "etapa19:defeito comprovado na fonte oficial, corrigido com exceção estrita por assinatura no validador [A59 — par <r>…</g> incoerente no chinês e no inglês; fecha com </r>]"
    },
+   "37320": {
+    "en": "Custo de lançamento: <color=#F1FF19><space=-0.2em><voffset=-0.1em><size=130%><sprite name=lingli><size=100%></voffset> <space=0.3em>{0} Energia</color>",
+    "motivo": "etapa19-acabamento:nome de habilidade do DLC com inglês residual ou rótulo de interface errado, conferido no chinês [施法消耗 = custo de lançamento (EN Casting Cost); 'Fundição' era erro (铸)]"
+   },
    "38311": {
     "en": "Quando as penas douradas do Poder Etéreo acertam criticamente uma unidade mais de &37000602_djcs& vezes, o alvo fica marcado por &37000604_cxsj& s. Enquanto estiver marcado, ao receber dano de Habilidade Suprema, o alvo sofre &37000606_wl& de dano extra, calculado pelo atributo de habilidade mais alto que você tiver. Recarga: 1 s.",
     "motivo": "etapa19:pendência da reauditoria da v5 resolvida por evidência estática [A08 regressão — 自身最高战斗资质 é do jogador (38241/38244/38245: 自身每有1000点念力/灵力上限)]"
+   },
+   "39923": {
+    "en": "Recarga: <y><space=-0.2em><voffset=-0.1em><size=130%><sprite name=jinenglengque><size=100%></voffset> <space=0.3em>{0}s</y>",
+    "motivo": "etapa19-acabamento:nome de habilidade do DLC com inglês residual ou rótulo de interface errado, conferido no chinês [仙法冷却时间 = Recarga (rótulo); 'Recarrega' era verbo]"
+   },
+   "39924": {
+    "en": "Tempo de carregamento: <y><space=-0.2em><voffset=-0.1em><size=130%><sprite name=jinenglengque><size=100%></voffset> <space=0.3em>{0}s</y>",
+    "motivo": "etapa19-acabamento:nome de habilidade do DLC com inglês residual ou rótulo de interface errado, conferido no chinês [仙法蓄力时间 = tempo de carregamento (18527/18565 Tempo de carregamento); 'Cobrar' era tradução de 'Charge' como cobrança]"
    },
    "51411": {
     "en": "Todos os Atributos de arma &10208_wpBasUp&",
     "motivo": "etapa19:pendência da reauditoria da v5 resolvida por evidência estática [coerência com 52211: 所有功法资质 &wpBasUp& = Atributos de arma (12390 全武器资质)]"
    },
+   "51971": {
+    "en": "Ao consumir Vida ativamente &21102_hpCostSum& vezes (dano recebido não conta), invoca uma fênix que cospe fogo no chão e cria Labaredas.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [烈焰 = Labareda (DEF; 51595/51596); a fala era 'X tempo de consumo'; 体力消耗的次数 = número de consumos de Vida, 受到伤害不算]"
+   },
+   "51973": {
+    "en": "Ao receber dano acima de &21202_hurtHpMax&% da Vida Máxima, o dano é reduzido para &21202_hurtMax&% da Vida Máxima e uma Geada atinge todo o campo, aplicando Geada a todos os inimigos. Ocorre no máximo uma vez a cada &21202_cd& s.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [tokens invertidos na v5: 超过 hurtHpMax → 改为 hurtMax]"
+   },
+   "51975": {
+    "en": "Ao causar dano de Lança, tem &21302_lightingProb&% de chance de invocar um raio adicional, que causa dano de Raio ao alvo. Ocorre no máximo &21302_cd& vezes por segundo.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [雷属性伤害 = dano de Raio (Raiz de Raio DEF); 'atributo relâmpago' era literal]"
+   },
+   "51977": {
+    "en": "Ao repelir inimigos, causa dano real a eles: dano &21402_realHurt& a cada &21402_move& jardas de repulsão.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [击退敌人时 = ao repelir (a v5 dizia 'quando repelido', ambíguo); 码 = jardas (51621); 'yards' em inglês]"
+   },
+   "51981": {
+    "en": "Quando houver &21602_unitSum& invocações em campo, invoca a Rainha das Fadas das Flores no centro do campo de batalha (ataques perfurantes, com Ferrão Venenoso; só ocorre uma vez).",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [只召唤物 = invocações (não 'apenas objetos'); 花妖 = Rainha das Fadas das Flores (39473); 毒刺 = Ferrão Venenoso (51769)]"
+   },
+   "51982": {
+    "en": "Velocidade de Movimento em combate &700006_tsys&; tem chance de lançar uma chama na direção de quem causou o dano.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [移动速度&x& é modificador (não 'move-se a uma velocidade de')]"
+   },
+   "51985": {
+    "en": "De tempos em tempos, libera uma barragem de espadas: dispara &700015_fjsl& espadas voadoras num leque de &700015_fjjd& graus, causando dano e efeitos aos inimigos.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [道飞剑 = espadas voadoras ('Daofei' era leitura errada de 道); 万剑出鞘 = barragem de espadas (15325)]"
+   },
+   "51987": {
+    "en": "Seu poder espiritual se condensa em um escudo, que gira em torno de você durante a batalha e pode bloquear parte dos ataques.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [抵消 = bloquear/absorver (12191, 18252), não 'compensar']"
+   },
+   "51989": {
+    "en": "Em combate, a cada &700033_ljsh&% de dano recebido acumulado, seu dano &700033_tssh&% (aumento máximo de 100%).",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [受到 = dano recebido (omitido na v5)]"
+   },
+   "51995": {
+    "en": "Em combate, ao receber dano &100015_hitNum& vezes, gera um escudo: dano recebido &100015_damagedReduce&% por &100015_lastTime& s. (Só ocorre uma vez por batalha.)",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [frase quebrada ('X% do dano recebido', 'uma batalha só pode ter efeito uma vez')]"
+   },
+   "51998": {
+    "en": "Quando sua Vida estiver abaixo de &700118_ljtl&% em batalha, há uma chance de você receber a ajuda do Rei das Galinhas.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [鸡王 = Rei das Galinhas (nome do destino fateName100018)]"
+   },
+   "51999": {
+    "en": "Limite de Execução &103_killHp%88&%. Após cada Execução, sua Velocidade de Ataque &700313_gsts&% por &700313_cxsj& s, acumulando até &700313_djcs& vezes (só para habilidades com efeito de Execução).",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [斩杀 = Execução (50818 Limite de Execução); 'HP' em inglês; faltava a restrição a habilidades com Execução]"
+   },
+   "52001": {
+    "en": "Cada vez que um escudo é gerado, ele recebe &7003411_shield& de escudo adicional.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [frase quebrada ('o valor do escudo é extra')]"
+   },
+   "52002": {
+    "en": "Enquanto estiver parado: Esquiva &700351_evade&, Resistência &700351_pfr&, Raio de coleta &700351_prg&.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [rótulos viraram verbos ('esquive-se', 'resista', 'pegue alcance'); 拾取范围 = Raio de coleta (51539)]"
+   },
+   "52010": {
+    "en": "Velocidade de Movimento &100022_mspUp&%; a cada &700144_jgsj& s, sua Esquiva aumenta em &700144_evadeUp& por &700144_countDown& s.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [frase quebrada ('para aumentar a auto-evasão')]"
+   },
+   "52011": {
+    "en": "Ao receber dano, tem &1000241_per&% de chance de aumentar sua Chance de Crítico em &1000241_critUp&% por &1000241_countDown& s (não acumula).",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [暴击概率 = Chance de Crítico (DEF)]"
+   },
+   "52012": {
+    "en": "Ao entrar na batalha, ganha imediatamente &1000251_chargePoint& pontos de carga.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [frase quebrada ('obtenha X carregue')]"
+   },
+   "52015": {
+    "en": "A cada &1000331_counts& usos de habilidades, invoca um Jiaolong que avança pelo campo, causando dano com poder &27103_shwl& aos inimigos que tocar.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [每使用X次技能 = a cada X usos (não 'usar as habilidades X'); 蛟龙 = Jiaolong (5595)]"
+   },
+   "52016": {
+    "en": "A cada &1000341_moveLength& jardas percorridas, uma Sombra Inflexível irrompe na posição do inimigo mais próximo, causando dano com poder &27403_shwl|x10|f0& por segundo aos inimigos na área.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [码 = jardas; 威力/秒 = poder por segundo; 不屈之影 = Sombra Inflexível]"
+   },
+   "52028": {
+    "en": "Atributo de Lâmina &10104_bladeBasUp&. Cada ponto de Atributo de Lâmina concede &10104_bladeToCritV&% de Dano Crítico.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [padrão 52031 (X法资质 → Atributo de X; 暴击倍率 = Dano Crítico DEF)]"
+   },
+   "52029": {
+    "en": "Atributo de Lança &10204_spearBasUp&. Cada ponto de Atributo de Lança concede &10204_spearToRange&% de Alcance das habilidades.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original ['Cada lança terá X% do seu alcance' invertia o sentido; 技能射程 = Alcance das habilidades (52205)]"
+   },
+   "52030": {
+    "en": "Atributo de Espada &10304_swordBasUp&. Cada ponto de Atributo de Espada concede &10304_swordToSpeed& de Velocidade de Movimento.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original ['Cada espada irá X' sem verbo; padrão 52031]"
+   },
+   "52032": {
+    "en": "Atributo de Palma &10504_palmBasUp&. Cada ponto de Atributo de Palma concede &10504_windDmgUp&% de dano ao Vento da Palma.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original ['Palm' em inglês; 掌风 = Vento da Palma (51474)]"
+   },
+   "52033": {
+    "en": "Atributo de Dedo &10604_fingerBasUp&. Cada ponto de Atributo de Dedo concede &10604_fingerToPower&% de Dano.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original ['Cada dedo terá X% do seu dano' invertia o sentido]"
+   },
+   "52034": {
+    "en": "Raiz de Fogo &11104_fireBasUp&. Cada ponto de Raiz de Fogo concede &11104_fireRange&% de raio às Labaredas.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original ['Fiery Flame' em inglês; 烈焰 = Labareda (DEF)]"
+   },
+   "52036": {
+    "en": "Raiz de Raio &11304_thunderBasUp&. Cada ponto de Raiz de Raio concede &11304_mspUp&% de Velocidade de Ataque.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original ['Raiz relâmpago', 'Lightning' em inglês; 雷灵根 = Raiz de Raio (DEF)]"
+   },
+   "52037": {
+    "en": "Raiz de Vento &11405_windBasUp&. Cada ponto de Raiz de Vento altera sua Esquiva em &11404_jncx&.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [recorrência direta do padrão (每点风灵根可使闪避): 'Cada raiz do Vento será X sua esquiva']"
+   },
+   "52040": {
+    "en": "Ao receber dano, tem &100032_fireChickProb&% de chance de surgir um pintinho em chamas que ataca os inimigos; a cada ativação, você ganha um escudo igual a &100032_shieldRate&% da Vida Máxima e lança um Punho Quebra-Colinas.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [崩山拳 = Punho Quebra-Colinas (50951), não 'punho de colapso']"
+   },
+   "52203": {
+    "en": "Dano &42201_powerDown&%. Cada ponto de qualquer Raiz concede &42201_basToZhsh&% de dano às invocações.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [召唤物伤害 = dano das invocações; 'pode invocar dano' era erro de leitura]"
+   },
+   "52204": {
+    "en": "Raiz de Madeira &42202_basUp&, Raiz de Terra &42202_basUp&.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [灵根 = Raiz (DEF), não 'raiz do espírito'; 土 = Terra]"
+   },
+   "52206": {
+    "en": "A cada &43202_distance& jardas de distância do inimigo, seu dano contra ele &43202_dmgUp&%.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [frase sem sentido ('o dano pode ser X%'); 码 = jardas]"
+   },
+   "52208": {
+    "en": "A Resistência tem apenas &21011_hpMaxProb&% de efeito; dano das invocações &21011_zhshSum&%.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [抗性 = Resistência; a v5 dizia 'força física máxima' (erro)]"
+   },
+   "52209": {
+    "en": "A Esquiva tem apenas &21012_evadeProb&% de efeito; cada vez que ganha um escudo, você recebe &21012_shieldSum& de escudo adicional.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [闪避 = Esquiva; frase quebrada]"
+   },
    "52211": {
     "en": "Todos os Atributos de arma e todas as Raízes &44101_basAllUp&; duração das invocações &44101_zhsjDown&%.",
     "motivo": "etapa19:pendência da reauditoria da v5 resolvida por evidência estática [A45 — 资质 no DLC = 6 campos *zizhi de arma + 6 de 灵根 (painel 50726–50737; variáveis bas*/basFireUp/210131_bas)]"
+   },
+   "52212": {
+    "en": "A Duração das habilidades tem &44101_jncxFix&% de efeito; EXP obtida &44101_expUp&%.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [frase quebrada ('nível de reparo'); 修为 = EXP (52205); faltava o % após &44101_jncxFix&]"
+   },
+   "52213": {
+    "en": "O dano das invocações tem &42102_zhshFix&% de efeito; o Dano tem apenas &42102_powerFix&% de efeito.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [召唤物伤害 = dano das invocações, não 'do invocador']"
+   },
+   "52214": {
+    "en": "Recuperação de Vida &42102_hpRestoreUp&, Sorte &42102_luckDown&.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [生命回复 = Recuperação de Vida (padrão do DLC 52202)]"
+   },
+   "52215": {
+    "en": "Cada unidade com efeitos negativos em campo aumenta sua Chance de Crítico em &45101_critUp&% por &45101_critUpTime& s.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [暴击概率 = Chance de Crítico (DEF)]"
+   },
+   "52217": {
+    "en": "Dangkang não consegue se mover normalmente; a Velocidade de Movimento tem apenas &46101_mspFix&% de efeito.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [当康 = Dangkang (personagem 53231); a v5 leu 当 como 'quando' ('Quando Kang')]"
+   },
+   "52218": {
+    "en": "Enquanto estiver parado: Resistência &46101_pfrUp&, Recuperação de Vida &46101_hpRestoreUp&.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [抗性 = Resistência; 生命回复 = Recuperação de Vida]"
+   },
+   "52219": {
+    "en": "Todas as Raízes &210131_bas&, Velocidade de Movimento &210131_speed&.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [所有灵根 = Todas as Raízes (DEF)]"
    },
    "52222": {
     "en": "Vida Máxima &210142_hpMax&; os Atributos de arma e as Raízes funcionam com apenas &210142_efficiency&% de eficácia.",
     "motivo": "etapa19:pendência da reauditoria da v5 resolvida por evidência estática [A46 — idem 52211]"
    },
+   "52225": {
+    "en": "O Dano Crítico fica limitado a &216001_critVBig&%; EXP obtida &216001_exp&%.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [暴击倍率 = Dano Crítico (DEF), 修为 = EXP; a v5 dizia 'taxa de acerto crítico' e 'reparo']"
+   },
+   "52226": {
+    "en": "Dano causado a inimigos a mais de 500 jardas &216002_dmgDown&%.",
+    "motivo": "etapa19-acabamento:correção pontual autorizada, conferida no chinês original [码 = jardas (51621), não metros; token é modificador do dano]"
+   },
+   "52354": {
+    "en": "Habilidade Suprema",
+    "motivo": "etapa19-acabamento:nome de habilidade do DLC com inglês residual ou rótulo de interface errado, conferido no chinês [神通 = Habilidade Suprema (DEF); 'Poderes mágicos' fugia do glossário]"
+   },
+   "53106": {
+    "en": "Habilidade Inicial de Chuva Noturna",
+    "motivo": "etapa19-acabamento:nome de habilidade do DLC com inglês residual ou rótulo de interface errado, conferido no chinês [夜雨楼 = Chuva Noturna (personagem rolrNameS5 52240); 'Night Rain' era inglês residual]"
+   },
    "53115": {
     "en": "Barragem Trovejante",
     "motivo": "etapa19:pendência da reauditoria da v5 resolvida por evidência estática [nome da habilidade = referência do destino 52022 (Barragem Trovejante) e EN oficial Thunderous Barrage]"
+   },
+   "53117": {
+    "en": "Chuva de Cogumelos Rubros",
+    "motivo": "etapa19-acabamento:nome de habilidade do DLC com inglês residual ou rótulo de interface errado, conferido no chinês [天降赤芝 (cogumelos vermelhos caem do céu; skillDescS21015: 立即降下…个蘑菇); 'Skyfall' era inglês residual]"
    },
    "53122": {
     "en": "Copia aleatoriamente uma invocação aliada e se conecta a ela por &42101_time& s. Enquanto conectada, a invocação recebe todo o bônus de Velocidade de Ataque de Wuluo e, sempre que causa dano, Wuluo recupera Vida igual a 7% desse dano. Recarga: &42101_cd& s.",
