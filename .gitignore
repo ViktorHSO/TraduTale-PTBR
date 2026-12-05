@@ -1,1 +1,3 @@
 /.lotes/
+__pycache__/
+*.pyc
