@@ -15,6 +15,8 @@ OPENING = {
     "publica": "76369a5b9f5dc60e68ce9059c44d33179e1bf2f8372195e60677371d6a9c66f5",
     "historica": "4351f979b3d712efb8aac31b30bb11c2f3c7d6edc4c85f7285a1b13f2aa99b5a",
     "privada": "2e970162ddcd5b4c3389cf783516634bc45f1e7296831262dfb00aed5f22a6e1",
+    # Abertura da v1.1 RC1 autorizada pelo usuário (Etapa 19). Única aceita fora do modo reprodução.
+    "rc1": "2e51c8e8dfc899135b6722e44a56106907c3529214355a2d699f6ba9f51c783b",
 }
 # Assinatura de [inglês oficial, chinês, destino]; C4/C4b aguardam teste no jogo.
 C4 = {
@@ -177,12 +179,20 @@ def validate_table(table, source, full, light, public, allowed, reproduction):
         if keep:
             expected_light.append(key)
         if table == "LocalText" and key == "20377":
-            expected = OPENING["historica" if reproduction else "publica"]
-            if pub is None or digest(baseline) != OPENING["publica"] or digest(text) != expected:
+            # Reprodução: base pública 1.0 e texto histórico exatos. Candidata: só a abertura RC1 exata,
+            # sobre a base pública 1.0 ou sobre a própria RC1 (branch de release). Qualquer outro texto é crítico.
+            if reproduction:
+                ok = digest(baseline) == OPENING["publica"] and digest(text) == OPENING["historica"]
+            else:
+                ok = digest(baseline) in (OPENING["publica"], OPENING["rc1"]) and digest(text) == OPENING["rc1"]
+            if pub is None or not ok:
                 emit("critico", "abertura_protegida", key)
             elif reproduction:
                 emit("excecao", "abertura_historica_v10", key)
                 # Variante reconhecida pelo hash integral, inclusive suas tags.
+                baseline = text
+            elif text != baseline:
+                emit("excecao", "abertura_rc1_autorizada", key)
                 baseline = text
         elif table == "RoleLogLocal" and key in C4 and text != baseline:
             emit("critico", "C4_C4b_pendente_de_jogo", key)

@@ -146,6 +146,36 @@ class Tables(unittest.TestCase):
             self.full[k]["en"] = "Privada"
             self.assertIn(("critico","abertura_protegida"),self.check(reproduction=True))
 
+    def test_abertura_rc1_exige_texto_exato(self):
+        k = "20377"
+        self.source[k] = {"id":k,"en":"Source"}
+        self.public[k] = {"id":k,"en":"Pública"}
+        digs = dict(publica=qa.digest("Pública"), historica=qa.digest("Histórica"), rc1=qa.digest("RC1"))
+        with patch.dict(qa.OPENING, digs):
+            for texto, publica, repro, esperado in (
+                    ("RC1", "Pública", False, ("excecao","abertura_rc1_autorizada")),
+                    ("RC1 ", "Pública", False, ("critico","abertura_protegida")),
+                    ("Pública", "Pública", False, ("critico","abertura_protegida")),
+                    ("RC1", "Outra", False, ("critico","abertura_protegida")),
+                    ("RC1", "Pública", True, ("critico","abertura_protegida"))):
+                self.full[k] = self.light[k] = {"id":k,"en":texto}
+                self.public[k] = {"id":k,"en":publica}
+                self.assertIn(esperado, self.check(ids=[k], reproduction=repro), (texto, publica, repro))
+            # Base pública já na RC1 (branch de release): aceita sem exceção nem crítico.
+            self.full[k] = self.light[k] = self.public[k] = {"id":k,"en":"RC1"}
+            r = self.check(ids=[k])
+            self.assertNotIn(("critico","abertura_protegida"), r)
+            self.assertNotIn(("excecao","abertura_rc1_autorizada"), r)
+            # Sem linha pública continua crítico.
+            del self.public[k]
+            self.assertIn(("critico","abertura_protegida"), self.check(ids=[k]))
+
+    def test_abertura_rc1_registrada(self):
+        self.assertEqual(sorted(qa.OPENING), ["historica","privada","publica","rc1"])
+        self.assertEqual(qa.OPENING["rc1"], qa.digest(
+            "TraduTale-PTBR — v1.1 RC1 · Tradução PT-BR por <g>ViktorHSO</g> · "
+            "Atualizações: <g>https://github.com/ViktorHSO/TraduTale-PTBR</g>"))
+
 
 class Etapa14(unittest.TestCase):
     """Regressões comprovadas na auditoria do Experimental 01."""
