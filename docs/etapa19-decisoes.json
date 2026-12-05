@@ -1,0 +1,52 @@
+{
+ "etapa": 19,
+ "reverter_oficial": {},
+ "ajustes": {
+  "LocalText": {
+   "13771": {
+    "en": "Eleve o seu Reino para <g>Núcleo Dourado</g>.\nCinco formas de alcançar o Núcleo Dourado:\n<g>●</g>Núcleo Dourado G1:\nMateriais necessários: {itemLink5031786}, {itemLink5031796}, {itemLink5031806}, {itemLink5031816}, {itemLink5031826}, {itemLink5031836} e <g>5</g> tipos de <g>Tesouro do Céu e da Terra</g>.\n<g>●</g>Núcleo Dourado G2:\nMateriais necessários: 3 quaisquer entre {itemLink5031786}, {itemLink5031796}, {itemLink5031806}, {itemLink5031816}, {itemLink5031826}, {itemLink5031836}, além de <g>4</g> tipos de <g>Tesouro do Céu e da Terra</g>.\n<g>●</g>Núcleo Dourado G3:\n1 qualquer entre {itemLink5031786}, {itemLink5031796}, {itemLink5031806}, {itemLink5031816}, {itemLink5031826}, {itemLink5031836}, além de <g>3</g> tipos de <g>Tesouro do Céu e da Terra</g>.\n<g>●</g>Núcleo Dourado G4:\nMateriais necessários: {itemLink1011531} ou um Elixir da Nuvem de raridade maior, além de <g>2</g> tipos de <g>Tesouro do Céu e da Terra</g>.\n<g>●</g>Núcleo Dourado G5:\nMateriais necessários: {itemLink1011541} ou um Elixir das Três Flores de raridade maior, além de <g>1</g> tipo de <g>Tesouro do Céu e da Terra</g>.\n\nO <g>Tesouro do Céu e da Terra</g> <y>aumenta muito</y> os seus atributos depois do Avanço. <g>Tesouros do Céu e da Terra</g> disponíveis para o Reino do Núcleo Dourado:\n<g>●</g>{itemLink5081155}\n<g>●</g>{itemLink5081165}\n<g>●</g>{itemLink5081175}\n<g>●</g>{itemLink5081185}\n<g>●</g>{itemLink5081195}\n<g>●</g>{itemLink5081205}\n<g>●</g>{itemLink5081215}\n<g>●</g>{itemLink5081225}\n<g>●</g>{itemLink5081235}\n<g>●</g>{itemLink5081245}\n\nPara mais detalhes sobre o Avanço, veja a interface [Reescrita do Destino].",
+    "motivo": "etapa19:defeito comprovado na fonte oficial, corrigido com exceção estrita por assinatura no validador [A31 — 五品金丹 exige 三花丹 (14328 必要材料：三花丹; 4062; 8394); o link G6 equivalente é 1011541, não 1011531 (云中丹)]"
+   },
+   "14328": {
+    "en": "Materiais necessários: Elixir das Três Flores. Quanto maior a raridade do Elixir, maior a taxa de sucesso do seu Avanço.",
+    "motivo": "etapa19:pendência da reauditoria da v5 resolvida por evidência estática [coerência com o nome do item 1011541–1011546 (Elixir das Três Flores)]"
+   },
+   "37299": {
+    "en": "<r>O Pavilhão da Mente Taoísta sofreu um revés, e o número de Frutos da Mente Taoísta dados como recompensa no Torneio Imortal diminuiu.</r>",
+    "motivo": "etapa19:defeito comprovado na fonte oficial, corrigido com exceção estrita por assinatura no validador [A59 — par <r>…</g> incoerente no chinês e no inglês; fecha com </r>]"
+   },
+   "38311": {
+    "en": "Quando as penas douradas do Poder Etéreo acertam criticamente uma unidade mais de &37000602_djcs& vezes, o alvo fica marcado por &37000604_cxsj& s. Enquanto estiver marcado, ao receber dano de Habilidade Suprema, o alvo sofre &37000606_wl& de dano extra, calculado pelo atributo de habilidade mais alto que você tiver. Recarga: 1 s.",
+    "motivo": "etapa19:pendência da reauditoria da v5 resolvida por evidência estática [A08 regressão — 自身最高战斗资质 é do jogador (38241/38244/38245: 自身每有1000点念力/灵力上限)]"
+   },
+   "51411": {
+    "en": "Todos os Atributos de arma &10208_wpBasUp&",
+    "motivo": "etapa19:pendência da reauditoria da v5 resolvida por evidência estática [coerência com 52211: 所有功法资质 &wpBasUp& = Atributos de arma (12390 全武器资质)]"
+   },
+   "52211": {
+    "en": "Todos os Atributos de arma e todas as Raízes &44101_basAllUp&; duração das invocações &44101_zhsjDown&%.",
+    "motivo": "etapa19:pendência da reauditoria da v5 resolvida por evidência estática [A45 — 资质 no DLC = 6 campos *zizhi de arma + 6 de 灵根 (painel 50726–50737; variáveis bas*/basFireUp/210131_bas)]"
+   },
+   "52222": {
+    "en": "Vida Máxima &210142_hpMax&; os Atributos de arma e as Raízes funcionam com apenas &210142_efficiency&% de eficácia.",
+    "motivo": "etapa19:pendência da reauditoria da v5 resolvida por evidência estática [A46 — idem 52211]"
+   },
+   "53115": {
+    "en": "Barragem Trovejante",
+    "motivo": "etapa19:pendência da reauditoria da v5 resolvida por evidência estática [nome da habilidade = referência do destino 52022 (Barragem Trovejante) e EN oficial Thunderous Barrage]"
+   },
+   "53122": {
+    "en": "Copia aleatoriamente uma invocação aliada e se conecta a ela por &42101_time& s. Enquanto conectada, a invocação recebe todo o bônus de Velocidade de Ataque de Wuluo e, sempre que causa dano, Wuluo recupera Vida igual a 7% desse dano. Recarga: &42101_cd& s.",
+    "motivo": "etapa19:pendência da reauditoria da v5 resolvida por evidência estática [dúvida reauditoria — EN oficial: Wuluo recupera Vida igual a 7% do dano da invocação]"
+   },
+   "53188": {
+    "en": "Forma Emplumada",
+    "motivo": "etapa19:pendência da reauditoria da v5 resolvida por evidência estática [nome da habilidade = referência do destino 52018 (Forma Emplumada) e EN oficial Feathered Form]"
+   },
+   "53466": {
+    "en": "Condição de desbloqueio: estar acima da fase 10 ao fim da campanha.",
+    "motivo": "etapa19:pendência da reauditoria da v5 resolvida por evidência estática [A21 — 关卡超过10 sem decidir fase atingida/concluída]"
+   }
+  }
+ }
+}
