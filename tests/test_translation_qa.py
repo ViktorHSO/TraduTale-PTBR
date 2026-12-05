@@ -96,6 +96,63 @@ class Tables(unittest.TestCase):
             self.assertIn(("critico","abertura_protegida"),self.check(reproduction=True))
 
 
+class Etapa14(unittest.TestCase):
+    """Regressões comprovadas na auditoria do Experimental 01."""
+
+    def setUp(self):
+        self.source = {"1": {"id": "1", "ch": "境", "en": "{#kong}"},
+                       "2": {"id": "2", "ch": "一品", "en": "G1"},
+                       "3": {"id": "3", "ch": "甲\\n乙", "en": "A\\nB"}}
+        self.full = {k: dict(v) for k,v in self.source.items()}
+        self.light, self.public = {}, {}
+
+    def change(self, key, text):
+        self.full[key]["en"] = text
+        self.light[key] = self.full[key]
+
+    def check(self, ids=("1","2","3")):
+        return [(r["nivel"],r["motivo"]) for r in qa.validate_table(
+            "LocalText",self.source,self.full,self.light,self.public,set(ids),False)]
+
+    def test_marcador_kong_preservado(self):  # ID 12711
+        self.change("1", "Reino")
+        self.assertIn(("critico","marcador_especial"),self.check())
+
+    def test_rotulo_grau_preservado(self):  # IDs 13578–13583 e 53688–53693
+        self.change("2", "Primeiro grau")
+        self.assertIn(("critico","rotulo_grau"),self.check())
+
+    def test_quebra_literal_nova_e_critica(self):  # IDs 47075 e 26388
+        self.change("3", "Um\\nDois")
+        self.assertIn(("critico","quebra_literal"),self.check())
+        self.change("3", "Um\nDois")
+        self.assertEqual(self.check(),[])
+
+    def test_quebra_literal_herdada_e_aviso(self):
+        self.public["3"] = dict(self.source["3"], en="Um\\nDois")
+        self.change("3", "Um\\nDois")
+        self.assertIn(("aviso","quebra_literal"),self.check())
+        self.assertNotIn(("critico","quebra_literal"),self.check())
+
+    def manifest(self, records):
+        return [(r["nivel"],r["motivo"]) for r in qa.validate_manifest(
+            "LocalText",records,self.source,self.full,self.light)]
+
+    def test_manifesto_igual_ao_oficial_nao_e_adicao(self):  # 30 "adicionados" ausentes
+        found = self.manifest([{"id":"2","novo":"G1","estado":"adicionado"}])
+        self.assertIn(("aviso","manifesto_estado_incoerente"),found)
+        self.assertIn(("info","manifesto_igual_oficial_omitido_leve"),found)
+
+    def test_manifesto_nao_aplicado_ou_perdido(self):
+        self.assertIn(("critico","manifesto_nao_aplicado"),
+                      self.manifest([{"id":"1","novo":"Outro","estado":"adicionado"}]))
+        self.full["1"]["en"] = "Outro"
+        self.assertIn(("critico","manifesto_perdido_na_leve"),
+                      self.manifest([{"id":"1","novo":"Outro","estado":"adicionado"}]))
+        self.assertIn(("critico","manifesto_id_desconhecido"),
+                      self.manifest([{"id":"9","novo":"X","estado":"adicionado"}]))
+
+
 class Command(unittest.TestCase):
     def test_barreira_pelo_codigo_e_relatorio(self):
         with tempfile.TemporaryDirectory() as tmp:

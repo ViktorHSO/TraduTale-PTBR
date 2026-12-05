@@ -26,6 +26,10 @@ TOKENS = re.compile(r"\{[^{}]*\}|&[^&\s]+&|\$[^$\s]+\$")
 TAGS = re.compile(r"<[^<>\n]+>")
 TAG = re.compile(r"<(/?)([a-z][\w-]*)(?:[ =][^<>]*)?>", re.I)
 PAIRED = {"b", "i", "size", "color", "g", "r"}
+# Etapa 14: marcadores especiais do inglês oficial ({#kong} oculta o rótulo) e rótulos de grau
+# compactos (G1–G6, padrão dos nomes de itens) não podem ser trocados por texto livre.
+MARKERS = re.compile(r"\{#[^{}]*\}")
+GRADE = re.compile(r"G[1-6]")
 
 
 def digest(text):
@@ -96,6 +100,13 @@ def validate_text(table, key, text, source, baseline, emit):
         emit("critico", "delimitador_ampersand", key)
     if "\\ n" in text or "\ufffd" in text:
         emit("critico", "quebra_ou_caractere_corrompido", key)
+    # Convenção vigente: textos traduzidos usam quebra real; "\n" literal só é herança tolerada.
+    if "\\n" in text:
+        emit("aviso" if text == baseline else "critico", "quebra_literal", key)
+    if Counter(MARKERS.findall(text)) != Counter(MARKERS.findall(en)):
+        emit("aviso" if text == baseline else "critico", "marcador_especial", key)
+    if GRADE.fullmatch(en) and text != en:
+        emit("aviso" if text == baseline else "critico", "rotulo_grau", key)
     if not text.strip() and any(s.replace("\\n", "").strip() for s in sources):
         emit("aviso" if text == baseline else "critico", "destino_vazio", key)
     tags = TAGS.findall(text)
@@ -170,6 +181,30 @@ def validate_table(table, source, full, light, public, allowed, reproduction):
     return findings
 
 
+def validate_manifest(table, records, source, full, light):
+    """Confere o manifesto de alterações contra as saídas geradas (Etapa 14)."""
+    findings = []
+
+    def emit(level, reason, key):
+        findings.append(dict(nivel=level, motivo=reason, tabela=table, id=key))
+
+    for rec in records:
+        key, new = str(rec["id"]), rec["novo"]
+        if key not in source or key not in full:
+            emit("critico", "manifesto_id_desconhecido", key)
+            continue
+        if full[key]["en"] != new:
+            emit("critico", "manifesto_nao_aplicado", key)
+        elif new == source[key]["en"]:
+            # A geração leve omite, corretamente, texto igual ao inglês oficial.
+            if rec.get("estado") in ("adicionado", "modificado"):
+                emit("aviso", "manifesto_estado_incoerente", key)
+            emit("info", "manifesto_igual_oficial_omitido_leve", key)
+        elif key not in light:
+            emit("critico", "manifesto_perdido_na_leve", key)
+    return findings
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("jogo", "completa", "leve", "publica"):
@@ -177,9 +212,16 @@ def main():
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--reproducao", action="store_true", help="Somente comparação v10; nunca autoriza integração")
     mode.add_argument("--lote", type=Path, help='Manifesto independente autorizado: {"LocalText":["123"]}')
+    parser.add_argument("--manifesto", type=Path,
+                        help='Opcional: manifesto de alterações {"registros":[{"tabela","id","novo","estado"}]}')
     args = parser.parse_args()
     findings = []
     try:
+        records = read(args.manifesto)["registros"] if args.manifesto else []
+        if not isinstance(records, list) or any(
+                not isinstance(r, dict) or r.get("tabela") not in TABLES or not isinstance(r.get("novo"), str)
+                for r in records):
+            raise ValueError("Manifesto de alterações inválido")
         allowed = read(args.lote) if args.lote else {}
         if not isinstance(allowed, dict) or allowed.keys() - set(TABLES):
             raise ValueError("Tabela de lote inválida")
@@ -194,7 +236,9 @@ def main():
             data = [index(read(d / (table+".json"))) for d in
                     (args.jogo, args.completa, args.leve, args.publica)]
             findings.extend(validate_table(table, *data, set(allowed.get(table, [])), args.reproducao))
-    except (OSError, ValueError) as exc:
+            findings.extend(validate_manifest(table, [r for r in records if r["tabela"] == table],
+                                              data[0], data[1], data[2]))
+    except (OSError, ValueError, KeyError) as exc:
         print(json.dumps({"nivel":"critico","entrada_invalida":str(exc),"integravel":False}))
         return 2
     counts = Counter(r["nivel"] for r in findings)
